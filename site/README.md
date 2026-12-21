@@ -13,6 +13,18 @@
 python -m http.server 8788 -d site
 ```
 
-## 公開(未実施・要確認)
+## 公開
 
-Cloudflare Pages の設定案: Framework preset `None`、Build command `exit 0`、Build output directory `site`、Custom domain `protokolla.net`。
+2026-12-21 から Cloudflare Workers の静的アセットで配信している(Pages は新規作成が Workers に統合されたため)。設定はリポジトリ直下の `wrangler.jsonc`。
+
+- アカウント: `Rallyho Studio`、Worker 名: `protokolla`、独自ドメイン: `protokolla.net`
+- 存在しないパスは `404.html` を 404 で返す(`not_found_handling: 404-page`)
+- `site/.assetsignore` でこの README を配信対象から外している
+
+デプロイはリポジトリ直下で:
+
+```powershell
+npx wrangler deploy
+```
+
+確認: `https://protokolla.net/` が 200、`https://protokolla.net/nope` が 404 になること。
