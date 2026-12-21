@@ -4,7 +4,7 @@
 
 - `index.html`: トップ(取り組み、追いかける規格、記事、ツール、名前の由来)
 - `404.html`: 存在しないパスに 404 を返すためのページ(これがないと Pages は SPA 扱いで `/` を返す)
-- `assets/`: アイコン(ライブラリの protokolla/icon/ から)、ファビコン、OG 画像
+- `assets/`: ライブラリ protokolla/icon/ の正式版。正方形アイコン `protokolla-icon.png`(生成り地)と `protokolla-icon-dark.png`(黒地)、横組みロゴ `protokolla-logo-v2-light.png` / `protokolla-logo-v2-dark.png`(1/3に縮小)。ファビコン、`icon-*.png`、OG 画像はこれらから生成
 - 運営名義は「Protokolla編集部」。個人名や顔写真は載せない。
 
 ## ローカル確認
