@@ -27,4 +27,6 @@ python -m http.server 8788 -d site
 npx wrangler deploy
 ```
 
+`www.protokolla.net` は別の小さな Worker `protokolla-www-redirect`(`www-redirect/`)が `https://protokolla.net` の同じパスへ 301 で転送する。変更したら `npx wrangler deploy -c www-redirect/wrangler.jsonc`。
+
 確認: `https://protokolla.net/` が 200、`https://protokolla.net/nope` が 404 になること。

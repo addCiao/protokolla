@@ -1,0 +1,9 @@
+{
+	// www.protokolla.net -> protokolla.net (301). Kept apart from the site Worker
+	// so the site itself stays a plain static-assets deploy.
+	"name": "protokolla-www-redirect",
+	"main": "index.js",
+	"compatibility_date": "2026-12-16",
+	"routes": [{ "pattern": "www.protokolla.net", "custom_domain": true }],
+	"workers_dev": false
+}
