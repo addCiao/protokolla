@@ -18,6 +18,7 @@ python -m http.server 8788 -d site
 2026-12-21 から Cloudflare Workers の静的アセットで配信している(Pages は新規作成が Workers に統合されたため)。設定はリポジトリ直下の `wrangler.jsonc`。
 
 - アカウント: `Rallyho Studio`、Worker 名: `protokolla`、独自ドメイン: `protokolla.net`
+- トップページだけは `src/worker.js` を通り、note の RSS(https://note.com/protokolla/rss)から最新5件を「新着記事」に差し込む。RSS は15分キャッシュ。取得に失敗したときは index.html に書いてある一覧がそのまま出る
 - 存在しないパスは `404.html` を 404 で返す(`not_found_handling: 404-page`)
 - `site/.assetsignore` でこの README を配信対象から外している
 

@@ -724,3 +724,42 @@ h3 {
 		grid-template-columns: 1fr;
 	}
 }
+
+/* Latest note articles */
+
+.latest-title {
+	margin: 36px 0 0;
+	font-size: 1.1rem;
+}
+
+.latest-title + .article-list {
+	margin-top: 14px;
+}
+
+.article-date {
+	display: block;
+	font-family: var(--serif);
+	font-size: 0.8rem;
+	color: var(--accent);
+	letter-spacing: 0.06em;
+}
+
+.article-title {
+	display: block;
+	line-height: 1.7;
+}
+
+.latest-more {
+	margin: 16px 0 0;
+	font-size: 0.9rem;
+	font-weight: 700;
+}
+
+.latest-more a {
+	text-decoration: none;
+}
+
+.latest-more a:hover {
+	text-decoration: underline;
+	text-underline-offset: 5px;
+}
