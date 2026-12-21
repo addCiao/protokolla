@@ -20,7 +20,7 @@
 	<link rel="manifest" href="/site.webmanifest">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Noto+Serif:wght@500&display=swap" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;700&family=Noto+Serif:ital,wght@0,500;1,400&display=swap" rel="stylesheet">
 	<link rel="stylesheet" href="/styles.css">
 	<script type="application/ld+json">
 	{
@@ -38,8 +38,7 @@
 	<header class="site-header">
 		<div class="header-inner">
 			<a class="brand" href="/" aria-label="Protokolla ホーム">
-				<img src="/assets/icon-192.png" alt="" width="36" height="36">
-				<span>Protokolla</span>
+				<img class="brand-logo" src="/assets/protokolla-logo-dark.png" alt="prōtokolla" width="727" height="212">
 			</a>
 			<nav class="nav-links" aria-label="メインメニュー">
 				<a href="#about">取り組み</a>
@@ -138,14 +137,19 @@
 					<h2 id="articles-title">記事はnoteで</h2>
 					<p class="section-intro">
 						規格の成り立ちや最新の動き、使い方の解説などの記事は、noteで公開しています。
-						MCPが生まれてから標準になるまでをたどる連載「MCPの2年史」などを、順次公開していきます。
+						いまは、MCPが生まれてから標準になるまでを一次情報でたどる連載「MCPの2年史」を進めています。
 					</p>
+					<ul class="article-list">
+						<li><a href="https://note.com/protokolla/n/nb80457422897" target="_blank" rel="noopener"><span class="article-num">第1回</span>誕生 ── AIが「つながらなかった」時代と、2024年11月25日</a></li>
+						<li><a href="https://note.com/protokolla/n/n73bdf26061a6" target="_blank" rel="noopener"><span class="article-num">第2回</span>標準になるまで ── リモート接続の普及、安全性の課題、財団への移管</a></li>
+						<li class="article-upcoming"><span class="article-num">第3回</span>2026年の今と、これから(12月25日公開予定)</li>
+					</ul>
 				</div>
-				<a class="link-card" href="https://note.com/protokolla" target="_blank" rel="noopener">
-					<span class="link-card-kicker">note</span>
-					<strong>Protokolla編集部のnote</strong>
-					<span>note.com/protokolla</span>
-					<span class="card-cta">記事を読む <span aria-hidden="true">&rarr;</span></span>
+				<a class="link-card" href="https://note.com/protokolla/m/m1c39d4580a71" target="_blank" rel="noopener">
+					<span class="link-card-kicker">note マガジン</span>
+					<strong>MCPの歴史</strong>
+					<span>連載「MCPの2年史」をまとめて読めます。</span>
+					<span class="card-cta">マガジンを読む <span aria-hidden="true">&rarr;</span></span>
 				</a>
 			</div>
 		</section>
@@ -171,10 +175,10 @@
 			<div class="section-inner name-block">
 				<p class="eyebrow">About the name</p>
 				<h2 id="name-title">名前の由来</h2>
-				<p class="greek" lang="grc">πρωτόκολλον</p>
+				<p class="name-display"><span>prōto</span><span class="name-plus" aria-hidden="true">+</span><span>kolla</span></p>
 				<p class="section-intro">
-					「プロトコル」の語源は、ギリシャ語の <span lang="grc">πρωτόκολλον</span>(プロトコロン)です。
-					<span lang="grc">πρῶτος</span>(最初の)と <span lang="grc">κόλλα</span>(のり)からなり、
+					「プロトコル」の語源は、ギリシャ語の <i>prōtokollon</i>(<span lang="grc">πρωτόκολλον</span>)です。
+					<i>prōtos</i>(最初の)と <i>kolla</i>(のり)からなり、
 					巻物の先頭に貼られ、中身を記した最初の一枚を指していました。
 					Protokollaという名前には、AIがつながるための「最初の一枚」を、わかりやすく読み解いていきたいという思いを込めています。
 				</p>
@@ -185,9 +189,8 @@
 	<footer class="site-footer">
 		<div class="footer-inner">
 			<div>
-				<a class="brand brand--footer" href="/">
-					<img src="/assets/protokolla-icon-light.png" alt="" width="36" height="36">
-					<span>Protokolla</span>
+				<a class="brand" href="/" aria-label="Protokolla ホーム">
+					<img class="brand-logo" src="/assets/protokolla-logo-dark.png" alt="prōtokolla" width="727" height="212">
 				</a>
 				<p>運営:Protokolla編集部</p>
 			</div>
