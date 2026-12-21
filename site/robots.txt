@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://protokolla.net/sitemap.xml
