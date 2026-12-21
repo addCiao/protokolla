@@ -12,10 +12,10 @@
 		gtag('config', 'G-G2BVFE0TFC');
 	</script>
 	<title>Protokolla — AIの接続プロトコルを、日本語で。</title>
-	<meta name="description" content="Protokollaは、MCP・A2A・ACPなど、AIとエージェントをつなぐプロトコルを軸に、AI・エージェント時代の情報を集めて日本語で届け、そこで得た知見から役に立つツールをつくる取り組みです。">
+	<meta name="description" content="Protokollaは、MCP・A2A・Agentic Commerce ProtocolなどAIとエージェントをつなぐプロトコルを軸に、GEO・LLMOなどAI時代の関連動向も調べて日本語で届け、そこで得た知見から役に立つツールをつくる取り組みです。">
 	<link rel="canonical" href="https://protokolla.net/">
 	<meta property="og:title" content="Protokolla — AIの接続プロトコルを、日本語で。">
-	<meta property="og:description" content="MCP・A2A・ACPなど、AIとエージェントをつなぐ規格を軸に、一次情報を集めて日本語で届け、知見をツールにする取り組みです。">
+	<meta property="og:description" content="AIとエージェントをつなぐ規格を軸に、GEO・LLMOなどAI時代の動向まで一次情報で調べて日本語で届け、知見をツールにする取り組みです。">
 	<meta property="og:type" content="website">
 	<meta property="og:url" content="https://protokolla.net/">
 	<meta property="og:image" content="https://protokolla.net/assets/og.png">
@@ -64,8 +64,9 @@
 				<h1 id="hero-title">AIがつながる<br>ルールを、<br>読み解く。</h1>
 				<p class="hero-copy">
 					AIは、ひとりで考える道具から、ほかのアプリやデータ、ほかのAIとつながって働く存在へと変わりつつあります。
-					そのつながり方を決めているのが、MCPやA2A、ACPといった<strong>プロトコル(通信と連携の規格)</strong>です。
+					そのつながり方を決めているのが、MCPやA2A、UCPといった<strong>プロトコル(通信と連携の規格)</strong>です。
 					Protokollaは、この規格を軸にAI・エージェント時代の動きを追いかけ、日本語で届けます。
+					あわせて、GEO・LLMO(AIの回答や検索に選ばれるための取り組み)など、AIの広がりで変わりつつある周辺の動きも調べ、レポートにまとめます。
 				</p>
 				<div class="hero-actions">
 					<a class="button primary" href="https://note.com/protokolla" target="_blank" rel="noopener">noteで記事を読む</a>
@@ -83,18 +84,18 @@
 				<h2 id="about-title">集めて、伝えて、つくる。</h2>
 				<p class="section-intro">
 					規格の変化は速く、情報の多くは英語の仕様書や公式ブログ、リポジトリの中にあります。
-					Protokollaは、その一次情報を出発点に、三つのことを続けていきます。
+					Protokollaは、その一次情報を出発点に、接続の技術とその周辺で起きていることについて、三つのことを続けていきます。
 				</p>
 				<ol class="pillars">
 					<li class="pillar">
 						<span class="pillar-num">01</span>
 						<h3>集める</h3>
-						<p>仕様書、公式発表、各社のブログやリポジトリなど、できるかぎり一次情報にあたって、AIとエージェントをつなぐ規格の動きを追いかけます。</p>
+						<p>仕様書、公式発表、各社のブログやリポジトリなど、できるかぎり一次情報にあたって、AIとエージェントをつなぐ規格の動きを追いかけます。GEO・LLMOなど、AIの普及で変わる検索や情報発信の動向も調査します。</p>
 					</li>
 					<li class="pillar">
 						<span class="pillar-num">02</span>
 						<h3>伝える</h3>
-						<p>集めた情報を、専門家でなくても読める日本語に整えて共有します。日付や数字には出典を添え、報道だけが根拠のものは書き分けます。</p>
+						<p>毎週の動きは「週刊Protokolla」としてまとめ、大きなテーマは特集としてnoteのマガジンにまとめます。日付や数字には出典を添え、報道だけが根拠のものは書き分けます。</p>
 					</li>
 					<li class="pillar">
 						<span class="pillar-num">03</span>
@@ -110,30 +111,133 @@
 				<p class="eyebrow eyebrow--light">Protocols</p>
 				<h2 id="protocols-title">追いかけている規格</h2>
 				<p class="section-intro">
-					AIの「つながり方」をめぐる規格は、いまも増え続けています。名前が似ていても中身が違うものもあります。
-					Protokollaでは、特定の会社や製品に偏らず、AI関連の通信・連携の規格を広く扱います。
+					AIの「つながり方」をめぐる規格は、道具やデータとの接続から、エージェント同士の連携、買い物や決済、認証、Webのあり方まで広がり、いまも増え続けています。
+					Protokollaでは、特定の会社や製品に偏らず、特に動きの大きい10の規格を中心に、周辺の規格もウォッチしています。
 				</p>
 				<div class="protocol-grid">
 					<article class="protocol-card">
+						<p class="protocol-layer">つなぐ</p>
 						<p class="protocol-tag">MCP</p>
 						<h3>Model Context Protocol</h3>
-						<p>AIアプリと、外部のツールやデータをつなぐための共通ルール。どのAIからでも同じ方法でサービスにつなげる「共通の差し込み口」を目指した規格です。</p>
+						<p>AIアプリと外部のツールやデータをつなぐ「共通の差し込み口」。現在はLinux Foundation傘下のAgentic AI Foundation(AAIF)のもとで運営されています。</p>
 					</article>
 					<article class="protocol-card">
+						<p class="protocol-layer">画面</p>
+						<p class="protocol-tag">MCP Apps</p>
+						<h3>MCPの拡張</h3>
+						<p>MCPのツールが、AIとの対話画面の中にボタンやフォームなどのUIを表示できるようにする拡張です。</p>
+					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">つなぐ</p>
+						<p class="protocol-tag">Agent Skills</p>
+						<h3>エージェント向けスキル形式</h3>
+						<p>手順書やスクリプト、資料をひとまとめにして、AIに仕事のやり方を渡すための形式。Anthropic発で、AAIFに移管されました。</p>
+					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">エージェント同士</p>
 						<p class="protocol-tag">A2A</p>
 						<h3>Agent2Agent Protocol</h3>
-						<p>AIエージェント同士が、お互いの得意なことを知り、仕事を頼み合うための規格。作った会社や仕組みが違うエージェントの連携を目指しています。</p>
+						<p>別々の会社が作ったエージェント同士が、得意なことを知らせ合い、仕事を頼み合うための規格。Google発です。</p>
 					</article>
 					<article class="protocol-card">
+						<p class="protocol-layer">買い物・決済</p>
 						<p class="protocol-tag">ACP</p>
-						<h3>同じ略称の、いくつかの規格</h3>
-						<p>エディタとコーディングエージェントをつなぐもの、AIによる買い物の手続きを定めるものなど、「ACP」と呼ばれる規格は複数あります。違いも含めて整理します。</p>
+						<h3>Agentic Commerce Protocol</h3>
+						<p>AIとの対話の中で買い物を完結させるための規格。OpenAIとStripeが公開しました。</p>
 					</article>
-					<article class="protocol-card protocol-card--more">
-						<p class="protocol-tag">and more</p>
-						<h3>その周辺の動き</h3>
-						<p>エージェントの決済や認証、画面との連携、規格を運営する団体や仕様の改訂まで。AIがつながるために必要なルール全般を追いかけます。</p>
+					<article class="protocol-card">
+						<p class="protocol-layer">買い物・決済</p>
+						<p class="protocol-tag">UCP</p>
+						<h3>Universal Commerce Protocol</h3>
+						<p>GoogleとShopifyが進める、エージェントによる購買の共通規格。いま最も更新が活発な規格のひとつです。</p>
 					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">買い物・決済</p>
+						<p class="protocol-tag">AP2</p>
+						<h3>Agent Payments Protocol</h3>
+						<p>「この条件なら買ってよい」という委任(マンデート)をAIに持たせ、代理での支払いを安全に行うためのGoogle発の規格です。</p>
+					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">買い物・決済</p>
+						<p class="protocol-tag">x402</p>
+						<h3>HTTP 402 による支払い</h3>
+						<p>HTTPの「402 Payment Required」を使い、APIやページの利用ごとに即時に支払う規格。Coinbase発で、x402 Foundationが推進しています。</p>
+					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">Web</p>
+						<p class="protocol-tag">WebMCP</p>
+						<h3>Web Model Context Protocol</h3>
+						<p>Webページが自分の機能を、ブラウザの中のAIに道具として渡す仕組み。Chromeで先行して試せる段階です。</p>
+					</article>
+					<article class="protocol-card">
+						<p class="protocol-layer">Web</p>
+						<p class="protocol-tag">llms.txt</p>
+						<h3>AI向けのサイト案内</h3>
+						<p>AIに読んでもらうために、サイトの要点や重要なページをまとめておくファイルです。</p>
+					</article>
+				</div>
+				<p class="protocol-note">
+					<strong>「ACP」は3つあります。</strong>
+					ここでのACPは、OpenAIとStripeのAgentic Commerce Protocolです。Zed発のAgent Client Protocolは下のウォッチ中に入れています。IBM発のAgent Communication Protocolは、A2Aに統合されました。
+				</p>
+				<div class="watch">
+					<h3 class="watch-title">ウォッチ中</h3>
+					<p class="watch-intro">主役の10規格のほかにも、次の規格の最新状況を追っています。</p>
+					<div class="watch-grid">
+						<div class="watch-group">
+							<h4>つなぐ</h4>
+							<ul>
+								<li><strong>AGENTS.md</strong><span>コーディングAIにリポジトリの作法を伝えるファイル</span></li>
+								<li><strong>Open Responses</strong><span>各社のLLMのAPIをそろえる共通仕様</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>エージェント同士</h4>
+							<ul>
+								<li><strong>Agent Client Protocol</strong><span>エディタとコーディングエージェントをつなぐ規格(Zed発)</span></li>
+								<li><strong>ANP</strong><span>分散IDで、知らない相手同士のエージェントをつなぐ構想</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>画面</h4>
+							<ul>
+								<li><strong>AG-UI</strong><span>エージェントとアプリ画面の間でやり取りするイベント規格</span></li>
+								<li><strong>A2UI</strong><span>エージェントが表示したい画面を宣言的に返す仕組み</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>買い物・決済</h4>
+							<ul>
+								<li><strong>Visa Intelligent Commerce / Trusted Agent Protocol</strong><span>カード会社側でのエージェントの確認と支払い</span></li>
+								<li><strong>Mastercard Agent Pay</strong><span>エージェント向けのカード決済の仕組み</span></li>
+								<li><strong>MPP</strong><span>Machine Payments Protocol。機械同士の少額決済</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>認証・身元</h4>
+							<ul>
+								<li><strong>MCPの認可(OAuth 2.1)</strong><span>誰の代理で、何をしてよいかを決める部分</span></li>
+								<li><strong>IETFのエージェント認証ドラフト</strong><span>エージェントの認証をめぐる標準化の議論</span></li>
+								<li><strong>Web Bot Auth</strong><span>ボットが署名で身元を名乗る仕組み</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>Web</h4>
+							<ul>
+								<li><strong>NLWeb</strong><span>サイトを対話で問い合わせられるようにする仕組み</span></li>
+								<li><strong>IETF aipref / Content Signals</strong><span>AIによる利用の可否を意思表示する仕組み</span></li>
+								<li><strong>RSL / Pay per crawl</strong><span>AIクローラーからライセンス料や閲覧料を受け取る仕組み</span></li>
+							</ul>
+						</div>
+						<div class="watch-group">
+							<h4>運用・その他</h4>
+							<ul>
+								<li><strong>OpenTelemetry 生成AI規約</strong><span>エージェントの動作記録をそろえる計測の規約</span></li>
+								<li><strong>OpenEnv / OpenSandbox</strong><span>エージェントの実行環境まわりのAAIFプロジェクト</span></li>
+								<li><strong>ERC-8004</strong><span>ブロックチェーン上でのエージェントの身元</span></li>
+							</ul>
+						</div>
+					</div>
 				</div>
 			</div>
 		</section>
@@ -144,8 +248,8 @@
 					<p class="eyebrow">Articles</p>
 					<h2 id="articles-title">記事はnoteで</h2>
 					<p class="section-intro">
-						規格の成り立ちや最新の動き、使い方の解説などの記事は、noteで公開しています。
-						いまは、MCPが生まれてから標準になるまでを一次情報でたどる連載「MCPの2年史」を進めています。
+						記事はnoteで公開しています。毎週の動きは「週刊Protokolla」で、深く掘り下げたテーマは特集としてnoteのマガジンにまとめます。
+						最初の特集は、MCPが生まれてから標準になるまでを一次情報でたどる連載「MCPの2年史」です。
 					</p>
 					<ul class="article-list">
 						<li><a href="https://note.com/protokolla/n/nb80457422897" target="_blank" rel="noopener"><span class="article-num">第1回</span>誕生 ── AIが「つながらなかった」時代と、2024年11月25日</a></li>
