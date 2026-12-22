@@ -587,7 +587,7 @@ h3 {
 		font-size: 0.82rem;
 	}
 
-	.nav-links a:not(:last-child) {
+	.nav-links a:nth-child(-n+3) {
 		display: none;
 	}
 
