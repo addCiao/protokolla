@@ -1,0 +1,125 @@
+{
+  "facts": [
+    {
+      "key": "通常送料無料ライン",
+      "value": "5,500円以上",
+      "url": "https://osaji.net/",
+      "quote": "7,700円（税込）以上のお買い上げでギフトラッピングバッグをお届けします。"
+    },
+    {
+      "key": "ギフトバッグプレゼント条件",
+      "value": "7,700円（税込）以上",
+      "url": "https://osaji.net/",
+      "quote": "7,700円（税込）以上のお買い上げでギフトラッピングバッグをお届けします。"
+    },
+    {
+      "key": "エンリッチバイオセラム通常価格",
+      "value": "5,390円（税込）",
+      "url": "https://osaji.net/products/enrichbioserum",
+      "quote": "エンリッチバイオセラム\n 通常価格 \n ¥5,390\n (税込)"
+    },
+    {
+      "key": "エンリッチバイオセラム送料無料条件",
+      "value": "5,500円（税込）以上（沖縄県除く）",
+      "url": "https://osaji.net/products/enrichbioserum",
+      "quote": "5,500円（税込）以上で送料無料 （沖縄県除く）"
+    },
+    {
+      "key": "ニュアンス フェイスカラー通常価格",
+      "value": "3,300円（税込）",
+      "url": "https://osaji.net/products/facecolor",
+      "quote": "ニュアンス フェイスカラー\n 通常価格 \n ¥3,300\n (税込)"
+    },
+    {
+      "key": "創立者茂田正和の生年",
+      "value": "1978年11月",
+      "url": "https://osaji.net/pages/about",
+      "quote": "茂田正和 1978年11月生まれ"
+    },
+    {
+      "key": "書籍『42歳になったらやめる美容、はじめる美容』定価",
+      "value": "1,650円（税込）",
+      "url": "https://osaji.net/pages/about",
+      "quote": "定価：1,650円（税込）"
+    },
+    {
+      "key": "書籍『食べる美容』定価",
+      "value": "1,980円（税込）",
+      "url": "https://osaji.net/pages/about",
+      "quote": "定価：1,980円（税込）"
+    },
+    {
+      "key": "hisn クレンジングオイル価格",
+      "value": "4,620円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン クレンジングオイル 150mL ／ ¥4,620（税込）"
+    },
+    {
+      "key": "hisn ウォッシングフォーム価格",
+      "value": "4,180円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン ウォッシングフォーム 160mL ／ ¥4,180（税込）"
+    },
+    {
+      "key": "hisn リンクルローション価格",
+      "value": "5,280円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルローション 120mL ／ ¥5,280（税込）"
+    },
+    {
+      "key": "hisn ディープリペアセラム価格",
+      "value": "8,800円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン ディープリペアセラム 50mL ／ ¥8,800（税込）"
+    },
+    {
+      "key": "hisn リンクルクリーム価格",
+      "value": "6,600円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルクリーム 50g ／ ¥6,600（税込）"
+    },
+    {
+      "key": "hisn リンクルアイクリーム価格",
+      "value": "6,050円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルアイクリーム 20g ／ ¥6,050（税込）無香料"
+    },
+    {
+      "key": "通常送料（本州等）",
+      "value": "550円（5,500円未満の場合）",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "5,500円(税込)以上のご注文で無料となり、5,500円(税込)未満の場合は、1配送につき550円の送料を別途いただいております。"
+    },
+    {
+      "key": "沖縄県の送料",
+      "value": "660円（5,500円以上）、1,200円（5,500円未満）",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "※沖縄県は5,500円(税込)以上のご注文で660円となり、5,500円(税込)未満の場合は、1配送につき1,200円の送料を別途いただいております。"
+    },
+    {
+      "key": "誕生日特典",
+      "value": "送料無料クーポンと550ポイント",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "誕生月の1日に、「送料無料クーポン」と「550ポイント」をご登録のメールアドレス宛にお送りします。"
+    },
+    {
+      "key": "バースデークーポン有効期限",
+      "value": "お誕生日月の1日から60日間",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "お誕生日月の1日にクーポンが付与され、その日を起点として60日間ご利用いただけます。"
+    }
+  ],
+  "site_id": "osaji",
+  "pages": [
+    "https://osaji.net/",
+    "https://osaji.net/products/enrichbioserum",
+    "https://osaji.net/products/facecolor",
+    "https://osaji.net/pages/about",
+    "https://osaji.net/blogs/feature",
+    "https://osaji.net/blogs/feature/special-interview-hisn",
+    "https://osaji.net/blogs/feature/osaji-journal-special-column-kako-%E5%AE%89%E8%97%A4%E6%98%8E%E6%97%A5%E7%94%9F",
+    "https://osaji.net/blogs/feature/osaji-journal-special-column-3",
+    "https://osaji.net/blogs/feature/osaji-journal-special-column-2",
+    "https://osaji.net/pages/qa"
+  ]
+}

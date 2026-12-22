@@ -1,0 +1,12 @@
+The attached reference images are finished pages of the same series. Use them for the style and the motifs: ink, paper, line quality, hatching. The composition is new.
+
+A page from Leonardo da Vinci's notebook: brown iron-gall ink, single color, on pale cream laid paper with subtle foxing; exploratory pen strokes, thin construction lines, light parallel hatching, unfinished and alive.
+
+Title image for a weekly observation log that records what artificial intelligence got connected with each week. The idea: an astronomer's hand-drawn star chart, in which the stars are things and the constellations are connections.
+Main drawing: a loose constellation map spread over the upper two thirds and the right side of the page. About fourteen nodes, small ringed dots like those in image 3, of three different sizes, joined by thin straight and slightly curved pen lines into one open network. One node, at about 58% of the width and 42% of the height, is the largest and most connected: a small oil lamp with a flame, as in image 1, inside a thin circle. At seven or eight of the other nodes a tiny careful sketch sits on or beside the dot, showing what is connected: a key, a closed book, a sealed letter, a small market stall with an awning, a coin, a pair of small drawers, and two further small oil lamps. The remaining nodes are plain dots. Two or three connections are drawn dashed, as if only just observed.
+Behind it, very faint: a few large concentric arcs and some radial lines of a celestial chart, centred on the lamp. Here and there small observation marks: a tiny cross, a small circle around a dot, a short arrow.
+The passing of weeks: along the outermost large arc at the right runs a regular scale of small tick marks, every fourth tick a little longer, like the graduated limb of an astrolabe; a few ticks carry a small dot. No numbers on it.
+Clear and uncluttered, with open paper between the nodes; readable at small size.
+EMPTY CORNER: the bottom-left corner, the left 40% of the width and the bottom 33% of the height, is completely plain blank paper: no lines, no arcs, no nodes, no shadows. It is reserved for a title.
+ABSOLUTELY NO WRITING: no words, no letters, no numbers, no labels, no signature, no pseudo-script, no mirror writing anywhere, even though the reference images contain some.
+Wide landscape 1280 x 670, no cropping, no added margin. No red, no second color, no ornaments, no borders, no frame, no blackletter. Not a photo, not 3D, not flat vector.

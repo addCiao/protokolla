@@ -1,0 +1,19 @@
+Two reference images are attached.
+Image 1 (guide-03-v5.png) is the exact layout guide: a precise plan of positions. Follow its geometry strictly, as if tracing over it on a light table: same horizontal and vertical position of every spring, dashed line, axis tick, year and name. It is a measured chronology, so horizontal positions must not drift. Ignore its flat mechanical drawing style and its font.
+Image 2 (03-final-v4.png) is the style reference: copy its paper, ink, handwriting, pen quality and mood exactly, but NOT its positions.
+
+Redraw the plan of Image 1 as a finished drawing in the hand of Image 2: a page from Leonardo da Vinci's notebook (like the Codex Atlanticus), brown iron-gall ink, single color, on pale cream laid paper with subtle foxing, fine exploratory pen strokes, light parallel hatching, unfinished and alive.
+
+Positions as fractions of the image width (from the left edge):
+- Time axis: one thin hand-ruled horizontal ink line at 86.6% of the height, from 3% to 78%, then a dotted line on to 96%, open-ended. Large ticks at 4.7% (year 2024), 29.1% (year 2025), 53.6% (year 2026), each with its year handwritten centred directly under it. Small even monthly ticks, eleven between each pair of large ticks, as in the guide.
+- Springs, each a small dark swirl of ink: MCP at 26.7% (clearly LEFT of the 2025 tick), height 60%. A2A at 35.9%, height 47%. AP2 at 46.5%, height 37%. ACP at 47.3%, height 68%, a hair to the RIGHT of AP2 and far below it. UCP at 54.4% (just right of the 2026 tick), height 79%.
+- From each of the five springs one thin vertical dashed construction line drops straight down to the axis. AP2's and ACP's dashed lines meet the axis very close together, side by side, AP2's on the left. No other dashed verticals.
+
+Before each spring (to its LEFT): four or five very faint, thin, broken, tentative strokes, like dry silverpoint or pencil under-drawing, dotted and interrupted, wandering and searching from the left and gathering into the swirl. This is quiet work going on before the public announcement. They are much paler and thinner than everything after the spring, start in empty paper, touch no other current, and have the lengths shown in the guide.
+After each spring (to its RIGHT): one confident, dark, continuous ribbon of close parallel pen strokes, like a lock of hair or a stream of water, with light hatching. The change from faint broken searching lines to a firm ink current happens exactly at the swirl and must be obvious at first glance.
+
+The five ribbons flow to the right side by side, bend, weave over and under one another like braided river channels, and drift apart again: a crowded, restless, contested field with no winner and no center. There are exactly five ribbons; each keeps its own identity, never merges, never splits, never branches out of another. No spring touches or grows out of another ribbon. No common trunk, no tree, no hub, no parent and child. No arrows, no arrowheads. All ribbons fade out unfinished before the right page edge. At the far right, four very thin faint short lines without names start from their own tiny separate points in empty paper, as in the guide.
+
+Keep the top-right corner (the right 35% of the width and the top 30% of the height) completely plain blank paper.
+
+Words exactly: "Now and Next", "MCP", "A2A", "AP2", "ACP", "UCP", "2024", "2025", "2026". Each appears exactly once, spelled exactly, in the small italic handwriting of Image 2. "Now and Next" is a modest heading at the top left with a light underline stroke. Each name sits just beside its own spring as in the guide. No other letters or numbers, no month names, no mirror writing, no red, no ornaments, no borders. Wide landscape, exactly the framing and proportions of Image 1 (1280 x 670), no cropping, no added margin. Not a photo, not 3D, not flat vector, not an infographic.

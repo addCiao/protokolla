@@ -1,0 +1,107 @@
+{
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "株式会社 ユーキャン",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "商号 株式会社 ユーキャン"
+    },
+    {
+      "key": "創立年",
+      "value": "1954年（昭和29年）6月",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "創立 1954年（昭和29年）6月"
+    },
+    {
+      "key": "所在地",
+      "value": "東京都新宿区高田馬場4-2-38",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "所在地 〒169-0075 東京都新宿区高田馬場4-2-38"
+    },
+    {
+      "key": "累計受講者数",
+      "value": "1,000万人以上",
+      "url": "https://www.u-can.co.jp/",
+      "quote": "累計受講者数は 1,000 万人 以上"
+    },
+    {
+      "key": "宅地建物取引士講座 費用(一括)",
+      "value": "64,000 円",
+      "url": "https://www.u-can.co.jp/%E8%AE%85%E5%BB%BA/cost/",
+      "quote": "一括払い： 64,000 円"
+    },
+    {
+      "key": "宅地建物取引士講座 費用(分割)",
+      "value": "4,980 円× 13 回(13ヵ月) 総計： 64,740 円",
+      "url": "https://www.u-can.co.jp/%E8%AE%85%E5%BB%BA/cost/",
+      "quote": "分割払い： 4,980 円× 13 回(13ヵ月) = 総計： 64,740 円"
+    },
+    {
+      "key": "行政書士講座 費用(一括)",
+      "value": "69,000 円",
+      "url": "https://www.u-can.co.jp/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB/cost/",
+      "quote": "一括払い： 69,000 円"
+    },
+    {
+      "key": "行政書士講座 費用(分割)",
+      "value": "4,980 円× 14 回(14ヵ月) 総計： 69,720 円",
+      "url": "https://www.u-can.co.jp/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB/cost/",
+      "quote": "分割払い： 4,980 円× 14 回(14ヵ月) = 総計： 69,720 円"
+    },
+    {
+      "key": "ファイナンシャルプランナー(FP)講座 費用(一括)",
+      "value": "66,000 円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "一括払い 66,000 円"
+    },
+    {
+      "key": "ファイナンシャルプランナー(FP)講座 費用(分割)",
+      "value": "4,760 円× 14 回(14ヵ月) 総計:66,640円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "分割払い 4,760 円× 14 回 (14ヵ月) 総計:66,640円"
+    },
+    {
+      "key": "スポーツ栄養プランナー講座 費用(一括)",
+      "value": "44,000 円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp",
+      "quote": "一括払い 44,000 円"
+    },
+    {
+      "key": "スポーツ栄養プランナー講座 費用(分割)",
+      "value": "8,900 円× 5 回(5ヵ月) 総計:44,500円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp",
+      "quote": "分割払い 8,900 円× 5 回 (5ヵ月) 総計:44,500円"
+    },
+    {
+      "key": "送料条件",
+      "value": "送料当社負担",
+      "url": "https://www.u-can.co.jp/%E8%AE%85%E5%BB%BA/cost/",
+      "quote": "送料は当社が負担致します。"
+    },
+    {
+      "key": "返品期限",
+      "value": "教材到着後8日以内",
+      "url": "https://www.u-can.co.jp/%E8%AE%85%E5%BB%BA/cost/",
+      "quote": "教材到着後8日以内であればご返品いただけます"
+    },
+    {
+      "key": "教育訓練給付金(一般教育訓練)",
+      "value": "修了時点までに実際に支払った学費の20％(上限10万円)が支給される",
+      "url": "https://www.u-can.co.jp/common/html/institution.html",
+      "quote": "修了時点までに実際に支払った学費の20％(上限10万円)が支給される制度です。"
+    }
+  ],
+  "site_id": "ucan",
+  "pages": [
+    "https://www.u-can.co.jp/",
+    "https://www.u-can.co.jp/company/news/202503priceup.html",
+    "https://www.u-can.co.jp/%E5%AE%85%E5%BB%BA/cost/",
+    "https://www.u-can.co.jp/%E8%A1%8C%E6%94%BF%E6%9B%B8%E5%A3%AB/cost/",
+    "https://www.u-can.co.jp/common/html/institution.html",
+    "https://www.u-can.co.jp/company/info.html",
+    "https://www.u-can.co.jp/company/reference.html?il=[reference]top_headmenu",
+    "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+    "https://www.u-can.co.jp/course/data/in_html/50/?il=[kitty][50]top_otoku_cp",
+    "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp"
+  ]
+}

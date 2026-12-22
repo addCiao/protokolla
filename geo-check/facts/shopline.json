@@ -1,0 +1,131 @@
+{
+  "site_id": "shopline",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "key": "会社名",
+      "value": "SHOPLINE Japan株式会社",
+      "url": "https://jp.shopline.com/about",
+      "quote": "会社名 SHOPLINE Japan株式会社"
+    },
+    {
+      "key": "設立年",
+      "value": "2023年10月",
+      "url": "https://jp.shopline.com/about",
+      "quote": "設立年 2023年10月"
+    },
+    {
+      "key": "所在地",
+      "value": "東京都千代田区麹町６丁目2−６ PMO麹町4階 H1O麹町409",
+      "url": "https://jp.shopline.com/about",
+      "quote": "所在地 東京都千代田区麹町６丁目2−６ PMO麹町4階 H1O麹町409"
+    },
+    {
+      "key": "代表取締役",
+      "value": "大山 廣貴",
+      "url": "https://jp.shopline.com/about",
+      "quote": "代表取締役 大山 廣貴"
+    },
+    {
+      "key": "初期費用",
+      "value": "0円",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "月額4,033円から、初期費用0円。"
+    },
+    {
+      "key": "無料体験期間",
+      "value": "14日間",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "クレジットカード登録なしで、14日間お試しいただけます。"
+    },
+    {
+      "key": "スタータープラン月額費用",
+      "value": "4,840円/月（月払い）、4,033円/月（年払い）",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "¥ 4,840 /月"
+    },
+    {
+      "key": "エッセンシャルプラン月額費用",
+      "value": "13,090円/月（月払い）、10,908円/月（年払い）",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "¥ 13,090 /月"
+    },
+    {
+      "key": "プレミアムプラン月額費用",
+      "value": "44,440円/月（月払い）、37,033円/月（年払い）",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "¥ 44,440 /月"
+    },
+    {
+      "key": "料金表記の税区分",
+      "value": "税抜",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "※表示価格はすべて税抜き価格となります。"
+    },
+    {
+      "key": "スタータープランのスタッフアカウント数",
+      "value": "最大5名",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "スタッフアカウント：最大5名"
+    },
+    {
+      "key": "エッセンシャルプランのスタッフアカウント数",
+      "value": "最大35名",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "スタッフアカウント：最大35名"
+    },
+    {
+      "key": "プレミアムプランのスタッフアカウント数",
+      "value": "最大100名",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "スタッフアカウント：最大100名"
+    },
+    {
+      "key": "エンタープライズプランのスタッフアカウント数",
+      "value": "無制限",
+      "url": "https://jp.shopline.com/pricing",
+      "quote": "スタッフアカウント：無制限"
+    },
+    {
+      "key": "料金改定の適用開始日",
+      "value": "2025年4月1日",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2025%E5%B9%B44%E6%9C%881%E6%97%A5%E5%AE%9F%E6%96%BD%E3%81%AE%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "quote": "適用開始日: 2025年4月1日（火）"
+    },
+    {
+      "key": "主なサービス・機能",
+      "value": "オンラインストア、POS、ブランドアプリ、ストア構築、集客・マーケティング、越境販売、顧客管理・CRM、管理・運営",
+      "url": "https://jp.shopline.com/",
+      "quote": "サービス オンラインストア POS ブランドアプリ 機能 ストア構築 スピード開店 ストア移行 ストアデザイン 集客・マーケティング"
+    },
+    {
+      "key": "料金改定の発表日",
+      "value": "2025年1月15日",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2025%E5%B9%B44%E6%9C%881%E6%97%A5%E5%AE%9F%E6%96%BD%E3%81%AE%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "quote": "発表日: 2025年1月15日（水）"
+    },
+    {
+      "key": "スタータープラン月額費用(年払い・改定前)",
+      "value": "¥3,625（¥43,500/年）",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2025%E5%B9%B44%E6%9C%881%E6%97%A5%E5%AE%9F%E6%96%BD%E3%81%AE%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "quote": "改定前 ¥3,625（¥43,500/年）"
+    },
+    {
+      "key": "スタータープランサービス利用料",
+      "value": "2.0%（変更なし）",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2025%E5%B9%B44%E6%9C%881%E6%97%A5%E5%AE%9F%E6%96%BD%E3%81%AE%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "quote": "2.0% 2.0% （変更なし）"
+    },
+    {
+      "key": "サポート営業時間",
+      "value": "月曜日から金曜日 10AMから7PM",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137-%E9%87%8D%E8%A6%81%E3%81%AA%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B-2025%E5%B9%B44%E6%9C%881%E6%97%A5%E5%AE%9F%E6%96%BD%E3%81%AE%E6%96%99%E9%87%91%E3%83%97%E3%83%A9%E3%83%B3%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "quote": "営業時間：月曜日から金曜日 10AMから7PM"
+    },
+    {
+      "key": "改定前の料金(2025年3月まで)",
+      "value": "スターター月4,400円、エッセンシャル月11,900円、プレミアム月40,400円(月払い・税抜)。サービス利用料はエッセンシャル0.8%→1.5%、プレミアム0.4%→1.0%に。2025年4月1日改定",
+      "url": "https://help.shopline.com/hc/ja/articles/42276689178137"
+    }
+  ]
+}

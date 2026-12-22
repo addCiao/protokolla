@@ -1,0 +1,107 @@
+{
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "ミクステンド株式会社",
+      "url": "https://timerex.net/feature/security",
+      "quote": "TimeRexを運営するミクステンド株式会社は、情報セキュリティマネジメントシステムの国際標準規格である「ISO27001」の認証を取得しています。"
+    },
+    {
+      "key": "フリープラン価格",
+      "value": "¥0 (ずっと無料)",
+      "url": "https://timerex.net/",
+      "quote": "フリー ずっと無料で利用できます ¥ 0"
+    },
+    {
+      "key": "ベーシックプラン月額料金(月払い)",
+      "value": "¥900（税抜）",
+      "url": "https://timerex.net/",
+      "quote": "ベーシック ¥ 750 月払いの場合：¥900（税抜）"
+    },
+    {
+      "key": "ベーシックプラン月額料金(年払い)",
+      "value": "¥750（税抜）",
+      "url": "https://timerex.net/",
+      "quote": "ベーシック ¥ 750 月払いの場合：¥900（税抜）"
+    },
+    {
+      "key": "プレミアムプラン月額料金(月払い)",
+      "value": "¥1,500（税抜）",
+      "url": "https://timerex.net/",
+      "quote": "プレミアム ¥ 1,250 月払いの場合：¥1,500（税抜）"
+    },
+    {
+      "key": "プレミアムプラン月額料金(年払い)",
+      "value": "¥1,250（税抜）",
+      "url": "https://timerex.net/",
+      "quote": "プレミアム ¥ 1,250 月払いの場合：¥1,500（税抜）"
+    },
+    {
+      "key": "年払い割引率",
+      "value": "16%の割引",
+      "url": "https://timerex.net/plan",
+      "quote": "年払い [16%の割引 が適用されます ]"
+    },
+    {
+      "key": "フリープランのチーム参加人数制限",
+      "value": "100人まで",
+      "url": "https://timerex.net/",
+      "quote": "フリープランでは、100人までチームに参加可能です。"
+    },
+    {
+      "key": "フリープランのスケジュール考慮人数制限",
+      "value": "2人まで",
+      "url": "https://timerex.net/",
+      "quote": "フリープランでは、2人までのスケジュールを考慮した日程調整に対応しています。"
+    },
+    {
+      "key": "必要なアカウント",
+      "value": "Googleアカウント（G Suite含む）もしくはMicrosoftアカウント",
+      "url": "https://timerex.net/plan",
+      "quote": "カレンダーが利用できるGoogleアカウント（G Suite含む）、もしくはMicrosoftアカウントがあればすぐにご利用可能です。"
+    },
+    {
+      "key": "支払い方法",
+      "value": "クレジットカードまたは請求書",
+      "url": "https://timerex.net/plan",
+      "quote": "クレジットカードまたは請求書でのお支払いが可能です。"
+    },
+    {
+      "key": "請求書払いの条件",
+      "value": "法人のお客様でプレミアムプランを年間契約（2ライセンス以上）される場合",
+      "url": "https://timerex.net/plan",
+      "quote": "請求書払いは、法人のお客様でプレミアムプランを年間契約（2ライセンス以上）される場合に限りご利用いただけます。"
+    },
+    {
+      "key": "セキュリティ認証",
+      "value": "ISO27001認証取得",
+      "url": "https://timerex.net/",
+      "quote": "国際標準規格ISO27001認証取得の安全な日程調整ツール"
+    },
+    {
+      "key": "連携可能なWeb会議ツール",
+      "value": "Zoom、Microsoft Teams、Google Meet",
+      "url": "https://timerex.net/feature/video-conferencing-integrations",
+      "quote": "Zoom・Microsoft Teams・Google Meetとの連携が可能です。"
+    },
+    {
+      "key": "登録者数",
+      "value": "60万人突破",
+      "url": "https://timerex.net/",
+      "quote": "登録者数60万人突破！業界を代表する企業様にご導入いただいております。"
+    }
+  ],
+  "site_id": "timerex",
+  "pages": [
+    "https://timerex.net/",
+    "https://timerex.net/plan",
+    "https://timerex.net/feature",
+    "https://timerex.net/feature/types-of-scheduling",
+    "https://timerex.net/feature/list-available-slots",
+    "https://timerex.net/feature/video-conferencing-integrations",
+    "https://timerex.net/feature/integrations",
+    "https://timerex.net/feature/productivity",
+    "https://timerex.net/feature/security",
+    "https://timerex.net/feature/for-guests"
+  ]
+}

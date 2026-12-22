@@ -1,0 +1,1333 @@
+Reading additional input from stdin. Close stdin to start the turn.
+OpenAI Codex v0.179.0
+--------
+workdir: C:\dev\protokolla\reviews\codex-weekly
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: read-only
+reasoning effort: high
+reasoning summaries: none
+session id: 01a297a8-8946-7341-a7de-75c3ee96e59d
+--------
+user
+あなたは日本語ニュースレター「週刊Protokolla」(AIの接続規格=MCP、A2A、UCP、ACP、AP2、x402、WebMCP、llms.txt、Agent Skillsなど、とGEO/LLMOを追う週刊誌。noteで公開)の編集レビュアーです。原稿は絶対に書き換えず、ファイルも作らず、指摘と修正案だけを日本語で返してください。
+
+編集長(Daiさん)の方針:
+- 単なるまとめニュースは価値がない。どの段も最低限「文脈 / 誰がどんな一手を(対になる他社と並べて) / 反応 / この先、何の可能性が高まったか」を書く。
+- 構成: A型(深掘りニュース)3本 + C型の短い論考(今週の視点) + 論文から2本 + 来週の予定。
+- 各段(今週の視点・3本・論文2本)の見出し下に、星5つ0.5刻みの「衝撃度」を付ける。盛らない。
+- 編集部メモ(Daiさんの一言)を3か所に入れる。
+- 読者は非エンジニアやマーケ担当者も含む。読みやすさ重視。
+
+レビュー観点(この順に):
+1. 方針への適合(上の各要件を満たしているか、欠けている段・要素はどこか)
+2. 事実の誤り・裏付けの弱い記述(日付、製品名、バージョン、企業の動き、出典の強さ。web検索が使えるなら一次情報で確かめ、確かめたか推測かを明記)
+3. 読みやすさ(文の長さ、専門用語の説明、段の流れ、見出し)
+
+出力形式: 最初に総評3行。次に重大度(高/中/低)順の指摘リスト。各指摘に「場所(ファイル名と見出し or 引用)」「問題」「修正案(具体的な文案)」を付ける。今日は2026年12月21日です。
+
+対象: 創刊号。issue01/B-map-explainer.md が本文(公開予定の原稿)、issue01/00-status-check.md は編集部が事実確認に使った規格ごとの現状メモ。本文の記述が状況メモや一次情報と食い違っていないかも見てください。なお創刊号は方針確定前に書かれたため、第2号のフォーマット(skill/references/template.md)との差分も「創刊号で直せる範囲」として指摘してください。
+codex
+本文、現状メモ、第2号テンプレートを照合し、公開判断に関わる記述から一次情報を確認します。ファイルは変更・作成せず、指摘と修正案だけを返します。
+exec
+"C:\\Program Files\\PowerShell\\7\\pwsh.exe" -Command "Select-String -Path C:\\Users\\dai\\.codex\\memories\\MEMORY.md -Pattern 'protokolla|週刊Protokolla|B-map-explainer'; Get-ChildItem -Name; Get-Item issue01/B-map-explainer.md,issue01/00-status-check.md,skill/references/template.md | Select-Object Name,Length" in C:\dev\protokolla\reviews\codex-weekly
+ succeeded in 1331ms:
+issue01
+issue02
+skill
+log-issue01.txt
+log-issue02.txt
+p1.txt
+p2.txt
+prompt-common.txt
+result-issue01.md
+result-issue02.md
+
+Name               Length
+----               ------
+B-map-explainer.md   9046
+00-status-check.md  10739
+template.md          2698
+
+
+exec
+"C:\\Program Files\\PowerShell\\7\\pwsh.exe" -Command 'foreach ($file in @('"'issue01/B-map-explainer.md','issue01/00-status-check.md','skill/references/template.md')) { "'$file; $line=0; Get-Content $file -Encoding UTF8 | ForEach-Object { '"'{0,3} {1}' -f (++"'$line), $_ } }' in C:\dev\protokolla\reviews\codex-weekly
+ succeeded in 1247ms:
+issue01/B-map-explainer.md
+  1 <!-- 案B: やさしい解説・地図型。創刊号なので「全体の地図」を見せ、今週の動きを地図の上に置く。非エンジニアやマーケ担当者向け。少し語りかける文体 -->
+  2 # 週刊Protokolla 創刊号 AIの「つながり」の地図(2026年12月版)と、今週動いた場所
+  3 
+  4 はじめまして、Protokolla編集部です。このニュースレターは、AIが何とどうつながったかを毎週日本語でお届けします。創刊号なので、まず全体の地図を1枚お見せして、そのうえで今週どこが動いたかを書きます。
+  5 
+  6 > **編集部メモ①** 勢いに乗ってきた規格も、まだ勢いに乗れていない規格も、これから出てくる規格も。その今と行方を追っていきます。
+  7 
+  8 ## 1枚でわかる、AIのつながりの地図
+  9 
+ 10 AIの「つながり」の規格は、つなぐ相手で4つに分けると見通しがよくなります。
+ 11 
+ 12 ![AIの「つながり」の地図](img/connection-map.png)
+ 13 
+ 14 <!-- 画像の代わりに文字で載せる場合の表
+ 15 | つなぐ相手 | 規格 | ひとことで |
+ 16 | --- | --- | --- |
+ 17 | 道具・データ | MCP、MCP Apps、Agent Skills | AIに道具を持たせ、画面を出させ、仕事の手順を教える |
+ 18 | ほかのAI | A2A | AI同士が仕事を頼み合う |
+ 19 | お店・お金 | ACP、UCP、AP2、x402 | AIが買い物をし、支払う |
+ 20 | ウェブサイト | WebMCP、llms.txt | サイトがAIに「ここはこう使って」と伝える |
+ 21 -->
+ 22 
+ 23 今週、いちばん動いたのは「お店・お金」の段でした。
+ 24 
+ 25 ## お店・お金:AIの買い物は、広告とECの中から始まった
+ 26 
+ 27 12月10日、GoogleはYouTube広告から直接買える決済を米国で一般提供しました([Google公式ブログ](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/))。11月23日にはShopifyが、ChatGPTの中で買い物を完了できる機能を対象店舗で初期設定オンにしています([onlinemarktplatz.de](https://onlinemarktplatz.de/296233/agentischer-chatgpt-checkout-shopify/))。
+ 28 
+ 29 どちらも、裏で使われているのはUCPです。「AIで買い物」と聞くとChatGPTの中で完結する姿を想像しがちですが、実際には広告やECの仕組みの中から先に広がっています。日本ではまだ使えませんが、商品データ(Merchant CenterやShopifyのカタログ)を整えておくことが、そのまま準備になります。
+ 30 
+ 31 ## 道具・データ:MCPとスキルが合流しはじめた
+ 32 
+ 33 MCPの開発キット(SDK)が12月中旬に一斉に更新されました。注目は、MCPのサーバーから「スキル」(AIに仕事の手順を教えるフォルダ)を配る仕組みが入り始めたことです([MCP公式ブログ](https://blog.modelcontextprotocol.io/)、[Releasebot](https://releasebot.io/updates/modelcontextprotocol))。
+ 34 
+ 35 たとえるなら、これまでは「道具箱(MCP)」と「マニュアル(スキル)」を別々に渡していたのが、道具箱にマニュアルが同梱されるようになる、という変化です。また、GitHub CopilotアプリがMCP Apps(会話の中に操作できる画面を出す仕組み)に対応し、Excalidrawの図などを会話の中で直接触れるようになりました([Let's Data Science](https://letsdatascience.com/news/github-copilot-app-adds-interactive-mcp-apps-in-public-previ-0eee8cbc))。
+ 36 
+ 37 次のMCPの仕様は2027年3月30日に出ると決まっています([MCP公式ブログ](https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/))。
+ 38 
+ 39 > **編集部メモ②** MCPは業界標準として定着を進め、一気に進化のスピードを上げていくフェーズに入ったような気がします。次の仕様まで3か月。この3か月で大きな進化がありそうです。
+ 40 
+ 41 ## ウェブサイト:Googleの中でも、llms.txtの扱いは割れている
+ 42 
+ 43 llms.txtは、サイトのトップに置く「AI向けの案内文」です。2024年9月にAnswer.AIのJeremy Howard氏が提案したもので、どこかの団体が決めた標準ではありません。
+ 44 
+ 45 今週、このllms.txtをめぐって小さな騒ぎがありました。12月15日、Google Cloudの公式ブログが「AIクローラーにも読めるサイトにしよう」という記事を出し、ページごとにMarkdown版を用意することと、llms.txtを置くことを勧めました。理由は、多くのAIクローラーはJavaScriptを動かさないため、見た目は立派なサイトでも中身がほとんど読めていない、というものです。ただ、記事自身も「AIに引用される回数が増えるという公開データはまだない」と認めていました([Relevant Audience](https://www.relevantaudience.com/geo/google-cloud-markdown-llms-txt-ai-crawlers/)、[Z Media](https://zmedia.co/news/google-cloud-urges-markdown-and-llmstxt-for-ai-bots-with-no-proof-of/))。
+ 46 
+ 47 この記事は12月20日に海外のSEOメディアで取り上げられ、12月21日には削除されていました。Googleは削除の理由を説明していません。
+ 48 
+ 49 ---
+ 50 
+ 51 **【編集部の推測】Googleはなぜ引っ込めたのか**
+ 52 
+ 53 Googleは理由を説明していないため、ここからは編集部の推測です。考えられるのは2つです。
+ 54 
+ 55 1. **Google検索の公式見解と食い違っていた。** Google検索の公式ガイドは、12月2日の更新でも「AI Overviewsなどに載るために、llms.txtやMarkdown版のような新しいファイルは要らない。Google検索は使っていない」と明記しています([Google検索セントラル](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide))。同じGoogleの中で、Cloudの部門だけが逆のことを勧めた形でした。
+ 56 2. **「クリックが減っている」と書いてしまった。** 記事には「出典をクリックして見に行く人はずっと少ない」という一文があり、海外メディアはここを見出しにしました。Googleは、AI Overviewsが出てもクリックは安定していると説明してきたため、公式の説明とぶつかります。
+ 57 
+ 58 ---
+ 59 
+ 60 Google社内の足並みのずれは、今回が初めてではありません。検索担当のJohn Mueller氏は2026年6月に、llms.txtを「今のところ完全に推測の段階」「昔のkeywordsメタタグのようなもの」と評しました。一方で、Chromeの検査ツールLighthouseは、試験的な項目としてllms.txtの有無をチェックしています([Search Engine Journal](https://searchenginejournal.com/googles-llms-txt-guidance-depends-on-which-product-you-ask/575431/)、[TechWyse](https://www.techwyse.com/news/ai-search/google-john-mueller-llms-txt-speculative-webmcp-ai-agents))。
+ 61 
+ 62 では、llms.txtは誰が読んでいるのか。いま確かに使われているのは、開発者向けドキュメントを読むAIのコーディング道具です。ドキュメントサービスの中には、llms.txtを自動で作るものもあります。逆に、主要なAI検索がよそのサイトのllms.txtを読んで順位に使う、と公式に約束した例はありません。ちなみにMueller氏は、同じ発言の中でWebMCP(サイトの操作をAIに開く規格)については「目的と手順がはっきりしている」と前向きに評価しています。
+ 63 
+ 64 **結論:** 開発者向けのドキュメントを持つ会社なら、llms.txtを置く意味はあります。それ以外のサイトは、置いても損はないものの、慌てて対応するものではありません。先にやるべきなのは、JavaScriptを動かさなくても本文が読めるページにしておくことです。
+ 65 
+ 66 ## ほかのAI:今週は静か
+ 67 
+ 68 A2Aは8月にAgentic AI Foundation(Linux Foundation傘下の中立団体)に移ってから、大きな発表はありません。
+ 69 
+ 70 ## 番外:AIでの「見え方」を、ChatGPTが数字で出しはじめた
+ 71 
+ 72 OpenAIのBusiness Hubでは、自社がChatGPTで言及された回数とクリック数が見られます。11月19日には米国外のEC事業者にも対象が広がりました([OpenAI](https://openai.com/index/introducing-businesses-chatgpt/))。GEO(AIの回答に載るための工夫)に取り組む人にとっては、初めての「公式の物差し」です。
+ 73 
+ 74 > **編集部メモ③** OpenAIのBusiness Hubで、GEO(日本ではLLMOと呼ばれたりもします)に関する具体的な提供物が出始めたという印象です。AI各社がそれぞれ独自の物差しを出し、標準化されない可能性もありますね。
+ 75 
+ 76 ## 来週までに見ておくといいもの
+ 77 
+ 78 - 自社の商品データが、Google Merchant CenterやShopifyのカタログに正しく載っているか
+ 79 - ChatGPTのBusiness Hubから、自社を申請できるか
+ 80 
+ 81 ---
+ 82 この記事はAIが下書きし、編集部が確認・コメントしています。
+issue01/00-status-check.md
+  1 # Protokollaで追う規格の最新状況チェック(2026年12月21日時点)
+  2 
+  3 各規格について「いまどこにいるか」と「直近1か月の動き」をまとめました。一次情報(公式ブログ、仕様、リリースノート)で確かめたものは【公式】、報道や第三者のまとめだけのものは【報道】【第三者】と付けています。直近の動きが見つからなかったものは「目立った動きなし」と書いています。
+  4 
+  5 ## 主役10規格
+  6 
+  7 | 規格 | いまの位置 | 直近1か月の動き | 出典 |
+  8 | --- | --- | --- | --- |
+  9 | MCP | 現行仕様は2026-07-28版(ステートレス化、拡張の仕組み)。次の版は2027-03-30に固定。中身の締切は2027年1月15日ごろ | 11/11 仕様を年2回(3月・9月)の定期リリースにすると発表【公式】。12/8 TypeScript SDK 2.5.0(OpenTelemetry計測)。12/17 TypeScript SDK 2.6.0(Events・Tasks拡張、拡張経由のスキル配信)、Swift SDKがTier 1に【公式】。12/19 Python SDK 2.4.0(OAuthクライアント内蔵、Agent Skillsの暫定対応)【第三者のリリース一覧】 | [MCPブログ](https://blog.modelcontextprotocol.io/) / [リリース周期](https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/) / [Releasebot](https://releasebot.io/updates/modelcontextprotocol) |
+ 10 | MCP Apps | 2026年1月にMCP初の公式拡張として登場。2026-07-28版の拡張の枠組みに入る | 12/16 GitHub Copilotアプリが MCP Apps をパブリックプレビューで対応(Datadog、Excalidrawの例)【報道】。ChatGPTは12/15までにウィジェットの配信元をMCPサーバーURL由来に切り替え【公式】 | [OpenAI Apps SDK変更履歴](https://developers.openai.com/apps-sdk/changelog) / [Let's Data Science](https://letsdatascience.com/news/github-copilot-app-adds-interactive-mcp-apps-in-public-previ-0eee8cbc) |
+ 11 | Agent Skills | 10/22 AnthropicがAgentic AI Foundation(AAIF、Linux Foundation傘下)に寄贈。70以上のエージェント製品が対応 | MCPのSDK側でスキルを扱う機能が入り始めた(TS 2.6.0、Python 2.4.0)。MCPとスキルの合流が進む | [Claude変更履歴](https://claude.com/changelog/agent-skills-agentic-ai-foundation) |
+ 12 | A2A | v1.0は2026年3月。8/17にAAIFへ移管。150以上の組織が支持、Google Cloud・Azure AI Foundry・AWS Bedrock AgentCoreが対応 | 目立った動きなし | [AAIF](https://aaif.io/blog/a2a-joins-aaif) |
+ 13 | ACP(OpenAI・Stripe) | 2025年9月にChatGPTのInstant Checkoutとともに登場。2026年3月、OpenAIは単独のInstant Checkoutから離れ、購入は各店のサイトで完了させる方針に【第三者のまとめ】 | 11/23 ShopifyがChatGPT内の「エージェント決済」を対象店舗で初期オンに。使う仕組みはUCPとWebMCPと説明されている【報道】。ACPそのものの今後についての公式発表は見当たらず | [BrandUp Factory](https://www.brandupfactory.com/guides/ai/shopify-chatgpt-checkout) / [onlinemarktplatz.de](https://onlinemarktplatz.de/296233/agentischer-chatgpt-checkout-shopify/) |
+ 14 | UCP(Google・Shopify) | Google検索・AIモード・Geminiでの直接購入の土台 | 12/10 YouTube広告から直接買えるUCP決済を米国で一般提供(モバイルとテレビ、Google Pay)。Shopifyの直接決済は米・加・豪の対象店舗すべてに。PayPal・WooCommerceも近く対応【公式】 | [Google公式ブログ](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) |
+ 15 | AP2(Google) | 署名つきの「委任状(マンデート)」で支払い権限を示す仕組み。2026年5月にMastercardのVerifiable Intentとともに FIDO Alliance に提供された | 目立った動きなし | [FIDO Alliance](https://fidoalliance.org/building-the-trust-layer-for-agentic-payments-with-ap2-and-verifiable-intent/) |
+ 16 | x402(Coinbase) | HTTPの402を使い、エージェントがAPI利用料などをステーブルコインで払う仕組み | 12/17 CoinbaseのCEOが「Coinbaseはエージェント金融の会社だ」と宣言【報道】。第三者の集計では直近30日の実需の取引は約170万ドル、ただし売り手の収益の中央値は0.01ドルで上位10ウォレットが88%を占める【第三者】 | [The Block](https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043) / [x402stats](https://x402stats.io/reports/2026-12) |
+ 17 | WebMCP | W3CのWeb Machine Learning コミュニティグループの草案(11/13版)。標準ではない | ChromeはM149からオリジントライアル、Edgeも独自のオリジントライアル(2027年3月30日まで)。WebKitは反対の立場【第三者のまとめ】。Shopifyは9月に決済までWebMCPで扱えるようにした | [MissionGrowth](https://missiongrowth.io/blog/webmcp) / [The Paypers](https://thepaypers.com/payments/news/shopify-extends-webmcp-support-to-checkout-for-ai-agents) |
+ 18 | llms.txt | 正式な標準ではない提案。上位10万サイトの15.3%が設置という個人の計測あり【第三者】 | 12/15 Google Cloudのブログが「AIクローラー向けにMarkdown版とllms.txtを用意しよう」と書いたが、12/21時点で記事が404に。削除の理由は発表なし【報道】 | [Relevant Audience](https://www.relevantaudience.com/geo/google-cloud-markdown-llms-txt-ai-crawlers/) |
+ 19 
+ 20 ## ウォッチ中の規格
+ 21 
+ 22 | 規格 | いまの位置と直近の動き | 出典 |
+ 23 | --- | --- | --- |
+ 24 | AGENTS.md | AAIFの1プロジェクト。仕様の変更は見当たらず。「長い指示ファイルは成果を上げずにコストを増やす」というETHチューリッヒらの研究が話題に | [AAIF](https://aaif.io/blog/from-agents-md-to-shared-context-and-mcp-in-agenticos) |
+ 25 | Open Responses(OpenAI) | 2026年1月公開の、各社共通のLLM API仕様。10月にAAIFへ寄贈。仕様の更新は4/24が最後 | [変更履歴](https://www.openresponses.org/changelog) / [The New Stack](https://thenewstack.io/openai-donates-open-responses/) |
+ 26 | Agent Client Protocol(Zed) | エディタとコーディングエージェントをつなぐ規格。12/2 Zed 1.31.0でACPエージェントの計画表示・サブエージェント表示に対応 | [Releasebot(Zed)](https://releasebot.io/updates/zed) |
+ 27 | ANP | IETFに個人ドラフト(発見・識別)が出ている段階。目立った動きなし | [IETF](https://datatracker.ietf.org/doc/draft-song-anp-adp/) |
+ 28 | AG-UI | エージェントとアプリ画面をつなぐ規格。12/8、12/20に定期リリース(LangGraph連携の修正など。Python版0.2.0に互換性の変更あり) | [GitHub](https://github.com/ag-ui-protocol/ag-ui/releases/tag/release/2026-12-20) |
+ 29 | A2UI(Google) | 12月に1.0。画面とエージェントが双方向に関数を呼べるように。Atlassian、Bloombergが採用【報道】 | [Machine Herald](https://machineherald.io/article/2026-12/16-googles-a2ui-protocol-reaches-10-adding-two-way-agent-to-ui-function-calls/) |
+ 30 | Visa Intelligent Commerce / TAP | 11/17 加盟店側向け「Agentic Ready」を140以上の参加者で開始(Adyen、Stripe、PayPal、J.P. Morganなど)。日本の名前はなし | [Visa](https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22991.html) |
+ 31 | Mastercard Agent Pay | 米国での提供は2025年末に完了。直近の公式発表は確認できず | [Shatale](https://shatale.com/blog/mastercard-agent-pay-visa-intelligent-commerce) |
+ 32 | MPP(Stripe・Tempo) | 2026年3月18日開始。中心部分はIETFの個人ドラフト。直近の公式発表は確認できず | [Zinc](https://www.zinc.com/blog/what-is-mpp) |
+ 33 | MCP認可・IETFのエージェント認証 | MCPのEnterprise-Managed Authorizationが10/23に安定版。IETFはWIMSEでエージェント認証(AIMS)を採択(9/9)、エージェント通信のagentproto WGを設立(10/8)。OpenID FoundationがAgent Auth(AAuth)WGを11/24に発表【第三者のまとめ】 | [AI Agent Interviews](https://aiagentinterviews.com/blog/agent-identity-late-2026-aims-aauth-web-bot-auth) |
+ 34 | Web Bot Auth | 10/29にIETFのWG文書に。OpenAI、Google、AWSがエージェントの通信に署名。ChatGPTのクラウドブラウザも署名【第三者のまとめ】 | 同上 |
+ 35 | NLWeb(Microsoft) | 参照実装として公開中。直近の目立った動きなし | [Presenc](https://presenc.ai/research/nlweb-adoption-2026) |
+ 36 | IETF aipref / Content Signals | 語彙の草案が12/14に-09へ更新(標準化を目指す段階)。HTTPでの付け方は8月の-05のまま | [IETF aipref](https://datatracker.ietf.org/wg/aipref/) |
+ 37 | RSL / Pay per crawl | 今回は直近の一次情報を確認できず(次回の調査で確認) | |
+ 38 | OpenTelemetry 生成AI規約 | まだ安定版の項目はない【第三者】。MCPのTS SDKが計測に対応したことで、使う側は増えている | [DEV](https://dev.to/azena-ai/opentelemetrys-genai-semantic-conventions-are-not-stable-yet-heres-what-actually-shipped-in-2026-3mke) |
+ 39 | OpenEnv / OpenSandbox | 12/17 OpenEnv 1.0.0(AAIF)。環境の検証コマンドと検索コマンドを追加。OpenSandboxは直近の動きを確認できず | [AAIF](https://aaif.io/blog/validated-rl-environments-with-openenv-1-0-0) |
+ 40 | ERC-8004 | 2026年1月にイーサリアム本番環境で開始。直近の目立った動きなし | [The Block](https://www.theblock.co/news/ecosystems/2026-01-28-ethereum-ai-agentic-economy-mainnet-387345) |
+ 41 
+ 42 ## GEO・LLMOまわり
+ 43 
+ 44 - 11/10 OpenAIが「Businesses in ChatGPT」をベータ公開。Business Hubで、自社がChatGPTで言及された回数とサイトへのクリック数(直近28日)が見られる。11/19に米国外のEC・オンラインサービス事業者にも拡大、12/7にBusiness Agentへの直接リンクを追加。日本で使えるかは公式に明記なし【公式】([OpenAI](https://openai.com/index/introducing-businesses-chatgpt/))
+ 45 - 12月上旬、複数のSEOツール会社がGoogle検索のAI Overview表示率を80%超と報告【第三者】([GPO](https://gpo.com/blog/december-2026-state-of-search-ai/))
+ 46 - Googleは一部のAIモード・AI Overviewで「公式サイト」欄をテスト中、AIモードの広告を10か国に拡大【第三者】(同上)
+ 47 - 12/15 Google Cloudのllms.txt推奨記事が公開後に削除(上の表のとおり)
+ 48 
+ 49 ## 次回の調査で確かめたいこと
+ 50 
+ 51 - RSL、Pay per crawl、Mastercard Agent Pay、MPPの12月の公式発表
+ 52 - ACPの仕様リポジトリの更新状況(OpenAIとStripeが今後も更新するのか)
+ 53 - Business Hubが日本の事業者で使えるか
+skill/references/template.md
+  1 # 週刊Protokolla #{号数}({YYYY年M月D日}号)
+  2 
+  3 {リード: 今週いちばん大きい動きを2文で。}
+  4 
+  5 ## 今号の目次
+  6 
+  7 - 今週の視点: {見出し} {★★★★½}
+  8 - 1. {見出し} {★★★★}
+  9 - 2. {見出し} {★★★}
+ 10 - 3. {見出し} {★★½}
+ 11 - 論文: {題} {★★★}/ {題} {★★}
+ 12 
+ 13 > **編集部メモ①** {EDITOR_MEMO_1: 空欄。下書きを見たDaiさんのコメントを、言い回しを変えずに入れる。リード直下=ファーストビュー内}
+ 14 
+ 15 ## 今週の視点
+ 16 
+ 17 衝撃度 {★★★★½ 4.5}
+ 18 
+ 19 {短い論考を1段落(4〜6文)。今週の動きを1つの問いや流れでまとめ、日本の実務者にとっての意味で締める。事実は本文の出典と同じものだけを使い、推測は推測と書く。}
+ 20 
+ 21 ## 1. {見出し: 誰がどんな一手を打ったかを一文で}
+ 22 
+ 23 衝撃度 {★★★½ 3.5}
+ 24 
+ 25 **文脈:** {この一手が、どの流れ(テーマ)の中のどこに位置するか。前回までの経緯を1〜2文}
+ 26 
+ 27 **誰がどんな一手を:** {発表元・発表日・中身。対になる他社の一手があれば並べる(A社はこう、B社はこう)。2〜3文}
+ 28 
+ 29 **反応:** {競合・開発者・市場・メディアがどう受け止めたか。公式の反応、採用表明、批判、数字。確認できたものだけ。1〜2文}
+ 30 
+ 31 **この先:** {これで何の可能性が高まり、何が遠のいたか。次に見るべき日付や指標。推測は推測と書く。1〜2文}
+ 32 
+ 33 **実務では:** {日本の実務者がいま何をすればいいか、または何をしなくていいか。1文}
+ 34 
+ 35 [出典]({一次情報のURL})
+ 36 
+ 37 > **編集部メモ②** {EDITOR_MEMO_2: 空欄。1本目と2本目の間を基本とし、コメントの中身に合う記事の直後へ動かしてよい}
+ 38 
+ 39 (2〜3も同じ形)
+ 40 
+ 41 ## 論文から
+ 42 
+ 43 (arXivなどから2本。各4文: 何を調べたか / わかったこと / どの議論・どの一手とつながるか / 実務での意味。末尾に「査読前の論文です」と書き添える。どうしても足りない週だけ1本を許す。0本にはしない)
+ 44 
+ 45 **{論文の題を日本語で}**({著者の所属}、{投稿日})
+ 46 衝撃度 {★★★ 3.0}
+ 47 {3文}
+ 48 [arXiv]({URL})
+ 49 
+ 50 ## ほかの動き
+ 51 
+ 52 - {タイトル}: {1行}([出典]({URL}))
+ 53 
+ 54 > **編集部メモ③** {EDITOR_MEMO_3: 空欄。後半。「ほかの動き」の後、用語の前}
+ 55 
+ 56 ## 今週の用語
+ 57 
+ 58 **{略語}:** {正式名と、ひとことで何か。紛らわしい別物があれば区別する}
+ 59 
+ 60 ## 来週の予定
+ 61 
+ 62 - {日付}: {日付の決まっている動き。3つまで}
+ 63 
+ 64 ---
+ 65 この記事はAIが下書きし、編集部が確認・コメントしています。
+
+web search: 
+web search: https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/
+web search: 
+web search: https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/
+web search: 
+web search: 
+web search: 
+web search: 
+web search: site:github.blog/changelog MCP Apps Copilot app December 16 2026 ...
+web search: site:aaif.io A2A December 2026 agent2agent August joins ...
+web search: Google Cloud "llms.txt" December 2026 fewer clicks deleted Google Cloud crawlers December 15 2026
+web search: site:shopify.com ChatGPT checkout November 23 2026 UCP WebMCP enabled by default
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://github.com/modelcontextprotocol/python-sdk/releases
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: site:blog.google "stable" clicks organic 2025 overall AI overviews
+web search: site:github.com/modelcontextprotocol/typescript-sdk "Skills" 2.6.0 shipped extension skills "2.5.0" skills over MCP experimental
+web search: "UCP" checkout after:2026-12-13 before:2026-12-21 YouTube Shopify agentic checkout site:shopify.com OR site:blog.google OR site:paypal.com OR site:woocommerce.com OR site:bigcommerce.com
+web search: site:arxiv.org agent skills MCP after:2026-12-13 before:2026-12-21 ...
+web search: site:github.blog/changelog "MCP Apps" "Copilot app" December 2026 Excalidraw
+web search: site:blogs.bing.com AI performance February 2026 citations webmaster tools
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://letsdatascience.com/news/github-copilot-app-adds-interactive-mcp-apps-in-public-previ-0eee8cbc
+exec
+"C:\\Program Files\\PowerShell\\7\\pwsh.exe" -Command 'Get-ChildItem issue01 -Recurse -File | Select-Object FullName,Length' in C:\dev\protokolla\reviews\codex-weekly
+ succeeded in 708ms:
+
+FullName                                                          Length
+--------                                                          ------
+C:\dev\protokolla\reviews\codex-weekly\issue01\00-status-check.md  10739
+C:\dev\protokolla\reviews\codex-weekly\issue01\B-map-explainer.md   9046
+
+
+codex
+Shopify公式では、米国外の店舗も米国向けに販売していれば対象になり得ます。また、Google Cloudの元記事は404でした。削除時期の報道と、削除理由についての編集部の推測を分けて確認しています。
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: "MCP Apps" "Copilot app" "Excalidraw" GitHub December 2026
+web search: site:arxiv.org "Dec 2026" "generative engine optimization" citation generative search GEO
+web search: Google Cloud removed llms.txt reason "fewer" December 20 SEJ deleted Google statement blog post retracted
+web search: site:arxiv.org "Agent Skills" "Dec 2026" evaluation SkillsBench MCP skill agent benchmark
+web search: site:help.openai.com Business Hub Japan eligible countries business agents ChatGPT mentions 28 days
+web search: site:github.blog "MCP Apps" December 16 Copilot interactive
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: site:arxiv.org/abs/2612 "generative search" citations visibility web search
+web search: "skills over MCP" client support December 2026 agent site:github.com OR site:code.visualstudio.com OR site:goose-docs.ai
+web search: site:arxiv.org/abs/ skillsbench agent skills ...
+web search: site:arxiv.org/abs/2612 "MCP" agent skills tools protocol
+web search: site:github.com/a2aproject/A2A/releases latest December v1.0 A2A release ...
+web search: 
+web search: 
+web search: 
+web search: agent skills MCP agent skills evaluation ...
+web search: 
+web search: https://arxiv.org/abs/2602.12670
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: "speculative" llms.txt John Mueller "WebMCP" keywords June specific quote
+web search: site:docs.cursor.com "llms.txt" or site:docs.windsurf.com llms.txt explicit uses support llms.txt ...
+web search: site:modelcontextprotocol.io "December 22" 2026 working group MCP December 2026  meeting schedule holidays ...
+web search: site:developer.chrome.com llms.txt agentic browsing Lighthouse experimental audit
+web search: "SkillsBench" accepted conference 2026 skillsbench Neurips ICML 2602.12670
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: site:github.com/a2aproject "Dec" "2026-12" a2a sdk release December 2026 python  A2A SDK December 2026
+web search: site:blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview
+web search: site:code.visualstudio.com/updates/v1_146 November 2026 "Skills over MCP" release date
+web search: "What Drives AI Citations" 2610.15033 affiliation "retrieval" Authors
+web search: "llms.txt" "keywords" Mueller April 2025 site:searchenginejournal.com OR site:reddit.com OR site:seroundtable.com
+web search: 
+web search: 
+web search: 
+web search: 
+web search: 
+web search: https://arxiv.org/html/2610.15033v1
+codex
+現状メモで「目立った動きなし」とされたA2Aに、12月18日付のOpenAI公式発表がありました。買い物の段にも12月17日のWooCommerceの発表を使えるので、地図を残しながら今週の動きが伝わる修正案にまとめます。
+web search: 
+web search: 
+web search: 
+web search: https://github.com/openai/openai-agents-js/releases/tag/v0.24.0
+web search: https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt
+web search: https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0
+web search: 
+web search: 
+web search: site:cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn "Googlebot" "Markdown"
+web search: site:modelcontextprotocol.io "January" "2027" "2027-03-30" soft freeze MCP
+codex
+創刊号として「AIのつながりを地図で理解する」という切り口は優秀です。非エンジニアにも届く、今後の連載の土台になります。  
+一方、週刊誌としては「反応」と「この先」の分析が薄く、第2号の編集方針に照らすと、今週の視点・衝撃度・論文・来週の予定が不足しています。  
+**公開前に特に直したいのは、Google社内の対立という解釈、Shopifyの対象条件、A2Aの動向、Business Hubの指標の説明です。** 12月21日時点の一次情報で確認しました。
+
+---
+
+# 重大度：高
+
+## 1. 第2号の編集方針を満たしていない
+
+**場所**　`issue01/B-map-explainer.md` 全体、`skill/references/template.md` との比較
+
+**問題**
+
+創刊号独自の地図は残す価値があります。ただし、今後の読者が毎週購読するかを判断する号でもあるため、連載の基本形は見せたいところです。
+
+| 要件 | 判定 | 現状 |
+|---|---|---|
+| 今週最大の動きを伝えるリード | △ | 創刊の挨拶が中心 |
+| 目次 | × | なし |
+| 今週の視点（C型） | × | 独立した論考なし |
+| 深掘りニュース3本 | △ | 3テーマあるが分析に濃淡 |
+| 各段の衝撃度 | × | 全6か所なし |
+| 論文2本 | × | なし |
+| 編集部メモ3か所 | ○ | 内容・配置とも概ね適切 |
+| ほかの動き | △ | A2Aと番外編が相当 |
+| 今週の用語 | × | 独立した解説なし |
+| 来週の予定 | × | 読者向けチェックリストのみ |
+| AI使用の明示 | ○ | 記載あり |
+
+**修正案**
+
+創刊号に限って、地図を特別企画として残し、以下の順に整理します。
+
+1. リード・目次・編集部メモ①
+2. 創刊記念「AIのつながりの地図」
+3. 今週の視点
+4. 買い物、MCP、llms.txtの3本
+5. 論文から2本
+6. ほかの動き（A2A、Business Hub）
+7. 編集部メモ③・今週の用語・来週の予定
+
+編集部メモ②は現在のMCP記事直後で適切です。Daiさんのコメントの文言はそのまま維持します。
+
+---
+
+## 2. 「Google社内の足並みのずれ」という中心的な解釈に無理がある
+
+**場所**　`B-map-explainer.md` 41〜60行「Googleの中でも、llms.txtの扱いは割れている」
+
+**問題【一次情報・報道で確認】**
+
+今回、最も注意が必要な箇所です。
+
+- Google Cloudは、AIクローラー全般にコンテンツを届ける方法を説明しています。
+- Google検索は、自社の検索結果やAI機能への掲載条件を説明しています。
+- Google Cloudの記事自体も、従来のGooglebotには通常のHTMLを返すよう説明していたと報じられています。
+
+両者は対象が異なり、同時に成立します。「Cloudの部門だけが逆のことを勧めた」という説明は強すぎます。
+
+また、Google検索が説明していたのは検索全体の自然検索クリック総量の安定です。個別のAI回答から出典を訪れる人の割合とは測定対象が異なります。
+
+出典：[Google検索公式ガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)、[Googleのクリック数に関する公式説明](https://blog.google/products-and-platforms/products/search/ai-search-driving-more-queries-higher-quality-clicks/)、[Search Engine Journalの報道](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)
+
+**修正案**
+
+見出しを以下に変更します。
+
+> Google Cloudがllms.txtを推奨、その後記事を削除。サイト運営者はどう判断する？
+
+推測部分は次の程度に抑えます。
+
+> Google検索は、llms.txtを検索結果への掲載に使っていません。一方、Google Cloudが想定していたのは、Google検索以外も含めたAIクローラーへの情報提供です。両者の説明は対象が異なります。ただ、同じGoogleから異なる推奨が発信されたことで、サイト運営者に混乱を招いた可能性はあります。記事が削除された理由はわかっていません。
+
+削除理由の仮説を2つ並べるより、読者が判断に迷う理由を解説する方が、説得力があります。
+
+---
+
+## 3. 「今週いちばん動いた」という判断を支えるニュースが古い
+
+**場所**　`B-map-explainer.md` 23〜29行、`00-status-check.md` 14行
+
+**問題【一次情報で確認】**
+
+12月21日号で、11月23日と12月10日の発表を根拠に「今週いちばん動いた」とするのは苦しいです。
+
+一方で、**12月17日にWooCommerce 11.4がUCP対応を発表しています。** 現状メモでは「近く対応」となっており、更新が必要です。
+
+重要なのは、WooCommerceではAIが商品検索、カート作成、クーポン適用、購入手続きの開始まで担当し、最後の確認・支払いは購入者が店舗サイトで行う点です。Googleとの対比に使えます。
+
+出典：[WooCommerce 11.4公式リリースノート](https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/)、[Google公式発表](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
+
+**修正案**
+
+> 12月17日、世界中のネットショップで使われるWooCommerceが、AIによる買い物の共通規格UCPに対応しました。GoogleがYouTube広告から直接購入できる仕組みを広げる一方、WooCommerceでは最後の注文確認と支払いをお店のサイトに残します。
+>
+> 同じ規格を使っても、購入をどこで完了させるかは異なります。今後は、AIにどこまで買い物を任せるかを、店舗側が選べるようになる可能性があります。
+
+これで「今週のニュース」「他社との比較」「この先」が一度に補えます。
+
+---
+
+## 4. Shopifyの決済方式と「日本ではまだ使えません」が不正確
+
+**場所**　`B-map-explainer.md` 27〜29行、`00-status-check.md` 13行
+
+**問題【一次情報で確認】**
+
+11月23日という日付は正しいです。ただし、以下の条件が抜けています。
+
+- ShopifyはUCPとWebMCPなどを利用すると説明しています。
+- 初期設定オンには自動管理設定などの条件があります。
+- 米国向けに販売していれば、米国外に拠点を置く店舗も対象になり得ます。
+
+「どちらもUCP」「日本ではまだ使えません」では、決済方式と、購入者・販売者の所在地の違いが伝わりません。
+
+現状メモの方が本文より正確です。
+
+出典：[Shopify公式変更履歴](https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt)、[Shopify公式ヘルプ](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt)
+
+**修正案**
+
+> GoogleはUCPを採用し、ShopifyはUCPやWebMCPを使ってChatGPTからの購入に対応しています。現時点で中心となるのは米国市場です。日本の事業者でも、米国向けに販売しているShopify店舗は対象になる可能性があります。
+
+---
+
+## 5. A2Aの「今週は静か」は重要な動きを見落としている
+
+**場所**　`B-map-explainer.md` 66〜68行、`00-status-check.md` 12行
+
+**問題【一次情報で確認】**
+
+**12月18日付で、OpenAI Agents SDK for Python v0.28.0にA2Aクライアントが追加されています。**
+
+Google発の規格をOpenAIの開発キットから利用できるようになるという、このニュースレターのテーマに非常によく合う動きです。
+
+規格本体の更新と、他社による採用・実装は分けて追う必要があります。
+
+出典：[OpenAI Agents SDK v0.28.0公式リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
+
+**修正案**
+
+> **ほかのAI：OpenAIの開発キットが、Google発のA2Aに対応**
+>
+> 12月18日、OpenAIはAIエージェントを開発するためのPython版キットに、A2Aで他のエージェントと通信する機能を追加しました。利用は任意です。異なる会社の仕組みで作ったAI同士に仕事を頼める環境が、少しずつ整ってきました。
+
+創刊号の地図で「ほかのAI」の段にも動きがあったことを示せます。
+
+---
+
+## 6. Business Hubの「言及数」と「初めての公式の物差し」に誤解がある
+
+**場所**　`B-map-explainer.md` 70〜74行、`00-status-check.md` 44行
+
+**問題【一次情報で確認】**
+
+OpenAIの公式ヘルプによると、オンライン事業者の場合、**ブランド名が回答に登場しただけでは言及数にカウントされません。** サイトへのリンク・引用、ショッピング検索結果への商品表示などが対象です。
+
+また、Microsoftは2026年2月10日にBing Webmaster ToolsでAIによる引用数を確認する機能を公開しています。「初めての公式の物差し」は成立しません。
+
+11月19日の対象拡大は確認できました。現状メモの集計期間も、現在は選択機能がある場合に7日間・28日間を切り替えられます。
+
+出典：[OpenAI公式ヘルプ日本語版](https://help.openai.com/ja-jp/articles/20001635-setting-up-your-business-on-chatgpt)、[OpenAI公式発表](https://openai.com/index/introducing-businesses-chatgpt/)、[Bing公式発表](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)
+
+**修正案**
+
+> OpenAIのBusiness Hubでは、自社サイトの引用や商品表示などを集計した「言及数」と、サイトへのクリック数を確認できます。オンライン事業者の場合、ブランド名が出ただけでは言及数に含まれません。
+>
+> MicrosoftもすでにAI回答での引用数を公開しています。ただし、各社で数え方が異なるため、数字をそのまま横並びにはできません。
+
+この修正によって、編集部メモ③の「物差しが標準化されない可能性」という指摘が、さらに生きます。
+
+---
+
+# 重大度：中
+
+## 7. 深掘り3本の「反応」「この先」が不足している
+
+**場所**　`B-map-explainer.md` 25〜64行
+
+**問題**
+
+編集長方針の4要素に照らすと、以下の状態です。
+
+| テーマ | 文脈 | 誰が何を | 反応 | この先 |
+|---|---|---|---|---|
+| 買い物 | △ | ○ | × | △ |
+| MCP | △ | ○ | × | △ |
+| llms.txt | ○ | ○ | △ | △ |
+
+特にMCPは、編集部メモ②が将来分析の役割をほぼ一手に担っています。
+
+**修正案**
+
+確認できる反応や先行採用を、それぞれ追加します。
+
+**買い物**
+
+> Googleによると、すでに数十万ブランドがGoogle上でUCPを利用しています。次に注目したいのは、対応店舗の増加が実際の購入件数に結びつくかです。
+
+[Google公式発表](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
+
+**MCP**
+
+> Microsoftの開発ツールVS Codeは、11月11日の更新ですでにMCP経由のスキル取得に試験対応しています。今後は、企業が仕事の手順を一か所で管理し、複数のAIに配れるようになる可能性があります。
+
+[VS Code 1.146公式リリースノート](https://code.visualstudio.com/updates/v1_146/)
+
+**llms.txt**
+
+> 海外のSEO専門メディアは、Google Cloudが設置を勧めながら、引用が増えるという公開データを示していない点に注目しました。今後の判断材料は、設置サイトの数よりも、どのAIが実際に利用するかです。
+
+[Search Engine Journal](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)
+
+---
+
+## 8. MCPの試験対応と正式対応を区別したい
+
+**場所**　`B-map-explainer.md` 33〜37行、`00-status-check.md` 9〜11行
+
+**問題【一次情報で確認】**
+
+| 項目 | 確認結果 |
+|---|---|
+| TypeScript SDK 2.6.0 | 12月17日公開。Skillsは実験的機能 |
+| Python SDK 2.4.0 | 12月18日23時33分UTC、日本時間19日。Skillsは暫定対応 |
+| GitHub Copilotアプリ | 12月16日、MCP Appsのパブリックプレビュー開始 |
+| MCP次期仕様 | 2027年3月30日公開予定 |
+| 次期仕様の内容締め切り | 2027年1月15日にソフトフリーズ予定 |
+
+現状メモの主要な日付・バージョンは概ね正確です。ただし本文では、試験段階であることが落ちています。また、Releasebotやニュース集約サイトを公式リリースに差し替えられます。
+
+出典：[TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0)、[Python SDK](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0)、[GitHub公式変更履歴](https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/)、[MCP公式日程](https://voting.modelcontextprotocol.io/p/releases/2027-03-30)
+
+**修正案**
+
+> 12月中旬、MCPの主要な開発キットで、AIに仕事の手順を配る仕組みの試験対応が進みました。まだ、どのAIでも使える段階ではありません。
+
+> 次のMCP仕様は2027年3月30日に公開予定です。その前の1月15日に、盛り込む機能がほぼ固まります。
+
+「道具箱とマニュアル」のたとえは非常に分かりやすいので残したいです。
+
+---
+
+## 9. llms.txt記事の削除時期、Mueller氏の発言、Lighthouseの説明
+
+**場所**　`B-map-explainer.md` 45〜64行、`00-status-check.md` 18・47行
+
+**問題【一次情報・報道で確認】**
+
+- Google Cloudの記事は12月15日公開。元URLが404であることを確認しました。
+- Search Engine Journalは12月20日に削除されたと追記しています。本文の「21日には削除されていた」は誤りではありませんが、削除日と確認日を分けると明確です。
+- Mueller氏によるkeywordsメタタグとの比較は2025年4月の発言です。2026年6月の「推測の段階」と同じ発言として扱うのは不正確です。
+- Lighthouseでは、llms.txtが存在しない場合は評価対象外です。未設置による減点を想像させない説明が必要です。
+- 「置いても損はない」は、更新や管理の負担を考慮すると断定しすぎです。
+
+出典：[Google Cloud元記事・現在404](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn)、[削除を追記した報道](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)、[2025年4月の発言](https://www.searchenginejournal.com/google-says-llms-txt-comparable-to-keywords-meta-tag/544804/)、[2026年6月の発言](https://www.searchenginejournal.com/google-says-llms-txt-is-purely-speculative-for-now/577576/)、[Chrome公式資料](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt)
+
+**修正案**
+
+> 海外のSEO専門メディアによると、記事は12月20日に削除されました。編集部も21日に元のページが開けなくなっていることを確認しました。削除理由は公表されていません。
+
+> Chromeの検査ツールLighthouseにも確認項目がありますが、ファイルがなくても減点されません。
+
+> 一般の企業サイトでは、設置を急ぐ必要はありません。まずは、AIがページの本文を読み取れる状態になっているかを確認しましょう。
+
+---
+
+## 10. 「今週の視点」がなく、3本を読む意味がつながっていない
+
+**場所**　`B-map-explainer.md` 23行直後
+
+**問題**
+
+今号には共通するテーマがあります。買い物では商品情報、MCPでは仕事の手順、ウェブではページの内容を、AIにどう渡すかという問題です。
+
+ここを編集部が解釈すると、ニュースレター独自の価値になります。
+
+**修正案【編集上の提案】**
+
+> ## 今週の視点　AIに、自社の何を渡せるか
+>
+> AIに商品を売ってもらうには、価格や在庫が必要です。仕事を任せるには、道具に加えて手順も必要です。今週は、その両方で、企業が持つ情報をAIに渡す仕組みが前進しました。一方、ウェブサイトの情報をどう渡すかについては、まだ正解が見えていません。日本の企業が今から始められるのは、自社の情報がAIにも正しく読み取れる状態かを点検することです。
+
+---
+
+## 11. 衝撃度が全段にない
+
+**場所**　`B-map-explainer.md` 各見出し直下
+
+**問題**
+
+第2号から採用する評価軸を創刊号でも見せたいです。規格の将来性と、その週のニュースの大きさを分けて評価する必要があります。
+
+**修正案【編集評価】**
+
+| 段 | 衝撃度 | 評価理由 |
+|---|---|---|
+| 今週の視点 | ★★★ 3.0 | 複数の動きを結びつける論点 |
+| UCP・買い物 | ★★★½ 3.5 | WooCommerceへの対応拡大 |
+| MCP・Agent Skills | ★★★ 3.0 | 実装は前進したが試験段階 |
+| llms.txt | ★★½ 2.5 | 話題性は高いが検索仕様の変更なし |
+| 論文① SkillsBench | ★★★ 3.0 | スキルの効果を定量化 |
+| 論文② AIの引用要因 | ★★★ 3.0 | GEO施策の判断材料になる |
+
+今回は4以上を付けなくてよいと思います。創刊号から評価を抑えることで、本当に大きな転換が起きた週との差が出ます。
+
+---
+
+## 12. 論文が0本。創刊号には基礎研究を2本入れられる
+
+**場所**　`B-map-explainer.md` 64行以降
+
+**問題**
+
+ニュースを独自に評価する専門誌として、論文は差別化につながります。今週公開された論文に限定せず、創刊号では扱うテーマの基礎となる研究を選ぶ方法があります。
+
+**修正案【論文原文で確認】**
+
+### 候補①　AIに手順書を渡すと、どれだけ仕事ができるようになるか
+
+BenchFlowほか、2026年2月13日初稿、6月14日改訂。
+
+> 研究チームは、8分野87種類の仕事で、AIにスキルを渡した場合と渡さなかった場合を比較しました。用意されたスキルによって、平均成功率は33.9%から50.5%に上昇しました。今回のMCPによるスキル配信が注目される理由の一つです。企業が業務手順を整理すること自体が、AIの仕事の精度を高める可能性があります。
+
+[SkillsBench原論文](https://arxiv.org/abs/2602.12670)
+
+なお、この論文は[NeurIPS 2026採択を確認](https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/)できています。テンプレートの「査読前の論文です」を機械的に付けないよう注意が必要です。
+
+### 候補②　AIに引用されるページは何が違うのか
+
+トロント大学、2026年10月10日投稿。
+
+> 研究チームは、約15万8千件のAI回答と約46万8千件の引用を分析しました。同じサイト内では、質問とタイトルや本文の内容が合うページほど引用される傾向がありました。一方、FAQ欄や構造化データを設けるだけで引用が増えるとは確認できませんでした。まず顧客の質問に直接答えるページを整えることが、実務上の手がかりになります。
+
+[What Drives AI Citations? 原論文](https://arxiv.org/abs/2610.15033)
+
+こちらはarXiv掲載を確認しました。査読状況は未確認です。
+
+---
+
+## 13. 創刊号の核となる地図画像を確認できない
+
+**場所**　`B-map-explainer.md` 8〜21行
+
+**問題【ファイル確認済み】**
+
+指定されたレビュー用の`issue01`フォルダには、本文と現状メモしかありません。参照先の`img/connection-map.png`は見当たりませんでした。
+
+別の場所で制作済みの可能性はありますが、今回のレビューでは画像の内容や可読性を検証できません。
+
+また、代替表はHTMLコメント内にあるため、そのままでは読者に表示されません。
+
+**修正案**
+
+note公開時に画像の掲載を確認し、画像直後に次の短い説明を残します。
+
+> AIのつながりを、①道具やデータを使う、②ほかのAIに頼む、③買い物や支払いをする、④ウェブサイトを読む・操作する、の4つに分けました。
+
+---
+
+# 重大度：低
+
+## 14. 地図の「規格」という言葉が広すぎる
+
+**場所**　`B-map-explainer.md` 10〜20行
+
+**問題**
+
+MCPのような通信規格、Agent Skillsのような手順の記述形式、llms.txtのような提案段階の仕組みを、すべて同じ成熟度の規格として受け取られる可能性があります。
+
+llms.txtの提案時期と提案者は正確です。[提案者の原文](https://llmstxt.org/)でも確認できました。
+
+**修正案**
+
+> AIが外部とつながるための規格や仕組みを、つなぐ相手によって4つに分けました。すでに広く使われているものも、まだ提案段階のものもあります。
+
+---
+
+## 15. llms.txtの段が長く、他の2本とのバランスが悪い
+
+**場所**　`B-map-explainer.md` 41〜64行
+
+**問題**
+
+最重要ニュースと位置づけている買い物の段より、llms.txtの段が大幅に長くなっています。特に45行は、発表内容、技術的背景、効果の不確実性を一段落に詰め込んでいます。
+
+**修正案**
+
+> 12月15日、Google Cloudは、AIがウェブサイトを読み取りやすくする方法を紹介しました。
+>
+> 勧めたのは、ページの内容を文章中心の形式でも用意することと、AI向けの案内ファイル「llms.txt」を置くことです。
+>
+> ただし、こうした対応でAIからの引用が増えるという十分な公開データはありません。
+
+削除理由の推測を圧縮し、3本の分量差を小さくしたいです。
+
+---
+
+## 16. 略語を最初に見た読者への説明が不足している
+
+**場所**　`B-map-explainer.md` 27〜43行、66〜74行
+
+**問題**
+
+UCP、MCP、A2Aはメディアの中心テーマですが、本文中に初出時の説明がありません。特にUCPは、読者が何の規格か分からないまま記事が進みます。
+
+**修正案**
+
+初出時に以下を添えます。
+
+- **UCP**（AIや検索サービスとネットショップをつなぐ共通規格）
+- **MCP**（AIと外部の道具やデータをつなぐ共通規格）
+- **A2A**（異なるAI同士が仕事を依頼し合うための規格）
+- **Markdown**（見出しや箇条書きを簡単な記号で表す文章形式）
+- **クローラー**（ウェブページを自動で巡回し、情報を集めるプログラム）
+
+「今週の用語」にはUCPを選び、正式名称のUniversal Commerce Protocolと、OpenAI・StripeのACPとの違いを説明すると創刊号らしくなります。
+
+---
+
+## 17. 「来週の予定」と「読者の宿題」を分けたい
+
+**場所**　`B-map-explainer.md` 76〜79行
+
+**問題**
+
+現在のチェックリストは実用的ですが、第2号テンプレートの「日付の決まっている動き」とは役割が違います。
+
+今回の調査では、来週に該当する主要規格の確定日程は確認できませんでした。無理に予定を作る必要はありません。
+
+**修正案**
+
+> ## 来週の予定
+>
+> 現時点で、主要規格について日付の決まった大きな発表は確認できていません。
+>
+> 少し先では、2027年1月15日に次期MCP仕様に盛り込む機能がほぼ固まる予定です。
+
+既存のチェックリストは「今週、自社で確認しておきたいこと」として残すのがよいです。
+
+---
+
+## 18. タイトルとリードに購読する理由を加えたい
+
+**場所**　`B-map-explainer.md` 2〜6行
+
+**問題**
+
+「今週動いた場所」は地図という企画には合っていますが、noteの一覧画面で具体的なニュースが伝わりません。
+
+**修正案**
+
+タイトル案：
+
+> 週刊Protokolla 創刊号｜AIの「つながり」を1枚の地図で理解する。買い物・仕事・検索で今起きていること
+
+リード案：
+
+> AIがネットショップで買い物をし、仕事の手順を受け取り、ウェブサイトから情報を集める。その裏側では、さまざまな共通規格が動き始めています。創刊号では、その全体像を1枚の地図にまとめました。
+
+---
+
+# 最終判定
+
+**要修正。創刊号の企画自体は維持を推奨します。**
+
+公開までの優先順位は次のとおりです。
+
+1. Google社内の対立・削除理由に関する推測を修正する。
+2. WooCommerceとOpenAIのA2A対応を反映し、今週のニュースにする。
+3. ShopifyとBusiness Hubの対象条件・指標を正確にする。
+4. 今週の視点、衝撃度、論文2本を追加する。
+5. 地図画像とnote上での表示を確認する。
+
+特に、**「同じUCPでもGoogleとWooCommerceでは購入の完了場所が違う」「Google発のA2AをOpenAIが採用した」**という2点は、週刊Protokollaが追うテーマの面白さを読者に伝えられる材料です。創刊号でぜひ扱いたいです。
+
+※原稿・現状メモ・テンプレートは変更していません。ファイルの作成も行っていません。現状メモについては、公開原稿に関係する項目を中心に照合しています。
+tokens used
+64,683
+創刊号として「AIのつながりを地図で理解する」という切り口は優秀です。非エンジニアにも届く、今後の連載の土台になります。  
+一方、週刊誌としては「反応」と「この先」の分析が薄く、第2号の編集方針に照らすと、今週の視点・衝撃度・論文・来週の予定が不足しています。  
+**公開前に特に直したいのは、Google社内の対立という解釈、Shopifyの対象条件、A2Aの動向、Business Hubの指標の説明です。** 12月21日時点の一次情報で確認しました。
+
+---
+
+# 重大度：高
+
+## 1. 第2号の編集方針を満たしていない
+
+**場所**　`issue01/B-map-explainer.md` 全体、`skill/references/template.md` との比較
+
+**問題**
+
+創刊号独自の地図は残す価値があります。ただし、今後の読者が毎週購読するかを判断する号でもあるため、連載の基本形は見せたいところです。
+
+| 要件 | 判定 | 現状 |
+|---|---|---|
+| 今週最大の動きを伝えるリード | △ | 創刊の挨拶が中心 |
+| 目次 | × | なし |
+| 今週の視点（C型） | × | 独立した論考なし |
+| 深掘りニュース3本 | △ | 3テーマあるが分析に濃淡 |
+| 各段の衝撃度 | × | 全6か所なし |
+| 論文2本 | × | なし |
+| 編集部メモ3か所 | ○ | 内容・配置とも概ね適切 |
+| ほかの動き | △ | A2Aと番外編が相当 |
+| 今週の用語 | × | 独立した解説なし |
+| 来週の予定 | × | 読者向けチェックリストのみ |
+| AI使用の明示 | ○ | 記載あり |
+
+**修正案**
+
+創刊号に限って、地図を特別企画として残し、以下の順に整理します。
+
+1. リード・目次・編集部メモ①
+2. 創刊記念「AIのつながりの地図」
+3. 今週の視点
+4. 買い物、MCP、llms.txtの3本
+5. 論文から2本
+6. ほかの動き（A2A、Business Hub）
+7. 編集部メモ③・今週の用語・来週の予定
+
+編集部メモ②は現在のMCP記事直後で適切です。Daiさんのコメントの文言はそのまま維持します。
+
+---
+
+## 2. 「Google社内の足並みのずれ」という中心的な解釈に無理がある
+
+**場所**　`B-map-explainer.md` 41〜60行「Googleの中でも、llms.txtの扱いは割れている」
+
+**問題【一次情報・報道で確認】**
+
+今回、最も注意が必要な箇所です。
+
+- Google Cloudは、AIクローラー全般にコンテンツを届ける方法を説明しています。
+- Google検索は、自社の検索結果やAI機能への掲載条件を説明しています。
+- Google Cloudの記事自体も、従来のGooglebotには通常のHTMLを返すよう説明していたと報じられています。
+
+両者は対象が異なり、同時に成立します。「Cloudの部門だけが逆のことを勧めた」という説明は強すぎます。
+
+また、Google検索が説明していたのは検索全体の自然検索クリック総量の安定です。個別のAI回答から出典を訪れる人の割合とは測定対象が異なります。
+
+出典：[Google検索公式ガイド](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)、[Googleのクリック数に関する公式説明](https://blog.google/products-and-platforms/products/search/ai-search-driving-more-queries-higher-quality-clicks/)、[Search Engine Journalの報道](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)
+
+**修正案**
+
+見出しを以下に変更します。
+
+> Google Cloudがllms.txtを推奨、その後記事を削除。サイト運営者はどう判断する？
+
+推測部分は次の程度に抑えます。
+
+> Google検索は、llms.txtを検索結果への掲載に使っていません。一方、Google Cloudが想定していたのは、Google検索以外も含めたAIクローラーへの情報提供です。両者の説明は対象が異なります。ただ、同じGoogleから異なる推奨が発信されたことで、サイト運営者に混乱を招いた可能性はあります。記事が削除された理由はわかっていません。
+
+削除理由の仮説を2つ並べるより、読者が判断に迷う理由を解説する方が、説得力があります。
+
+---
+
+## 3. 「今週いちばん動いた」という判断を支えるニュースが古い
+
+**場所**　`B-map-explainer.md` 23〜29行、`00-status-check.md` 14行
+
+**問題【一次情報で確認】**
+
+12月21日号で、11月23日と12月10日の発表を根拠に「今週いちばん動いた」とするのは苦しいです。
+
+一方で、**12月17日にWooCommerce 11.4がUCP対応を発表しています。** 現状メモでは「近く対応」となっており、更新が必要です。
+
+重要なのは、WooCommerceではAIが商品検索、カート作成、クーポン適用、購入手続きの開始まで担当し、最後の確認・支払いは購入者が店舗サイトで行う点です。Googleとの対比に使えます。
+
+出典：[WooCommerce 11.4公式リリースノート](https://developer.woocommerce.com/2026/12/17/woocommerce-11-4-release-notes/)、[Google公式発表](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
+
+**修正案**
+
+> 12月17日、世界中のネットショップで使われるWooCommerceが、AIによる買い物の共通規格UCPに対応しました。GoogleがYouTube広告から直接購入できる仕組みを広げる一方、WooCommerceでは最後の注文確認と支払いをお店のサイトに残します。
+>
+> 同じ規格を使っても、購入をどこで完了させるかは異なります。今後は、AIにどこまで買い物を任せるかを、店舗側が選べるようになる可能性があります。
+
+これで「今週のニュース」「他社との比較」「この先」が一度に補えます。
+
+---
+
+## 4. Shopifyの決済方式と「日本ではまだ使えません」が不正確
+
+**場所**　`B-map-explainer.md` 27〜29行、`00-status-check.md` 13行
+
+**問題【一次情報で確認】**
+
+11月23日という日付は正しいです。ただし、以下の条件が抜けています。
+
+- ShopifyはUCPとWebMCPなどを利用すると説明しています。
+- 初期設定オンには自動管理設定などの条件があります。
+- 米国向けに販売していれば、米国外に拠点を置く店舗も対象になり得ます。
+
+「どちらもUCP」「日本ではまだ使えません」では、決済方式と、購入者・販売者の所在地の違いが伝わりません。
+
+現状メモの方が本文より正確です。
+
+出典：[Shopify公式変更履歴](https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt)、[Shopify公式ヘルプ](https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/chatgpt)
+
+**修正案**
+
+> GoogleはUCPを採用し、ShopifyはUCPやWebMCPを使ってChatGPTからの購入に対応しています。現時点で中心となるのは米国市場です。日本の事業者でも、米国向けに販売しているShopify店舗は対象になる可能性があります。
+
+---
+
+## 5. A2Aの「今週は静か」は重要な動きを見落としている
+
+**場所**　`B-map-explainer.md` 66〜68行、`00-status-check.md` 12行
+
+**問題【一次情報で確認】**
+
+**12月18日付で、OpenAI Agents SDK for Python v0.28.0にA2Aクライアントが追加されています。**
+
+Google発の規格をOpenAIの開発キットから利用できるようになるという、このニュースレターのテーマに非常によく合う動きです。
+
+規格本体の更新と、他社による採用・実装は分けて追う必要があります。
+
+出典：[OpenAI Agents SDK v0.28.0公式リリース](https://github.com/openai/openai-agents-python/releases/tag/v0.28.0)
+
+**修正案**
+
+> **ほかのAI：OpenAIの開発キットが、Google発のA2Aに対応**
+>
+> 12月18日、OpenAIはAIエージェントを開発するためのPython版キットに、A2Aで他のエージェントと通信する機能を追加しました。利用は任意です。異なる会社の仕組みで作ったAI同士に仕事を頼める環境が、少しずつ整ってきました。
+
+創刊号の地図で「ほかのAI」の段にも動きがあったことを示せます。
+
+---
+
+## 6. Business Hubの「言及数」と「初めての公式の物差し」に誤解がある
+
+**場所**　`B-map-explainer.md` 70〜74行、`00-status-check.md` 44行
+
+**問題【一次情報で確認】**
+
+OpenAIの公式ヘルプによると、オンライン事業者の場合、**ブランド名が回答に登場しただけでは言及数にカウントされません。** サイトへのリンク・引用、ショッピング検索結果への商品表示などが対象です。
+
+また、Microsoftは2026年2月10日にBing Webmaster ToolsでAIによる引用数を確認する機能を公開しています。「初めての公式の物差し」は成立しません。
+
+11月19日の対象拡大は確認できました。現状メモの集計期間も、現在は選択機能がある場合に7日間・28日間を切り替えられます。
+
+出典：[OpenAI公式ヘルプ日本語版](https://help.openai.com/ja-jp/articles/20001635-setting-up-your-business-on-chatgpt)、[OpenAI公式発表](https://openai.com/index/introducing-businesses-chatgpt/)、[Bing公式発表](https://blogs.bing.com/webmaster/2026/2/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview/)
+
+**修正案**
+
+> OpenAIのBusiness Hubでは、自社サイトの引用や商品表示などを集計した「言及数」と、サイトへのクリック数を確認できます。オンライン事業者の場合、ブランド名が出ただけでは言及数に含まれません。
+>
+> MicrosoftもすでにAI回答での引用数を公開しています。ただし、各社で数え方が異なるため、数字をそのまま横並びにはできません。
+
+この修正によって、編集部メモ③の「物差しが標準化されない可能性」という指摘が、さらに生きます。
+
+---
+
+# 重大度：中
+
+## 7. 深掘り3本の「反応」「この先」が不足している
+
+**場所**　`B-map-explainer.md` 25〜64行
+
+**問題**
+
+編集長方針の4要素に照らすと、以下の状態です。
+
+| テーマ | 文脈 | 誰が何を | 反応 | この先 |
+|---|---|---|---|---|
+| 買い物 | △ | ○ | × | △ |
+| MCP | △ | ○ | × | △ |
+| llms.txt | ○ | ○ | △ | △ |
+
+特にMCPは、編集部メモ②が将来分析の役割をほぼ一手に担っています。
+
+**修正案**
+
+確認できる反応や先行採用を、それぞれ追加します。
+
+**買い物**
+
+> Googleによると、すでに数十万ブランドがGoogle上でUCPを利用しています。次に注目したいのは、対応店舗の増加が実際の購入件数に結びつくかです。
+
+[Google公式発表](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/)
+
+**MCP**
+
+> Microsoftの開発ツールVS Codeは、11月11日の更新ですでにMCP経由のスキル取得に試験対応しています。今後は、企業が仕事の手順を一か所で管理し、複数のAIに配れるようになる可能性があります。
+
+[VS Code 1.146公式リリースノート](https://code.visualstudio.com/updates/v1_146/)
+
+**llms.txt**
+
+> 海外のSEO専門メディアは、Google Cloudが設置を勧めながら、引用が増えるという公開データを示していない点に注目しました。今後の判断材料は、設置サイトの数よりも、どのAIが実際に利用するかです。
+
+[Search Engine Journal](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)
+
+---
+
+## 8. MCPの試験対応と正式対応を区別したい
+
+**場所**　`B-map-explainer.md` 33〜37行、`00-status-check.md` 9〜11行
+
+**問題【一次情報で確認】**
+
+| 項目 | 確認結果 |
+|---|---|
+| TypeScript SDK 2.6.0 | 12月17日公開。Skillsは実験的機能 |
+| Python SDK 2.4.0 | 12月18日23時33分UTC、日本時間19日。Skillsは暫定対応 |
+| GitHub Copilotアプリ | 12月16日、MCP Appsのパブリックプレビュー開始 |
+| MCP次期仕様 | 2027年3月30日公開予定 |
+| 次期仕様の内容締め切り | 2027年1月15日にソフトフリーズ予定 |
+
+現状メモの主要な日付・バージョンは概ね正確です。ただし本文では、試験段階であることが落ちています。また、Releasebotやニュース集約サイトを公式リリースに差し替えられます。
+
+出典：[TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/v2.6.0)、[Python SDK](https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0)、[GitHub公式変更履歴](https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/)、[MCP公式日程](https://voting.modelcontextprotocol.io/p/releases/2027-03-30)
+
+**修正案**
+
+> 12月中旬、MCPの主要な開発キットで、AIに仕事の手順を配る仕組みの試験対応が進みました。まだ、どのAIでも使える段階ではありません。
+
+> 次のMCP仕様は2027年3月30日に公開予定です。その前の1月15日に、盛り込む機能がほぼ固まります。
+
+「道具箱とマニュアル」のたとえは非常に分かりやすいので残したいです。
+
+---
+
+## 9. llms.txt記事の削除時期、Mueller氏の発言、Lighthouseの説明
+
+**場所**　`B-map-explainer.md` 45〜64行、`00-status-check.md` 18・47行
+
+**問題【一次情報・報道で確認】**
+
+- Google Cloudの記事は12月15日公開。元URLが404であることを確認しました。
+- Search Engine Journalは12月20日に削除されたと追記しています。本文の「21日には削除されていた」は誤りではありませんが、削除日と確認日を分けると明確です。
+- Mueller氏によるkeywordsメタタグとの比較は2025年4月の発言です。2026年6月の「推測の段階」と同じ発言として扱うのは不正確です。
+- Lighthouseでは、llms.txtが存在しない場合は評価対象外です。未設置による減点を想像させない説明が必要です。
+- 「置いても損はない」は、更新や管理の負担を考慮すると断定しすぎです。
+
+出典：[Google Cloud元記事・現在404](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn)、[削除を追記した報道](https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/)、[2025年4月の発言](https://www.searchenginejournal.com/google-says-llms-txt-comparable-to-keywords-meta-tag/544804/)、[2026年6月の発言](https://www.searchenginejournal.com/google-says-llms-txt-is-purely-speculative-for-now/577576/)、[Chrome公式資料](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt)
+
+**修正案**
+
+> 海外のSEO専門メディアによると、記事は12月20日に削除されました。編集部も21日に元のページが開けなくなっていることを確認しました。削除理由は公表されていません。
+
+> Chromeの検査ツールLighthouseにも確認項目がありますが、ファイルがなくても減点されません。
+
+> 一般の企業サイトでは、設置を急ぐ必要はありません。まずは、AIがページの本文を読み取れる状態になっているかを確認しましょう。
+
+---
+
+## 10. 「今週の視点」がなく、3本を読む意味がつながっていない
+
+**場所**　`B-map-explainer.md` 23行直後
+
+**問題**
+
+今号には共通するテーマがあります。買い物では商品情報、MCPでは仕事の手順、ウェブではページの内容を、AIにどう渡すかという問題です。
+
+ここを編集部が解釈すると、ニュースレター独自の価値になります。
+
+**修正案【編集上の提案】**
+
+> ## 今週の視点　AIに、自社の何を渡せるか
+>
+> AIに商品を売ってもらうには、価格や在庫が必要です。仕事を任せるには、道具に加えて手順も必要です。今週は、その両方で、企業が持つ情報をAIに渡す仕組みが前進しました。一方、ウェブサイトの情報をどう渡すかについては、まだ正解が見えていません。日本の企業が今から始められるのは、自社の情報がAIにも正しく読み取れる状態かを点検することです。
+
+---
+
+## 11. 衝撃度が全段にない
+
+**場所**　`B-map-explainer.md` 各見出し直下
+
+**問題**
+
+第2号から採用する評価軸を創刊号でも見せたいです。規格の将来性と、その週のニュースの大きさを分けて評価する必要があります。
+
+**修正案【編集評価】**
+
+| 段 | 衝撃度 | 評価理由 |
+|---|---|---|
+| 今週の視点 | ★★★ 3.0 | 複数の動きを結びつける論点 |
+| UCP・買い物 | ★★★½ 3.5 | WooCommerceへの対応拡大 |
+| MCP・Agent Skills | ★★★ 3.0 | 実装は前進したが試験段階 |
+| llms.txt | ★★½ 2.5 | 話題性は高いが検索仕様の変更なし |
+| 論文① SkillsBench | ★★★ 3.0 | スキルの効果を定量化 |
+| 論文② AIの引用要因 | ★★★ 3.0 | GEO施策の判断材料になる |
+
+今回は4以上を付けなくてよいと思います。創刊号から評価を抑えることで、本当に大きな転換が起きた週との差が出ます。
+
+---
+
+## 12. 論文が0本。創刊号には基礎研究を2本入れられる
+
+**場所**　`B-map-explainer.md` 64行以降
+
+**問題**
+
+ニュースを独自に評価する専門誌として、論文は差別化につながります。今週公開された論文に限定せず、創刊号では扱うテーマの基礎となる研究を選ぶ方法があります。
+
+**修正案【論文原文で確認】**
+
+### 候補①　AIに手順書を渡すと、どれだけ仕事ができるようになるか
+
+BenchFlowほか、2026年2月13日初稿、6月14日改訂。
+
+> 研究チームは、8分野87種類の仕事で、AIにスキルを渡した場合と渡さなかった場合を比較しました。用意されたスキルによって、平均成功率は33.9%から50.5%に上昇しました。今回のMCPによるスキル配信が注目される理由の一つです。企業が業務手順を整理すること自体が、AIの仕事の精度を高める可能性があります。
+
+[SkillsBench原論文](https://arxiv.org/abs/2602.12670)
+
+なお、この論文は[NeurIPS 2026採択を確認](https://www.microsoft.com/en-us/research/publication/skillsbench-benchmarking-how-well-agent-skills-work-across-diverse-tasks/)できています。テンプレートの「査読前の論文です」を機械的に付けないよう注意が必要です。
+
+### 候補②　AIに引用されるページは何が違うのか
+
+トロント大学、2026年10月10日投稿。
+
+> 研究チームは、約15万8千件のAI回答と約46万8千件の引用を分析しました。同じサイト内では、質問とタイトルや本文の内容が合うページほど引用される傾向がありました。一方、FAQ欄や構造化データを設けるだけで引用が増えるとは確認できませんでした。まず顧客の質問に直接答えるページを整えることが、実務上の手がかりになります。
+
+[What Drives AI Citations? 原論文](https://arxiv.org/abs/2610.15033)
+
+こちらはarXiv掲載を確認しました。査読状況は未確認です。
+
+---
+
+## 13. 創刊号の核となる地図画像を確認できない
+
+**場所**　`B-map-explainer.md` 8〜21行
+
+**問題【ファイル確認済み】**
+
+指定されたレビュー用の`issue01`フォルダには、本文と現状メモしかありません。参照先の`img/connection-map.png`は見当たりませんでした。
+
+別の場所で制作済みの可能性はありますが、今回のレビューでは画像の内容や可読性を検証できません。
+
+また、代替表はHTMLコメント内にあるため、そのままでは読者に表示されません。
+
+**修正案**
+
+note公開時に画像の掲載を確認し、画像直後に次の短い説明を残します。
+
+> AIのつながりを、①道具やデータを使う、②ほかのAIに頼む、③買い物や支払いをする、④ウェブサイトを読む・操作する、の4つに分けました。
+
+---
+
+# 重大度：低
+
+## 14. 地図の「規格」という言葉が広すぎる
+
+**場所**　`B-map-explainer.md` 10〜20行
+
+**問題**
+
+MCPのような通信規格、Agent Skillsのような手順の記述形式、llms.txtのような提案段階の仕組みを、すべて同じ成熟度の規格として受け取られる可能性があります。
+
+llms.txtの提案時期と提案者は正確です。[提案者の原文](https://llmstxt.org/)でも確認できました。
+
+**修正案**
+
+> AIが外部とつながるための規格や仕組みを、つなぐ相手によって4つに分けました。すでに広く使われているものも、まだ提案段階のものもあります。
+
+---
+
+## 15. llms.txtの段が長く、他の2本とのバランスが悪い
+
+**場所**　`B-map-explainer.md` 41〜64行
+
+**問題**
+
+最重要ニュースと位置づけている買い物の段より、llms.txtの段が大幅に長くなっています。特に45行は、発表内容、技術的背景、効果の不確実性を一段落に詰め込んでいます。
+
+**修正案**
+
+> 12月15日、Google Cloudは、AIがウェブサイトを読み取りやすくする方法を紹介しました。
+>
+> 勧めたのは、ページの内容を文章中心の形式でも用意することと、AI向けの案内ファイル「llms.txt」を置くことです。
+>
+> ただし、こうした対応でAIからの引用が増えるという十分な公開データはありません。
+
+削除理由の推測を圧縮し、3本の分量差を小さくしたいです。
+
+---
+
+## 16. 略語を最初に見た読者への説明が不足している
+
+**場所**　`B-map-explainer.md` 27〜43行、66〜74行
+
+**問題**
+
+UCP、MCP、A2Aはメディアの中心テーマですが、本文中に初出時の説明がありません。特にUCPは、読者が何の規格か分からないまま記事が進みます。
+
+**修正案**
+
+初出時に以下を添えます。
+
+- **UCP**（AIや検索サービスとネットショップをつなぐ共通規格）
+- **MCP**（AIと外部の道具やデータをつなぐ共通規格）
+- **A2A**（異なるAI同士が仕事を依頼し合うための規格）
+- **Markdown**（見出しや箇条書きを簡単な記号で表す文章形式）
+- **クローラー**（ウェブページを自動で巡回し、情報を集めるプログラム）
+
+「今週の用語」にはUCPを選び、正式名称のUniversal Commerce Protocolと、OpenAI・StripeのACPとの違いを説明すると創刊号らしくなります。
+
+---
+
+## 17. 「来週の予定」と「読者の宿題」を分けたい
+
+**場所**　`B-map-explainer.md` 76〜79行
+
+**問題**
+
+現在のチェックリストは実用的ですが、第2号テンプレートの「日付の決まっている動き」とは役割が違います。
+
+今回の調査では、来週に該当する主要規格の確定日程は確認できませんでした。無理に予定を作る必要はありません。
+
+**修正案**
+
+> ## 来週の予定
+>
+> 現時点で、主要規格について日付の決まった大きな発表は確認できていません。
+>
+> 少し先では、2027年1月15日に次期MCP仕様に盛り込む機能がほぼ固まる予定です。
+
+既存のチェックリストは「今週、自社で確認しておきたいこと」として残すのがよいです。
+
+---
+
+## 18. タイトルとリードに購読する理由を加えたい
+
+**場所**　`B-map-explainer.md` 2〜6行
+
+**問題**
+
+「今週動いた場所」は地図という企画には合っていますが、noteの一覧画面で具体的なニュースが伝わりません。
+
+**修正案**
+
+タイトル案：
+
+> 週刊Protokolla 創刊号｜AIの「つながり」を1枚の地図で理解する。買い物・仕事・検索で今起きていること
+
+リード案：
+
+> AIがネットショップで買い物をし、仕事の手順を受け取り、ウェブサイトから情報を集める。その裏側では、さまざまな共通規格が動き始めています。創刊号では、その全体像を1枚の地図にまとめました。
+
+---
+
+# 最終判定
+
+**要修正。創刊号の企画自体は維持を推奨します。**
+
+公開までの優先順位は次のとおりです。
+
+1. Google社内の対立・削除理由に関する推測を修正する。
+2. WooCommerceとOpenAIのA2A対応を反映し、今週のニュースにする。
+3. ShopifyとBusiness Hubの対象条件・指標を正確にする。
+4. 今週の視点、衝撃度、論文2本を追加する。
+5. 地図画像とnote上での表示を確認する。
+
+特に、**「同じUCPでもGoogleとWooCommerceでは購入の完了場所が違う」「Google発のA2AをOpenAIが採用した」**という2点は、週刊Protokollaが追うテーマの面白さを読者に伝えられる材料です。創刊号でぜひ扱いたいです。
+
+※原稿・現状メモ・テンプレートは変更していません。ファイルの作成も行っていません。現状メモについては、公開原稿に関係する項目を中心に照合しています。

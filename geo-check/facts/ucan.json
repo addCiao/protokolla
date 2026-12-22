@@ -1,0 +1,172 @@
+{
+  "site_id": "ucan",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "株式会社 ユーキャン",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "商号 株式会社 ユーキャン"
+    },
+    {
+      "key": "創立年",
+      "value": "1954年（昭和29年）6月",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "創立 1954年（昭和29年）6月"
+    },
+    {
+      "key": "所在地",
+      "value": "東京都新宿区高田馬場4-2-38",
+      "url": "https://www.u-can.co.jp/company/info.html",
+      "quote": "所在地 〒169-0075 東京都新宿区高田馬場4-2-38"
+    },
+    {
+      "key": "累計受講者数",
+      "value": "1,000万人以上",
+      "url": "https://www.u-can.co.jp/",
+      "quote": "累計受講者数は 1,000 万人 以上"
+    },
+    {
+      "key": "宅地建物取引士講座 費用(一括)",
+      "value": "64,000 円",
+      "url": "https://www.u-can.co.jp/宅建/cost/",
+      "quote": "一括払い： 64,000 円"
+    },
+    {
+      "key": "宅地建物取引士講座 費用(分割)",
+      "value": "4,980 円× 13 回(13ヵ月) 総計： 64,740 円",
+      "url": "https://www.u-can.co.jp/宅建/cost/",
+      "quote": "分割払い： 4,980 円× 13 回(13ヵ月) = 総計： 64,740 円"
+    },
+    {
+      "key": "行政書士講座 費用(一括)",
+      "value": "69,000 円",
+      "url": "https://www.u-can.co.jp/行政書士/cost/",
+      "quote": "一括払い： 69,000 円"
+    },
+    {
+      "key": "行政書士講座 費用(分割)",
+      "value": "4,980 円× 14 回(14ヵ月) 総計： 69,720 円",
+      "url": "https://www.u-can.co.jp/行政書士/cost/",
+      "quote": "分割払い： 4,980 円× 14 回(14ヵ月) = 総計： 69,720 円"
+    },
+    {
+      "key": "ファイナンシャルプランナー(FP)講座 費用(一括)",
+      "value": "66,000 円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "一括払い 66,000 円"
+    },
+    {
+      "key": "ファイナンシャルプランナー(FP)講座 費用(分割)",
+      "value": "4,760 円× 14 回(14ヵ月) 総計:66,640円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "分割払い 4,760 円× 14 回 (14ヵ月) 総計:66,640円"
+    },
+    {
+      "key": "スポーツ栄養プランナー講座 費用(一括)",
+      "value": "44,000 円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp",
+      "quote": "一括払い 44,000 円"
+    },
+    {
+      "key": "スポーツ栄養プランナー講座 費用(分割)",
+      "value": "8,900 円× 5 回(5ヵ月) 総計:44,500円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp",
+      "quote": "分割払い 8,900 円× 5 回 (5ヵ月) 総計:44,500円"
+    },
+    {
+      "key": "送料条件",
+      "value": "送料当社負担",
+      "url": "https://www.u-can.co.jp/宅建/cost/",
+      "quote": "送料は当社が負担致します。"
+    },
+    {
+      "key": "返品期限",
+      "value": "教材到着後8日以内",
+      "url": "https://www.u-can.co.jp/宅建/cost/",
+      "quote": "教材到着後8日以内であればご返品いただけます"
+    },
+    {
+      "key": "教育訓練給付金(一般教育訓練)",
+      "value": "修了時点までに実際に支払った学費の20％(上限10万円)が支給される",
+      "url": "https://www.u-can.co.jp/common/html/institution.html",
+      "quote": "修了時点までに実際に支払った学費の20％(上限10万円)が支給される制度です。"
+    },
+    {
+      "key": "ファイナンシャルプランナー（FP）講座の標準学習期間",
+      "value": "6ヵ月",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "標準学習期間 \n ６ヵ月（受講開始から12ヵ月まで指導します）"
+    },
+    {
+      "key": "スポーツ栄養プランナー講座の標準学習期間",
+      "value": "4ヵ月",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1500/?il=[kitty][1500]top_otoku_cp",
+      "quote": "標準学習期間 \n ４ヵ月（指導サポート期間８ヵ月）"
+    },
+    {
+      "key": "食育実践プランナー講座料金（一括払い）",
+      "value": "44,000円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1358/?il=[1358]top_ichiran",
+      "quote": "一括払い \n 44,000 円"
+    },
+    {
+      "key": "食育実践プランナー講座料金（分割払い）",
+      "value": "月々8,900円×5回（総計44,500円）",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1358/?il=[1358]top_ichiran",
+      "quote": "分割払い \n 8,900 円× 5 回\n (5ヵ月)\n 総計:44,500円"
+    },
+    {
+      "key": "食育実践プランナー講座の標準学習期間",
+      "value": "6ヵ月",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1358/?il=[1358]top_ichiran",
+      "quote": "標準学習期間 \n ６ヵ月（受講開始から12ヵ月まで指導します）"
+    },
+    {
+      "key": "生活習慣病予防プランナー講座料金（一括払い）",
+      "value": "39,000円",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1453/?il=[1453]top_ichiran",
+      "quote": "一括払い \n 39,000 円"
+    },
+    {
+      "key": "生活習慣病予防プランナー講座料金（分割払い）",
+      "value": "月々3,300円×12回（総計39,600円）",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1453/?il=[1453]top_ichiran",
+      "quote": "分割払い \n 3,300 円× 12 回\n (12ヵ月)\n 総計:39,600円"
+    },
+    {
+      "key": "生活習慣病予防プランナー講座の標準学習期間",
+      "value": "3ヵ月",
+      "url": "https://www.u-can.co.jp/course/data/in_html/1453/?il=[1453]top_ichiran",
+      "quote": "標準学習期間 \n ３ヵ月（受講開始から６ヵ月まで指導します）"
+    },
+    {
+      "key": "返品先住所",
+      "value": "埼玉県川越市野田1050-1 株式会社ユーキャンロジ",
+      "url": "https://www.u-can.co.jp/course/data/in_html/50/?il=[50]top_rank",
+      "quote": "〒350-1111\n埼玉県川越市野田1050-1\n株式会社ユーキャンロジ"
+    },
+    {
+      "key": "お電話でのお問い合わせ窓口の電話番号",
+      "value": "03-5388-6111",
+      "url": "https://www.u-can.co.jp/company/reference.html?il=[reference]top_headmenu",
+      "quote": "03-5388-6111"
+    },
+    {
+      "key": "お電話でのお問い合わせ窓口の受付時間",
+      "value": "9:00～17:00（日祝、年末年始を除く）",
+      "url": "https://www.u-can.co.jp/company/reference.html?il=[reference]top_headmenu",
+      "quote": "9:00～17:00 日祝、年末年始を除く"
+    },
+    {
+      "key": "教育訓練給付制度の対象",
+      "value": "宅建士講座・行政書士講座はいずれも一般教育訓練給付の対象(2025年3月の学費改定のお知らせに対象講座として記載)",
+      "url": "https://www.u-can.co.jp/company/news/202503priceup.html"
+    },
+    {
+      "key": "学費改定",
+      "value": "2025年3月28日17時の申込分まで現学費、以降は新学費(宅建・行政書士など約20講座)",
+      "url": "https://www.u-can.co.jp/company/news/202503priceup.html"
+    }
+  ]
+}

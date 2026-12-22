@@ -1,0 +1,17 @@
+The attached reference images are finished pages of the same series. Use them for the style and the motifs only: ink, paper, line quality, hatching, the oil lamp, book, key, sealed letter, market stall. The composition is new: it is a MAP of land, not a star chart and not a network of dots.
+
+A page from Leonardo da Vinci's notebook: brown iron-gall ink, single color, on pale cream laid paper with subtle foxing; exploratory pen strokes, lines restated and searched for, thin construction lines, light parallel hatching, unfinished and alive. Lines are never too tidy.
+
+The one idea: a hand-drawn surveyor's map of the territories that artificial intelligence is connected to, with the lamp at its centre and one territory busier than all the others.
+CENTRE: at about 54% of the width and 42% of the height, a small oil lamp with a flame, inside a thin hand-drawn circle. It is the hub of the map.
+FOUR TERRITORIES surround it, like four provinces on one continuous irregular landmass. They are separated by wandering, sketchy boundary lines, partly double, partly dashed, that run outward from near the centre. Loose contour lines, like Leonardo's survey maps of river valleys, give each territory its ground. Each territory holds only its own few objects, drawn large enough to recognise at small size:
+1. Upper right, tools and data: a closed book, a key, a sealed letter.
+2. Upper centre to upper left, other AIs: two other oil lamps with flames, a little smaller than the central lamp.
+3. Left, in the middle height, above the empty corner, websites: two or three small building fronts seen straight on, each with a door and rows of windows.
+4. Lower right, shops and money: a market stall with a striped awning, a second smaller stall, and several coins, some stacked.
+ROADS: from the circle of the central lamp a road, drawn as two loose parallel pen lines, winds out to each of the four territories and ends at its objects.
+EMPHASIS: territory 4, lower right, is where the most movement happened. It is the largest and clearly the darkest and densest part of the page: its boundary is restated with several strong strokes, its contour lines are closer together, its hatching is deeper, and several roads instead of one lead into it, with a few small motion arrows. The other three territories stay light, thin and sparse. The emphasis comes only from the density and weight of the same brown ink, never from a color.
+Clear and uncluttered in the light territories, readable at small size.
+EMPTY CORNER: the bottom-left corner, the left 42% of the width and the bottom 33% of the height, is completely plain blank paper: no lines, no contours, no boundaries, no objects, no shadows. The map simply fades out before it. It is reserved for a title.
+ABSOLUTELY NO WRITING: no words, no letters, no numbers, no labels, no place names, no shop signs, no inscriptions on coins, no signature, no pseudo-script, no mirror writing anywhere, even though a reference image contains some. No compass rose, no title cartouche.
+Wide landscape 1280 x 670, no cropping, no added margin. No red, no second color, no ornaments, no borders, no frame, no blackletter. Not a photo, not 3D, not flat vector.

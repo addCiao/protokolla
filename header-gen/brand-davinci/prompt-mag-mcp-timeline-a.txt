@@ -1,0 +1,19 @@
+Image 1 (guide-mag-mcp-v2.png) is the LAYOUT GUIDE: exact position and size of the axis, ticks, ring marks and the seven small sketches. Trace its geometry as on a light table; it is a measured chronology, so horizontal positions must not drift. Ignore its mechanical line. Images 2 to 4 are the reference for STYLE: ink, paper, line quality, mood, and the look of the lamp, the ring coupling joint and the stone arch. Do not take composition or writing from them.
+
+A calm, sparse page from Leonardo da Vinci's notebook: brown iron-gall ink, single color, on pale cream laid paper with subtle foxing; exploratory pen strokes, a few faint thin construction lines, light parallel hatching, unfinished and alive. The page is a TIMELINE: one horizontal axis with seven small separate drawings standing above it, and a lot of empty paper.
+
+AXIS: one thin hand-ruled horizontal ink line at 64.2% of the height, from 7.5% to 80.8% of the width, then a dotted line to 92% of the width. Small even month ticks as in the guide. Seven marks on the axis, each a small ringed dot with a short thin vertical stroke rising from it, at these fractions of the width: 11.6%, 23.8%, 38.7%, 47.3%, 69.1%, 80.2%, and the last at 92.1% which is only a small empty dashed circle.
+
+SEVEN SMALL SKETCHES, one centred directly above each mark, all between 34% and 59% of the height, each at the size in the guide, simple and quickly readable, with clear bare paper between neighbours, nothing connecting them:
+1. at 11.6%: a small oil lamp with a flame, joined by a short rod to one ring coupling joint (a round ring with a cross of two bars inside).
+2. at 23.8%: three human hands reaching in from the upper left, upper right and below, all gripping the same single ring coupling joint.
+3. at 38.7%: one open ledger book, its page lines only a few plain straight ruled strokes.
+4. at 47.3%: one small round stone arch with a wedge keystone.
+5. at 69.1%: the largest and most precise sketch: the ring coupling joint set inside a finely toothed gear wheel, with thin compass construction circles.
+6. at 80.2%: a small ring coupling joint into which many fine hair-thin pen lines converge from all sides.
+7. at 92.1%: only an empty circle in dashed line, nothing inside: not yet drawn.
+Do not add any other object, arrow or motif.
+
+EMPTY PAPER: everything above 33% of the height is completely plain blank paper across the whole width. Everything below 67% of the height is completely plain blank paper across the whole width: no lines, no shadows, no strokes. Both are reserved for lettering added later.
+ABSOLUTELY NO WRITING: no words, no letters, no numbers, no years, no labels, no signature, no pseudo-script, no mirror writing anywhere, even though some reference images contain some.
+Wide landscape, exactly the framing and proportions of Image 1 (1280 x 670), no cropping, no added margin. No red, no second color, no ornaments, no borders, no frame, no blackletter. Not a photo, not 3D, not flat vector, not an infographic.

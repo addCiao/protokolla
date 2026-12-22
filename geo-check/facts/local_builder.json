@@ -1,0 +1,101 @@
+{
+  "site_id": "local_builder",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "有限会社アヴァンス",
+      "url": "https://irohaco.jp/company/",
+      "quote": "社名 有限会社アヴァンス"
+    },
+    {
+      "key": "創業年",
+      "value": "2004年",
+      "url": "https://irohaco.jp/company/",
+      "quote": "創業 2004年"
+    },
+    {
+      "key": "所在地",
+      "value": "静岡県駿東郡清水町堂庭241-22",
+      "url": "https://irohaco.jp/company/",
+      "quote": "いろはこ 営業所 〒411-0903 静岡県駿東郡清水町堂庭241-22"
+    },
+    {
+      "key": "代表者",
+      "value": "山田浩慶",
+      "url": "https://irohaco.jp/company/",
+      "quote": "代表者 山田 浩慶"
+    },
+    {
+      "key": "電話番号",
+      "value": "0120-17-1685",
+      "url": "https://irohaco.jp/company/",
+      "quote": "フリー ダイヤル 0120-17-1685"
+    },
+    {
+      "key": "営業時間",
+      "value": "9:30-18:00",
+      "url": "https://irohaco.jp/company/",
+      "quote": "営業時間 9:30-18:00"
+    },
+    {
+      "key": "定休日",
+      "value": "月曜日、火曜日",
+      "url": "https://irohaco.jp/company/",
+      "quote": "定休日 月曜日・火曜日"
+    },
+    {
+      "key": "施工エリア",
+      "value": "静岡中部・静岡東部・伊豆全域（その他地域は要相談）",
+      "url": "https://irohaco.jp/company/",
+      "quote": "施工エリア 静岡中部・静岡東部・伊豆全域（その他地域は要相談）"
+    },
+    {
+      "key": "許可番号",
+      "value": "静岡県知事免許（1）第14634号",
+      "url": "https://irohaco.jp/company/",
+      "quote": "宅建業 免許番号 静岡県知事免許（1）第14634号"
+    },
+    {
+      "key": "建築許可番号",
+      "value": "静岡県知事許可(般-3) 第38739号",
+      "url": "https://irohaco.jp/",
+      "quote": "建築許可番号:静岡県知事許可(般-3) 第38739号"
+    },
+    {
+      "key": "商品ラインナップ(685プラン)価格",
+      "value": "685万円～（税抜）",
+      "url": "https://irohaco.jp/",
+      "quote": "685 万円～（税抜）"
+    },
+    {
+      "key": "保証(地盤保証)",
+      "value": "最大20年間、最高で5,000万円まで",
+      "url": "https://irohaco.jp/",
+      "quote": "最大20年間、最高で5,000万円までの地盤保証"
+    },
+    {
+      "key": "保証(耐震補償)",
+      "value": "最大2,000万円まで",
+      "url": "https://irohaco.jp/",
+      "quote": "最大2,000万円までの耐震補償"
+    },
+    {
+      "key": "保証(長期保証)",
+      "value": "60年間長期保証",
+      "url": "https://irohaco.jp/",
+      "quote": "60年間長期保証"
+    },
+    {
+      "key": "アフターメンテナンス",
+      "value": "6ヶ月、1年、2年、5年、以降10年間点検実施",
+      "url": "https://irohaco.jp/company/",
+      "quote": "アフター メンテナンス 6ヶ月、1年、2年、5年、以降10年間点検実施"
+    },
+    {
+      "key": "いろはこパック価格",
+      "value": "トップページは1,560万円〜(税抜)、価格ページは1,580万円〜と表記が食い違う",
+      "url": "https://irohaco.jp/"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+The attached reference image (01-final-v2.png) is the current drawing: a page from Leonardo da Vinci's notebook in brown iron-gall ink on cream laid paper. Redraw this same page with the same framing. Keep the RIGHT PART exactly as it is, and redraw ONLY the LEFT PART (from the left edge to 41% of the width).
+
+RIGHT PART (everything right of 43% of the width): unchanged. Same lamp, same single universal joint with three rigid rods to book, key and letter, same enlarged joint study below, same construction lines and arrows, same handwriting "Model Context Protocol" and "25 · XI · 2024", same positions and sizes.
+
+LEFT PART, new drawing: the world BEFORE the common joint. Nothing fits anything. Everything is either not connected at all, or connected by a one-off improvised contraption made by hand for that single pair. It must look wretched, laborious and absurd at first glance, in strong contrast to the calm order on the right.
+Objects, small, at uneven heights and angles: THREE small oil lamps with flames, each a different shape, in a loose column at the far left (between 4% and 13% of the width, at about 25%, 42% and 60% of the height). Facing them, between 30% and 40% of the width, in a loose column: one book at the top, one key in the middle, one sealed letter at about 58% of the height, and one more small closed book lying apart near the top centre, connected to nothing, with clear paper around it.
+Between lamps and objects, a crossing, tangled web of makeshift links, every one built differently:
+- MOST IMPORTANT: the sealed letter is reached by TWO different lamps through two completely different contraptions, arriving at two different corners of the letter and clearly readable as different: one is a coarse knotted rope with several clumsy knots; the other is a crooked chain of mismatched metal pieces, a bent hook, a twisted wire and a clamp forced on at a wrong angle.
+- One link to the book is a splinted broken stick, bandaged with a cloth patch and lashed with twine.
+- One link to the key is thin wire twisted round and round into a messy coil, and its end fitting is a square plug that visibly does not fit a round socket: a gap remains.
+- One cord from a lamp has snapped: two frayed ends hang down with a gap of empty paper between them.
+- One knot is half undone, its loose ends trailing; one string wanders off and ends in nothing.
+The links cross over and under each other in the middle in a confused snarl, but each contraption stays legible as a drawn object, with varied thickness: rope, wire, wood, metal, cloth. No common hub, no central knot where all meet, no symmetry, no order. A few faint abandoned trial strokes around them.
+All of this stays between 20% and 69% of the height. The heading "Genesis" stays at the top left exactly where it is in the reference, with its light underline stroke, clear of the drawing.
+
+EMPTY CORNER: the bottom-left corner, the left 40% of the width and the bottom 29% of the height, is completely plain blank paper: no drawing, no strokes, no hanging threads, no shadow.
+
+Same ink, paper, line quality, light parallel hatching and small scale of drawing as the reference: quick exploratory pen strokes, unfinished and alive, thin lines, single brown ink.
+Words exactly: "Genesis", "Model Context Protocol", "25 · XI · 2024", each once. No other letters or numbers, no mirror writing, no blackletter, no red, no ornaments, no borders. Wide landscape 1280 x 670, no cropping, no added margin. Not a photo, not 3D, not flat vector.

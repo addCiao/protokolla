@@ -1,0 +1,12 @@
+{
+  "providers": {
+    "openai": {"enabled": true, "model": "gpt-6-luna", "search_tool": "web_search"},
+    "gemini": {"enabled": true, "model": "gemini-4-helium"},
+    "groq": {"enabled": false, "model": "openai/gpt-oss-120b"},
+    "anthropic": {"enabled": false, "model": "claude-sonnet-5-5", "search_tool": "web_search_20250305"},
+    "xai": {"enabled": false, "model": "grok-4.7"}
+  },
+  "reps": 2,
+  "parallel": 4,
+  "judge": {"provider": "gemini", "model": "gemini-3.5-flash-lite"}
+}

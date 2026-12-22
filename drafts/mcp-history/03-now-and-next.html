@@ -1,0 +1,127 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>03-now-and-next</title>
+<style>body{max-width:720px;margin:40px auto;font-family:sans-serif;line-height:1.9;padding:0 16px}</style></head>
+<body><p style="background:#fff7d6;padding:8px">この下の本文をすべて選択してコピーし、noteのエディタに貼り付けてください。見出し、太字、リスト、リンクがそのまま入ります。</p>
+<h1>MCPの2年史 第3回:2026年の今と、これから ── 最大の改訂、広がる「つなぐ規格」、残る課題</h1>
+<p><strong>ひとことで言うと:</strong> 2026年は、MCPを大規模なサービスで運用するための仕様が整った年でした。7月には公開以来最大の改訂で、サーバーがやり取りの状態を管理する負担を大きく減らしました。開発キットのダウンロードは直近30日で7億回を超え、Googleは、外部のAIエージェントがWorkspaceのデータにアクセスする際、MCPサーバーか専用のコマンドラインツールを使うことを求めると発表しました。その周りには、エージェント同士をつなぐA2A、AIに買い物を任せるUCPやACPなど、新しい「つなぐ規格」が育っています。最終回では、この1年と、2027年に向けた論点を整理します。</p>
+<hr />
+<p>第1回:誕生では2024年11月の公開から競合各社の対応まで、第2回:標準になるまででは2025年のリモート接続の普及、安全性の課題、財団への移管までをたどりました。最終回は2026年です。</p>
+<h2>2026年は、どんな幕開けだったのか?</h2>
+<p>1月26日、MCPに初めての「公式拡張」が生まれました。「MCP Apps」です(<a href="https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/">MCP公式ブログ</a>)。</p>
+<p>MCP Appsを使うと、MCPサーバーのツールが、文字だけでなく画面を返せます。グラフの並んだダッシュボード、入力フォーム、地図などが、AIとの会話の中にそのまま表示され、その場で操作できます。</p>
+<p>注目したいのは、その成り立ちです。MCP Appsは、有志のプロジェクト「MCP-UI」と、第2回で紹介したOpenAIの「Apps SDK」の取り組みをもとに、MCPのメンテナーがOpenAIやMCP-UIのチームと一緒に作った共通の規格です。公開と同時にClaude(ウェブ版とデスクトップ版)とgooseで使え、VS Codeは試験版で、ChatGPTも同じ週から対応を始めました(同)。</p>
+<p>有志の開発者と複数の企業が別々に取り組んできた「AIの会話の中に画面を出す仕組み」に、共通の仕様ができたことになります。サービスを作る側は、同じ仕様に沿って作れば、対応した複数のAIアプリで画面を出せるようになりました。</p>
+<h2>2026年、MCPの運営はどう変わったのか?</h2>
+<p>3月9日、MCPは2026年のロードマップを公開しました。重点は4つです(<a href="https://blog.modelcontextprotocol.io/posts/2026-mcp-roadmap/">MCP公式ブログ</a>)。</p>
+<ul>
+<li><strong>通信方式の進化と拡張性:</strong> サーバーがやり取りの状態を持たなくても動き、台数を増やして負荷を分けやすくする</li>
+<li><strong>エージェント間のやり取り:</strong> 時間のかかる作業を扱う「タスク」を、実際に使える形に仕上げる</li>
+<li><strong>運営の成熟:</strong> 貢献者が段階的に役割を上げていける仕組みを作り、分野ごとの作業部会に提案の判断を任せる</li>
+<li><strong>企業での利用への備え:</strong> 監査の記録、会社のログイン基盤との連携、ゲートウェイの振る舞いなど</li>
+</ul>
+<p>4月8日にはメンテナーの体制が広げられました(<a href="https://blog.modelcontextprotocol.io/posts/2026-04-08-maintainer-update/">MCP公式ブログ</a>)。MCPの公式ブログによると、4月にニューヨークで開かれた財団AAIF主催の「MCP Dev Summit North America」には、約1,200人が参加しました。その後、カンファレンスはベンガルール、ソウル、上海、東京、アムステルダム、トロントなど世界各地に広がっています(<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">MCP公式ブログ</a>、<a href="https://www.infoq.com/news/2026/04/aaif-mcp-summit/">InfoQ</a>)。</p>
+<p>6月18日には、第2回で紹介した2025年11月の企業向け認可の流れをくむ拡張「Enterprise-Managed Authorization」が、安定版になりました。会社のログイン基盤から、MCPサーバーへの接続をまとめて許可できる仕組みです。従業員が一つひとつのサービスでログインし直さなくても、管理者の設定でAIからの接続を許可できます。Anthropic、Microsoft、Oktaなどが採用を進めています(<a href="https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/">MCP公式ブログ</a>)。</p>
+<h2>2026年7月の改訂は、なぜ「最大」なのか?</h2>
+<p>2026年7月28日、新しい仕様「2026-07-28」が正式に公開されました。5月21日に候補版が出され、6月29日には主要な開発キットの試験版がそろうという段取りを経ての公開です(<a href="https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/">候補版の発表</a>、<a href="https://blog.modelcontextprotocol.io/posts/sdk-betas-2026-07-28/">開発キット試験版の発表</a>、<a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/">正式版の発表</a>)。</p>
+<p>いちばん大きな変更は、MCPの通信を「ステートレス(状態を持たない)」にしたことです。</p>
+<p>これまでのMCPでは、AIアプリとサーバーが最初に「あいさつ」を交わし、使える機能などを確認して、その内容をその後のやり取りに引き継ぐ仕組みがありました。サーバー側でこの情報を管理する場合、「この利用者とのやり取りはあのサーバーが覚えている」という状態が生まれ、処理を何台ものサーバーに振り分けるのが難しくなります。大勢が使うサービスでは、これが負担になっていました。</p>
+<p>新しい仕様では、最初のあいさつ(initialize)と、やり取りを識別する番号(Mcp-Session-Id)を廃止しました。代わりに、毎回の依頼に「どの版の仕様で、誰が、何ができるか」を書き添えます。これで、どの依頼をどのサーバーが受けても答えやすくなり、MCPの通信に伴う状態管理の負担が減って、複数のサーバーに処理を振り分けやすくなりました(同)。なお、買い物かごの中身のように、サービスそのものが覚えておくべき情報は、これまでどおりサービス側で管理します。</p>
+<p>ほかにも、次のような変更が入りました(同)。</p>
+<ul>
+<li><strong>人への確認を、接続を保たずに行える:</strong> サーバーが「入力が必要です」と返し、AIアプリが答えを添えて依頼し直す方式に</li>
+<li><strong>中継しやすく:</strong> 依頼の種類と名前を通信の見出し(ヘッダー)に書くことにし、途中の中継装置が中身を開かずに振り分けや計測をできるように</li>
+<li><strong>認可の強化:</strong> 許可を出したサーバーの確認や、アプリの登録方法の見直しなど</li>
+<li><strong>整理:</strong> 「タスク」を本体から拡張に移し、使われ方の少なかった機能(Roots、Sampling、Logging)を非推奨に。古い通信方式HTTP+SSEも正式に非推奨とし、変更には最低12か月の移行期間を設ける決まりを作った</li>
+</ul>
+<p>この改訂は、過去の版と完全には互換がありません。報道によると、古いAIアプリとつなぐには、サーバー側で互換のための仕組みが必要になる場合があります(<a href="https://www.theregister.com/devops/2026/07/23/model-context-protocol-prepares-to-break-with-its-stateful-past/5276722">The Register</a>)。それでも大きな改訂に踏み切った背景には、MCPが試験的な技術から、企業が大量に運用する基盤へと変わってきたことがあると考えられます。公式ブログによると、この時点で主要な開発キットのダウンロードは月5億回近くに達していました(<a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/">MCP公式ブログ</a>)。</p>
+<h2>2026年、セキュリティはどうなったのか?</h2>
+<p>問題は続いています。Cloud Security Allianceの研究ノートは、2026年4月にセキュリティ企業OX Securityが公表した調査を紹介しています。MCPサーバーを手元で起動するときの設定には、起動するプログラムの指定が含まれます。研究ノートによると、多くの製品がこの指定を十分に確認しないままOSに渡していたため、悪意のある設定を読み込ませられた場合に、意図しないプログラムが実行される危険がありました。影響はLiteLLM、LangChain、Flowise、LibreChat、Windsurfなど10以上のプロジェクトに及び、複数の脆弱性番号(CVE)が割り振られています。同ノートによれば、AnthropicはSDKの挙動は意図したものだとして、設計の変更ではなく注意書きの追加で応じました(<a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-security-crisis/">Cloud Security Alliance</a>)。</p>
+<p>正規のMCPサーバーに似せた偽物を使う攻撃も報告されています。セキュリティ企業UpGuardの調査は、公式のMCPサーバー1つに対して最大15ほどの「そっくりな名前」のサーバーが存在すると指摘し、2026年2月に、指輪型の健康デバイスOura RingのMCPサーバーを複製して、情報を盗むプログラムを配った事例を紹介しています(<a href="https://upguard.com/blog/mcp-server-lookalikes">UpGuard</a>)。</p>
+<p>一方、規格の側でも手当ては進みました。7月の改訂での認可の強化や、企業向けの認可の仕組みなどです。3月には、ツールがデータを変更するかどうかなどを示す「注釈」について、公式ブログが解説しました。ただし、注釈はサーバー側が申告する情報で、安全性を保証するものではないとも明記しています(<a href="https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/">MCP公式ブログ</a>)。</p>
+<p>第2回で見たとおり、「AIが読んだ文章に命令が紛れ込む」問題や、導入するソフトウェアそのものの信頼性は、規格だけでは解けません。信頼できる提供元を選び、AIに渡す権限を必要な範囲に絞ることは、2026年も引き続き基本的な対策です。</p>
+<h2>大手は、MCPをどう使い始めたのか?</h2>
+<p>2026年には、MCPを外部のAIエージェント向けの正式な接続手段に位置づける企業も現れました。代表例がGoogleです。</p>
+<p>2026年11月、GoogleはGmail、Drive、ドキュメント、スプレッドシート、スライド、カレンダー、Chat、ToDoリストのMCPサーバーを正式に提供すると発表しました。同時に、2027年2月1日からは、外部のAIエージェントがWorkspaceのデータにアクセスするとき、MCPサーバーか専用のコマンドラインツールを通すことを技術的に求めるとしています。AIエージェントは、ログインの際に自分がAIであることも名乗る必要があります(<a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Google Workspace Updates</a>)。</p>
+<p>世界で広く使われている業務ツールの一つが、AIエージェントの入り口としてMCPを正式に指定したことになります。Google Workspaceを使う会社で、AIとの連携を作っている人は、2月1日までに対応を確認しておく必要があります。</p>
+<p>ほかにも、Salesforceは2026年4月、Salesforceのデータや機能を、画面を介さず外部のAIツールから直接使えるようにする「Headless 360」を発表しました。5月28日付の英The Registerによると、すでに450万回のMCP呼び出しを処理したといいます(<a href="https://www.theregister.com/saas/2026/05/28/salesforce-waves-bye-bye-to-ui-in-headless-embrace/5247587">The Register</a>)。9月には、映像編集のDaVinci Resolve Studioや3DCGのCinema 4Dが、MCPサーバーを製品に組み込みました(<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">MCP公式ブログ</a>)。業務システムだけでなく、クリエイティブの道具にもMCPが入り始めています。</p>
+<h2>2周年の時点で、MCPはどれくらい使われているのか?</h2>
+<p>MCPは2026年11月25日に2周年を迎えました。前日の11月24日、公式ブログが振り返りの記事を公開しています。数字は次のとおりです(<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">MCP公式ブログ</a>)。</p>
+<ul>
+<li>公開以来の貢献者:2,500人以上</li>
+<li>開発キットの累計ダウンロード:50億回以上(うち45億回以上がこの1年)</li>
+<li>2026年11月23日までの30日間のダウンロード:7億回以上(記事のグラフでは、2025年11月は月9,000万回あまり)</li>
+</ul>
+<p>1年で、月間のダウンロードがおよそ8倍になった計算です。なお、これは開発キットのダウンロード数で、利用者の数やMCPが呼び出された回数を直接示すものではありません。また、第2回で紹介した2025年12月の「月9,700万回以上」は、PythonとTypeScriptの2つの開発キットについて財団設立時に示された数字で、集計の時期と対象が少し異なります。</p>
+<p>同じ時期に、運営の仕組みもさらに整いました。11月11日には、仕様の改訂を毎年3月と9月の最終火曜日に出す、半年ごとの定期リリースに切り替えると発表しています。次の版は2027年3月30日の予定です(<a href="https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/">MCP公式ブログ</a>)。企業にとっては、「いつ変わるか」が前もってわかるようになりました。</p>
+<h2>MCPのまわりには、どんな規格が生まれているのか?</h2>
+<p>ここまでMCPだけを追ってきましたが、2025年から2026年にかけて、AIを何かとつなぐための規格はほかにも次々に生まれました。似た名前が多く混乱しやすいので、役割ごとに整理します。</p>
+<h3>AIと道具をつなぐ:MCP</h3>
+<p>この連載の主役です。AIが外部のサービスやデータを使うための規格で、Linux FoundationのAgentic AI Foundation(AAIF)が預かっています。</p>
+<h3>エージェント同士をつなぐ:A2A</h3>
+<p>A2A(Agent2Agent)は、Googleが2025年4月9日に発表した、AIエージェント同士が仕事を頼み合うための規格です(<a href="https://developers.googleblog.com/ja/a2a-a-new-era-of-agent-interoperability/">Google Developers Blog</a>)。2025年6月にLinux Foundationに寄贈されました(<a href="https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents">Linux Foundation</a>)。</p>
+<p>同じ目的の規格として、IBMが2025年3月に出した「ACP(Agent Communication Protocol)」もありましたが、2025年8月にA2Aへ合流しています(<a href="https://lfaidata.foundation/?p=7689">LF AI &amp; Data</a>)。</p>
+<p>そして2026年8月17日、A2AはMCPと同じAAIFに加わりました。150以上の組織が支持しているといいます(<a href="https://aaif.io/blog/a2a-joins-aaif">AAIF</a>)。「AIと道具」のMCPと「AIとAI」のA2Aが、同じ財団のもとにそろったことになります。</p>
+<h3>AIに買い物を任せる:ACPとUCP、AP2</h3>
+<p>ややこしいのが、ここでもう一つ「ACP」が出てくることです。OpenAIとStripeが2025年9月29日に発表した「Agentic Commerce Protocol」も、略すとACPです。発表当初は、ChatGPTの中で購入を完結できる「Instant Checkout」の土台でした(<a href="https://stripe.com/newsroom/news/stripe-openai-instant-checkout">Stripe</a>)。その後OpenAIは2026年3月24日、販売者が自社の決済画面を使えるようにして、ChatGPTは商品を探す段階に力を入れる方針に切り替え、ACPの用途も商品情報の共有などに広げています(<a href="https://openai.com/index/powering-product-discovery-in-chatgpt/">OpenAI</a>)。IBMのACPとは別物なので注意してください。</p>
+<p>Googleは2026年1月11日に、「Universal Commerce Protocol(UCP)」を発表しました。Shopify、Etsy、Wayfair、Target、Walmartと共同で作った、商品探しから支払い、注文の管理までを扱う規格です。企業はAPIのほか、MCPやA2Aを通しても対応でき、支払いの部分は、Googleが2025年9月に出したエージェントの決済規格「AP2(Agent Payments Protocol)」と組み合わせられます(<a href="https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/">Google Developers Blog</a>、<a href="https://cloud.google.com/blog/ja/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol">Google Cloud Blog</a>)。</p>
+<h3>AIに知識と手順を渡す:Agent SkillsとAGENTS.md</h3>
+<p>AIに作業の手順や知識を渡すための仕組みとして、Agent SkillsとAGENTS.mdも広がっています。AnthropicのAgent Skillsは、AIに作業の手順や知識をまとめて渡す仕組みで、2025年12月にオープンな規格として公開されました。OpenAIが広めたAGENTS.mdは、AIエージェントに向けた指示書の書き方で、MCPと一緒にAAIFの最初のプロジェクトになっています。MCPの公式ブログによると、MCP経由でスキルを配る仕組みも2026年11月の時点で試験段階に入っています(<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">MCP公式ブログ</a>)。</p>
+<p>こうして並べると、全体像が見えてきます。MCPは道具との接続、A2Aはエージェント同士の通信、UCPやACPは商取引、AP2は支払いを扱います。それぞれ独立した規格ですが、UCPがMCPやA2Aでの対応を認めているように、用途に応じて組み合わせて使うこともできます。</p>
+<h2>2027年に向けて、何が論点になるのか?</h2>
+<p>最後に、MCPの3年目を見るうえでの論点を、編集部の見立てとして挙げます。</p>
+<p><strong>1. エージェントの「身元」をどう扱うか。</strong> 8月22日に公開された新しいロードマップは、重点の一つに「エージェントの身元と、企業で使える安全性」を挙げています(<a href="https://blog.modelcontextprotocol.io/posts/mcp-roadmap/">MCP公式ブログ</a>)。人の代わりに動くAIが、誰の権限で、どこまでできるのか。GoogleがAIに「AIであることを名乗る」よう求めたのも、同じ流れにあるといえます。</p>
+<p><strong>2. 出来事をきっかけに動く仕組み。</strong> 従来のMCPにも、情報の更新をサーバーから知らせる仕組みはありました。2026年11月に試験段階に入った「Events」拡張では、新着メールなどの出来事をきっかけに、AIが作業を始める使い方が想定されています(同、<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">2周年の記事</a>)。これが整うと、AIは頼まれるのを待つだけでなく、出来事に応じて動けるようになります。</p>
+<p><strong>3. ファイルのやり取り。</strong> 大きなファイルをAIとサーバーの間で受け渡す方法も、作業部会で試作が進んでいます(<a href="https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/">MCP公式ブログ</a>)。</p>
+<p><strong>4. 規格の乱立と、その整理。</strong> 買い物の分野ではACPとUCPが並び立っています。エージェント間通信では、IBMのACPがA2Aに合流した例があります。買い物の分野でも、同じように統合が進むのか。それとも用途ごとに住み分けるのか。2027年の大きな見どころです。</p>
+<p><strong>5. セキュリティと使いやすさの釣り合い。</strong> 確認を増やせば安全になりますが、AIに任せる意味が薄れます。どこまでをAIに任せ、どこで人が確かめるのか。答えは規格だけでなく、使う側の一つひとつの設計にも委ねられています。</p>
+<h2>連載のおわりに</h2>
+<p>2024年11月、MCPは「Claudeのデスクトップアプリから、手元のファイルやSlackにつなぐ仕組み」として生まれました。2年後の今、それはOpenAI、Google、Microsoftの製品で使われ、Linux Foundationの財団が預かり、開発キットは直近30日で7億回以上ダウンロードされています。</p>
+<p>初期の普及を後押しした要因の一つは、仕様が当初からオープンだったことだと考えられます。ライバル同士でも、一社の製品ではなく公開された規格としてなら、同じ差し込み口を使いやすかったはずです。その後の財団への移管は、複数の企業が長く関わり続けられる体制を整える動きでした。</p>
+<p>一方で、MCPは完成したわけではありません。2026年の大改訂が示したように、使われ方が変われば、規格も大胆に変わります。次の版は2027年3月30日に出る予定です。Protokollaでは、MCPとそのまわりの規格の動きを、これからも毎週日本語でお届けします。</p>
+<h2>第3回の年表</h2>
+<ul>
+<li><strong>2026年1月11日:</strong> GoogleがUCPを発表</li>
+<li><strong>2026年1月26日:</strong> 初の公式拡張「MCP Apps」</li>
+<li><strong>2026年3月9日:</strong> 2026年のロードマップ</li>
+<li><strong>2026年3月24日:</strong> OpenAIがInstant Checkoutの方針を見直し、ACPを商品探しにも拡大</li>
+<li><strong>2026年4月:</strong> MCP Dev Summit North America(ニューヨーク、約1,200人)。OX Securityが、ローカルのMCPサーバーの起動設定まわりの危険を指摘</li>
+<li><strong>2026年5月21日:</strong> 仕様「2026-07-28」の候補版</li>
+<li><strong>2026年6月18日:</strong> Enterprise-Managed Authorizationが安定版に</li>
+<li><strong>2026年7月28日:</strong> 仕様「2026-07-28」正式公開。ステートレス化</li>
+<li><strong>2026年8月17日:</strong> A2AがAAIFに参加</li>
+<li><strong>2026年8月22日:</strong> 新しいロードマップ(5つの重点)</li>
+<li><strong>2026年11月11日:</strong> 半年ごとの定期リリースへ。次は2027年3月30日</li>
+<li><strong>2026年11月24日:</strong> Google WorkspaceのMCPサーバーが正式提供。2027年2月1日から、外部のAIエージェントにはMCPサーバーか専用ツールの利用を求める</li>
+<li><strong>2026年11月24日:</strong> MCP公式ブログが2周年の振り返りを公開。開発キットの累計ダウンロードが50億回を突破</li>
+<li><strong>2026年11月25日:</strong> MCP 2周年</li>
+</ul>
+<h2>出典</h2>
+<ul>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-01-26-mcp-apps/">MCP Apps - Bringing UI Capabilities To MCP Clients(MCP公式ブログ、2026年1月26日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-mcp-roadmap/">The 2026 MCP Roadmap(MCP公式ブログ、2026年3月9日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-03-16-tool-annotations/">Tool Annotations as Risk Vocabulary(MCP公式ブログ、2026年3月16日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-04-08-maintainer-update/">Expanding the MCP Maintainer Team(MCP公式ブログ、2026年4月8日)</a></li>
+<li><a href="https://www.infoq.com/news/2026/04/aaif-mcp-summit/">AAIF MCP Dev Summit(InfoQ、2026年4月)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-07-28-release-candidate/">The 2026-07-28 MCP Specification Release Candidate(MCP公式ブログ、2026年5月21日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/enterprise-managed-auth/">Enterprise-Managed Authorization(MCP公式ブログ、2026年6月18日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/sdk-betas-2026-07-28/">Beta SDKs for the 2026-07-28 MCP Spec Release Candidate(MCP公式ブログ、2026年6月29日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/2026-07-28/">The 2026-07-28 Specification(MCP公式ブログ、2026年7月28日)</a></li>
+<li><a href="https://www.theregister.com/devops/2026/07/23/model-context-protocol-prepares-to-break-with-its-stateful-past/5276722">Model Context Protocol prepares to break with its stateful past(The Register、2026年7月23日)</a></li>
+<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-mcp-security-crisis/">MCP Security Crisis(Cloud Security Allianceの研究ノート、2026年5月4日)</a></li>
+<li><a href="https://upguard.com/blog/mcp-server-lookalikes">MCP server lookalikes(UpGuard、2026年5月12日更新)</a></li>
+<li><a href="https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html">Google Workspace Updates: MCP servers, CLI, standardized usage tiers(2026年11月24日)</a></li>
+<li><a href="https://www.theregister.com/saas/2026/05/28/salesforce-waves-bye-bye-to-ui-in-headless-embrace/5247587">Salesforce waves bye-bye to UI in headless embrace(The Register、2026年5月28日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/">A More Predictable Release Cycle for MCP(MCP公式ブログ、2026年11月11日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/exploring-file-uploads-and-downloads-in-mcp/">Exploring File Uploads and Downloads in MCP(MCP公式ブログ、2026年11月10日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">Two Years of MCP Builders(MCP公式ブログ、2026年11月24日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/mcp-roadmap/">The New MCP Roadmap(MCP公式ブログ、2026年8月22日)</a></li>
+<li><a href="https://developers.googleblog.com/ja/a2a-a-new-era-of-agent-interoperability/">Agent2Agent プロトコル(A2A)の発表(Google Developers Blog、2025年4月9日)</a></li>
+<li><a href="https://www.linuxfoundation.org/press/linux-foundation-launches-the-agent2agent-protocol-project-to-enable-secure-intelligent-communication-between-ai-agents">Linux Foundation Launches the Agent2Agent Protocol Project(2025年6月23日)</a></li>
+<li><a href="https://lfaidata.foundation/?p=7689">ACP Joins Forces with A2A(LF AI &amp; Data、2025年8月29日)</a></li>
+<li><a href="https://aaif.io/blog/a2a-joins-aaif">A2A joins AAIF(AAIF、2026年8月17日)</a></li>
+<li><a href="https://stripe.com/newsroom/news/stripe-openai-instant-checkout">Stripe powers Instant Checkout in ChatGPT and releases Agentic Commerce Protocol(Stripe、2025年9月29日)</a></li>
+<li><a href="https://openai.com/index/powering-product-discovery-in-chatgpt/">Powering product discovery in ChatGPT(OpenAI、2026年3月24日)</a></li>
+<li><a href="https://developers.googleblog.com/under-the-hood-universal-commerce-protocol-ucp/">Under the Hood: Universal Commerce Protocol(Google Developers Blog、2026年1月11日)</a></li>
+<li><a href="https://cloud.google.com/blog/ja/products/ai-machine-learning/announcing-agents-to-payments-ap2-protocol">AP2 プロトコルの発表(Google Cloud Blog、2025年9月)</a></li>
+</ul>
+<hr />
+<p><em>この記事は、AIが下書きし、Protokolla編集部が確認しています。事実の誤りに気づいた方は、コメントで教えてください。</em></p></body></html>

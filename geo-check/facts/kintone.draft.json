@@ -1,0 +1,113 @@
+{
+  "facts": [
+    {
+      "key": "会社商号",
+      "value": "サイボウズ株式会社",
+      "url": "https://cybozu.co.jp/company/profile/",
+      "quote": "会社商号 \n サイボウズ株式会社（Cybozu, Inc.）"
+    },
+    {
+      "key": "設立年",
+      "value": "1997年8月8日",
+      "url": "https://cybozu.co.jp/company/profile/",
+      "quote": "設立 \n 1997年8月8日"
+    },
+    {
+      "key": "所在地",
+      "value": "東京都中央区日本橋2-7-1 東京日本橋タワー 27階",
+      "url": "https://cybozu.co.jp/company/profile/",
+      "quote": "所在地 \n 〒103-6027 東京都中央区日本橋2-7-1 東京日本橋タワー 27階"
+    },
+    {
+      "key": "ライトコース月額料金",
+      "value": "1,000円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "月額 1,000 円 \n /1ユーザー"
+    },
+    {
+      "key": "スタンダードコース月額料金",
+      "value": "1,800円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "月額 1,800 円 \n /1ユーザー"
+    },
+    {
+      "key": "ワイドコース月額料金",
+      "value": "3,000円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "月額 3,000 円 \n /1ユーザー"
+    },
+    {
+      "key": "ライトコース年額料金",
+      "value": "12,000円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "年額サービスの場合1ユーザーあたりの料金（税抜）は、ライトコースが12,000円"
+    },
+    {
+      "key": "スタンダードコース年額料金",
+      "value": "21,600円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "スタンダードコースが21,600円"
+    },
+    {
+      "key": "ワイドコース年額料金",
+      "value": "36,000円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "ワイドコースが36,000円となります。"
+    },
+    {
+      "key": "最低契約数",
+      "value": "10ユーザー",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "最小契約ユーザー数は10ユーザーです。"
+    },
+    {
+      "key": "ゲストユーザー(ライトコース)料金",
+      "value": "月額700円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/feature/guestprice/",
+      "quote": "月額 700 円 \n /1ユーザー"
+    },
+    {
+      "key": "ゲストユーザー(スタンダード・ワイドコース)料金",
+      "value": "月額1,440円/1ユーザー",
+      "url": "https://kintone.cybozu.co.jp/feature/guestprice/",
+      "quote": "月額 1,440 円 \n /1ユーザー"
+    },
+    {
+      "key": "メール共有オプション料金",
+      "value": "月額5,000円/5,000件",
+      "url": "https://kintone.cybozu.co.jp/price/",
+      "quote": "月額 5,000 円 /5,000件"
+    },
+    {
+      "key": "プロセスAIエージェント料金",
+      "value": "月額50,000円（税抜）/1体",
+      "url": "https://kintone.cybozu.co.jp/feature/kintone-ai/processaiagent/",
+      "quote": "料金は1体あたり月額50,000円（税抜）です。"
+    },
+    {
+      "key": "プロセスAIエージェント販売開始予定",
+      "value": "2027年2月",
+      "url": "https://kintone.cybozu.co.jp/feature/kintone-ai/processaiagent/",
+      "quote": "現在販売開始に向けた準備を進めています。2027年2月販売開始を予定しています。"
+    },
+    {
+      "key": "無料お試し期間",
+      "value": "30日間",
+      "url": "https://kintone.cybozu.co.jp/",
+      "quote": "30日間無料！\n 30日間無料お試し"
+    }
+  ],
+  "site_id": "kintone",
+  "pages": [
+    "https://kintone.cybozu.co.jp/",
+    "https://kintone.cybozu.co.jp/price/",
+    "https://cybozu.co.jp/company/profile/",
+    "https://kintone.cybozu.co.jp/feature/kintone-ai/",
+    "https://kintone.cybozu.co.jp/feature/emailsharingoption/",
+    "https://kintone.cybozu.co.jp/feature/guestprice/",
+    "https://kintone.cybozu.co.jp/feature/security/",
+    "https://kintone.cybozu.co.jp/feature/kintone-ai/processaiagent/",
+    "https://kintone.cybozu.co.jp/feature/kintone-ai/analysisai/",
+    "https://kintone.cybozu.co.jp/feature/kintone-ai/searchai/"
+  ]
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><title>01-birth</title>
+<style>body{max-width:720px;margin:40px auto;font-family:sans-serif;line-height:1.9;padding:0 16px}</style></head>
+<body><p style="background:#fff7d6;padding:8px">この下の本文をすべて選択してコピーし、noteのエディタに貼り付けてください。見出し、太字、リスト、リンクがそのまま入ります。</p>
+<h1>MCPの2年史 第1回:誕生 ── AIが「つながらなかった」時代と、2024年11月25日</h1>
+<p><strong>ひとことで言うと:</strong> MCP(Model Context Protocol)は、AIとアプリやデータをつなぐ方法を、ひとつの共通ルールにまとめた規格です。2024年11月25日にAnthropicが公開し、それから約4か月半の間に、Microsoft、OpenAI、Googleが相次いで対応を始めるか、対応の方針を表明しました。第1回では、MCPが生まれる前に何が問題だったのか、どうやって生まれ、なぜ競合まで乗ってきたのかを、一次情報をもとにたどります。</p>
+<hr />
+<h2>この連載について</h2>
+<p>「MCP」という言葉を目にする機会が、この1年で一気に増えました。ClaudeやChatGPTの「コネクタ」、GoogleやMicrosoftの発表、企業のAI導入の資料。では、MCPはいつ、誰が、どんな課題を解決するために作ったのでしょうか。</p>
+<p>Protokolla編集部では、公式の発表、仕様書、各社のブログをもとに、MCPの最初の2年を3回に分けてまとめました。</p>
+<ul>
+<li><strong>第1回 誕生(2024年夏〜2025年4月):</strong> なぜ必要だったのか。発表と、競合が対応するまで(この記事)</li>
+<li><strong>第2回 標準になるまで(2025年4月〜12月):</strong> リモート接続の普及、安全性の課題、公式レジストリ、中立な財団への移管</li>
+<li><strong>第3回 2026年の今と、これから:</strong> 最大の仕様変更、A2Aや買い物の規格など周辺の動き、残っている課題</li>
+</ul>
+<p>日付と数字には、できるかぎり公式の発表へのリンクをつけています。報道だけが出典のものは「報道によると」と書き分けました。</p>
+<p>なお、この連載では、与えられた目的に沿って、必要な情報を調べたり外部のサービスを操作したりするAIを「AIエージェント」と呼びます。</p>
+<h2>MCPが生まれる前、AIは何に困っていたのか?</h2>
+<p>2023年から2024年にかけて、AIの「頭のよさ」は急速に上がりました。ところが、仕事で使おうとすると、すぐに壁にぶつかります。社内のファイルやチャットの履歴、顧客データをAIに参照させるには、多くの場合、サービスごとに連携の仕組みを用意する必要があったのです。</p>
+<p>AnthropicはMCPの発表文で、企業のデータが部署ごとに分かれていたり、古い業務システムの中にあったりするため、最も高性能なAIでさえデータから切り離されている、と指摘しました。新しいデータ源をつなぐたびに個別の開発が必要で、つながったシステムを広げていくのが難しい、というのです(<a href="https://www.anthropic.com/news/model-context-protocol">Anthropic</a>)。</p>
+<p>これはよく「N×M問題」と呼ばれます。AIアプリがN個、つなぎたいサービスがM個あると、組み合わせの数だけ連携を作らなければなりません。たとえばAIアプリが5つ、サービスが20個なら、最大で100通りです。</p>
+<p>解決しようとした先行例はありました。OpenAIは2023年3月にChatGPTのプラグインを(<a href="https://openai.com/index/chatgpt-plugins/">OpenAI</a>)、同年6月にAIが外部の機能を呼び出せる「関数呼び出し(function calling)」を発表しています(<a href="https://openai.com/index/function-calling-and-other-api-updates/">OpenAI</a>)。ただ、これらはOpenAIの製品のための仕組みで、ほかの会社のAIでそのまま使えるものではありませんでした。</p>
+<p>必要だったのは、どのAIからでも、どのサービスにでも同じ方法でつなげる「共通の差し込み口」でした。</p>
+<h2>誰が、どうやってMCPを作ったのか?</h2>
+<p>MCPを作ったのは、Anthropicのエンジニアであるデビッド・ソリア・パラ(David Soria Parra)さんと、ジャスティン・スパー=サマーズ(Justin Spahr-Summers)さんの2人です(<a href="https://www.anthropic.com/news/model-context-protocol">Anthropic</a>)。</p>
+<p>MCPの公式ブログによると、始まりは2024年の夏でした。ソリア・パラさんがスパー=サマーズさんにプロトコルの案を持ちかけたのが最初だといいます(<a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">MCP公式ブログ「Two Years of MCP Builders」</a>)。</p>
+<p>発想のもとになったのは、ソフトウェア開発の世界にあった前例です。MCPの仕様書は、「Language Server Protocol(LSP)から一部着想を得ている」と書いています(<a href="https://modelcontextprotocol.io/specification/2025-11-25">MCP仕様</a>)。</p>
+<p>LSPは、プログラムを書くためのエディタ(VS Codeなど)と、プログラミング言語ごとの補完やエラー表示の機能をつなぐ共通ルールです。LSPが広まる前は、「エディタの数 × 言語の数」だけ対応を作る必要がありました。共通ルールができたことで、言語側は一度作れば多くのエディタで動き、エディタ側も一度対応すれば多くの言語を扱えるようになりました。</p>
+<p>MCPがやろうとしたのは、これをAIの世界でやることです。AIアプリ側がMCPに対応すれば、同じ方式に対応した多くのサービスと、共通の仕組みで連携できます。サービス側も一度MCPで作れば、MCPに対応した複数のAIから使ってもらえます。先ほどの例なら、5つのAIアプリと20のサービスがそれぞれ共通の規格に対応すればよいので、単純化すると100通りの個別開発が25の対応で済む、という考え方です。</p>
+<h2>2024年11月25日に、何が発表されたのか?</h2>
+<p>2024年11月25日、AnthropicはMCPをオープンソースとして公開しました(<a href="https://www.anthropic.com/news/model-context-protocol">Anthropic</a>)。公開されたのは3つです。</p>
+<ol>
+<li><strong>MCPの仕様と、開発者向けの開発キット(SDK)</strong></li>
+<li><strong>Claudeのデスクトップアプリでの対応:</strong> 自分のパソコンで動かすMCPサーバーに、Claudeからつなげるようになった</li>
+<li><strong>MCPサーバーの見本集:</strong> Google Drive、Slack、GitHub、Git、Postgres(データベース)、Puppeteer(ブラウザ操作)など、よく使われるサービス向けのものをオープンソースで公開</li>
+</ol>
+<p>最初から協力企業もいました。決済のBlockと、営業データのApolloはすでにMCPを組み込んでおり、開発ツールのZed、Replit、Codeium、Sourcegraphも対応を進めていると発表されています。BlockのCTO、ダンジ・R・プラサンナ(Dhanji R. Prasanna)さんは「MCPのようなオープンな技術は、AIを現実のアプリケーションにつなぐ橋だ」とコメントしました(<a href="https://www.anthropic.com/news/model-context-protocol">Anthropic</a>)。</p>
+<p>ちなみに、仕様の最初の版は「2024-11-05」という名前です(<a href="https://modelcontextprotocol.io/specification/2024-11-05">MCP仕様 2024-11-05</a>)。MCPの仕様は、バージョン番号ではなく日付で呼ぶ決まりになっていて、このあと「2025-03-26」「2025-06-18」と続いていきます。</p>
+<h2>最初のMCPは、どんな仕組みだったのか?</h2>
+<p>技術の細部に入りすぎない範囲で、骨格だけ押さえておきます。</p>
+<p>MCPには3つの登場人物がいます。</p>
+<ul>
+<li><strong>ホスト:</strong> 人が使うAIアプリ(Claudeのデスクトップアプリなど)</li>
+<li><strong>クライアント:</strong> ホストの中で、MCPサーバーとのやり取りを受け持つ部分</li>
+<li><strong>サーバー:</strong> AIアプリからの依頼を受け取り、外部のサービスやファイルに取り次ぐプログラム(「Slack用のMCPサーバー」など)。自分のパソコンで動くものも、サービスを提供する会社が運営するものもあります</li>
+</ul>
+<p>サーバーがAIに差し出せるものは、大きく3種類と決められました。</p>
+<ul>
+<li><strong>ツール:</strong> AIが実行できる操作。「メールを送る」「表に1行足す」など</li>
+<li><strong>リソース:</strong> AIが読める情報。ファイルの中身やデータベースの記録など</li>
+<li><strong>プロンプト:</strong> よく使う指示のひな形</li>
+</ul>
+<p>依頼や返答の書き方には、JSON-RPC 2.0という以前からある共通の書式が採用されました。そのメッセージを届ける方法として、同じパソコンの中でやり取りする方式と、ネットワークを通じてやり取りする方式の2つが用意されています(<a href="https://modelcontextprotocol.io/specification/2024-11-05">MCP仕様 2024-11-05</a>)。</p>
+<p>発表時にAnthropicが提供したClaudeのデスクトップアプリが対応していたのは、前者、つまり同じパソコンで動くMCPサーバーにつなぐ使い方でした。発表文でも、企業が本番で使えるリモートのサーバーを作るための道具は「これから」とされていました(<a href="https://www.anthropic.com/news/model-context-protocol">Anthropic</a>)。</p>
+<p>つまり最初のMCPは、開発者が自分のパソコンで試すところから始まった、まだ小さな仕組みだったのです。</p>
+<h2>2025年3月、なぜ流れが一気に変わったのか?</h2>
+<p>発表からしばらくは、使い手の中心は開発者でした。風向きが変わったのは2025年3月です。この月に、3つの出来事が重なりました。</p>
+<h3>1つ目:Microsoftが業務向け製品で対応した(3月19日)</h3>
+<p>Microsoftは、業務用のAIエージェントを作るサービス「Copilot Studio」でMCPに対応したと発表しました(<a href="https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/introducing-model-context-protocol-mcp-in-copilot-studio-simplified-integration-with-ai-apps-and-agents/">Microsoft Copilot Blog</a>)。当初は一部の環境で使えるプレビューでしたが、大手IT企業の業務向け製品がMCPを取り込んだ、初期の代表例です。</p>
+<h3>2つ目:ネット越しの接続と許可の手続きが整った(3月26日)</h3>
+<p>仕様の2つ目の版「2025-03-26」が出ました。主な変更は4つあります(<a href="https://modelcontextprotocol.io/specification/2025-03-26/changelog">変更履歴</a>)。</p>
+<ul>
+<li><strong>OAuth 2.1にもとづく認可の仕組み:</strong> 「このAIに、私のアカウントのこの範囲だけ触らせる」という許可を、標準的な方法で出せるようになった</li>
+<li><strong>Streamable HTTPという新しい通信方式:</strong> 最初の版のネットワーク越しの方式を置き換え、より柔軟にした</li>
+<li><strong>複数の依頼をまとめて送る機能(JSON-RPCのバッチ):</strong> ただし、次の版で取り除かれる</li>
+<li><strong>ツールの注釈:</strong> そのツールが「読むだけ」なのか「データを壊しうる」のかなど、性質を書き添えられるようにした</li>
+</ul>
+<p>ネットワーク越しの接続そのものは、初版から可能でした。この改訂で通信方式が見直され、アクセスを許可する手続きも標準化されたことで、MCPサーバーをサービスを提供する会社の側に置き、利用者はURLを登録してログインするだけでつなぐ、という使い方がしやすくなりました。のちに各社の「コネクタ」として広まる使い方の土台は、この版で整ったといえます。ツールの注釈は、第3回で安全性の話としてもう一度登場します。</p>
+<h3>3つ目:OpenAIが採用した(3月26日)</h3>
+<p>そして同じ日、OpenAIのサム・アルトマン(Sam Altman)CEOがXに投稿しました。TechCrunchによると、アルトマン氏は次のように述べています。</p>
+<blockquote>
+<p>「MCPは多くの人に支持されています。私たちの製品全体で対応を進められることをうれしく思います」(People love MCP and we are excited to add support across our products. 編集部訳)</p>
+</blockquote>
+<p>報道によると、MCPはこの日からOpenAIのエージェント開発キット(Agents SDK)で使えるようになり、ChatGPTのデスクトップアプリとResponses APIへの対応も予告されました(<a href="https://techcrunch.com/2025/03/26/openai-adopts-rival-anthropics-standard-for-connecting-ai-models-to-data/">TechCrunch</a>、<a href="https://openai.github.io/openai-agents-python/mcp/">OpenAI Agents SDKのドキュメント</a>)。</p>
+<p>AIの開発で激しく競っている2社のうち一方が、もう一方の作った規格を採用したのです。ここで、MCPは「Anthropicの規格」から「業界の共通語の候補」に変わりました。</p>
+<h2>Googleまで加わったのは、いつか?</h2>
+<p>2週間後の2025年4月9日、TechCrunchによると、Google DeepMindのデミス・ハサビス(Demis Hassabis)CEOが、GeminiのモデルとSDKでMCPに対応する方針をXで表明しました。具体的な時期は示されませんでした(<a href="https://techcrunch.com/2025/04/09/google-says-itll-embrace-anthropics-standard-for-connecting-ai-models-to-data/">TechCrunch</a>、<a href="https://x.com/demishassabis/status/1910107859041271977">デミス・ハサビス氏の投稿</a>)。</p>
+<p>これで、Anthropic、OpenAI、Google、Microsoftという、主要なAIの作り手がそろってMCPに乗ることになりました。発表から約4か月半のことです。</p>
+<p>この頃、MCPはよく「AIのUSB-C」にたとえられるようになります。公式サイトも、MCPを「AIアプリのためのUSB-Cポートのようなもの」と説明しています(<a href="https://modelcontextprotocol.io/docs/getting-started/intro">MCP公式サイト</a>)。米Ars Technicaは2025年4月1日、「激しく競うライバル同士をまとめつつある、AIの新しいUSB-C」と見出しをつけました(<a href="https://arstechnica.com/information-technology/2025/04/mcp-the-new-usb-c-for-ai-thats-bringing-fierce-rivals-together/">Ars Technica</a>)。</p>
+<p>なお、ハサビス氏の表明と同じ4月9日、Google Cloudは「A2A(Agent2Agent)」という別のプロトコルも発表しています(<a href="https://developers.googleblog.com/ja/a2a-a-new-era-of-agent-interoperability/">Google Developers Blog</a>)。MCPが「AIと道具」をつなぐのに対し、A2Aは「AIエージェント同士」をつなぐための規格です。両者の関係は、第3回で詳しく扱います。</p>
+<h2>なぜMCPは、ここまで速く広がったのか?</h2>
+<p>ここからは、事実をふまえた編集部の見立てです。</p>
+<p><strong>1. 最初からオープンだった。</strong> MCPは公開初日から仕様も開発キットもオープンソースで、誰でも使え、誰でも提案できました。競合他社にとって「Anthropicの製品に乗る」のではなく、「公開された規格に乗る」と説明できたことは大きかったと考えられます。</p>
+<p><strong>2. 小さく、すぐ試せた。</strong> 仕組みは、ツール・リソース・プロンプトの3種類と、以前からある書式の組み合わせです。見本のサーバーや開発キットが初日から公開されていたため、開発者が小規模な連携を試しやすい環境が整っていました。</p>
+<p><strong>3. 前例があった。</strong> LSPが、同じ考え方で「組み合わせの爆発」を解いた実績がありました。開発者にとって、MCPの狙いは理解しやすいものだったはずです。</p>
+<p><strong>4. タイミングが合った。</strong> 2025年は、AIが答えるだけでなく作業もする「AIエージェント」が本格的に使われ始めた年です。エージェントには道具が要ります。MCPは、その需要が高まる時期に、ちょうど使える形で置かれていました。</p>
+<p>一方で、この時点のMCPには大きな宿題も残っていました。ネット越しにつなぐなら、誰に何を許すのか。悪意のあるサーバーが混ざったらどうするのか。Anthropic一社が持つ規格のままでいいのか。第2回は、こうした宿題に向き合った2025年の後半を追います。</p>
+<h2>第1回の年表</h2>
+<ul>
+<li><strong>2024年夏:</strong> ソリア・パラさんとスパー=サマーズさんがプロトコルの構想を始める</li>
+<li><strong>2024年11月25日:</strong> AnthropicがMCPをオープンソースで公開(仕様は「2024-11-05」版)。開発キット、Claudeデスクトップ対応、見本サーバー集</li>
+<li><strong>2025年3月19日:</strong> MicrosoftがCopilot StudioでMCPに対応(プレビュー)</li>
+<li><strong>2025年3月26日:</strong> 仕様「2025-03-26」版。OAuth 2.1の認可、Streamable HTTP、ツールの注釈など</li>
+<li><strong>2025年3月26日:</strong> OpenAIがMCP採用を表明。Agents SDKで提供開始</li>
+<li><strong>2025年4月9日:</strong> Google DeepMindがGeminiでのMCP対応方針を表明。同日、Google CloudがA2Aを発表</li>
+</ul>
+<h2>次回予告</h2>
+<p>第2回「標準になるまで」では、2025年4月から12月を扱います。Claudeの「インテグレーション」とリモート接続の普及、Windowsへの組み込みの発表、相次いだセキュリティの問題、公式レジストリの誕生、ChatGPTのアプリ、そしてAnthropicがMCPをLinux Foundation傘下の財団に移した12月9日の発表までをたどります。</p>
+<h2>出典</h2>
+<ul>
+<li><a href="https://www.anthropic.com/news/model-context-protocol">Introducing the Model Context Protocol(Anthropic、2024年11月25日)</a></li>
+<li><a href="https://blog.modelcontextprotocol.io/posts/mcp-turns-two/">Two Years of MCP Builders(MCP公式ブログ、2026年11月24日)</a></li>
+<li><a href="https://openai.com/index/chatgpt-plugins/">ChatGPT plugins(OpenAI、2023年3月23日)</a></li>
+<li><a href="https://openai.com/index/function-calling-and-other-api-updates/">Function calling and other API updates(OpenAI、2023年6月13日)</a></li>
+<li><a href="https://modelcontextprotocol.io/specification/2024-11-05">MCP仕様 2024-11-05</a></li>
+<li><a href="https://modelcontextprotocol.io/specification/2025-03-26/changelog">MCP仕様 2025-03-26 変更履歴</a></li>
+<li><a href="https://modelcontextprotocol.io/specification/2025-11-25">MCP仕様 2025-11-25(LSPへの言及)</a></li>
+<li><a href="https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/introducing-model-context-protocol-mcp-in-copilot-studio-simplified-integration-with-ai-apps-and-agents/">Introducing Model Context Protocol in Copilot Studio(Microsoft、2025年3月19日)</a></li>
+<li><a href="https://techcrunch.com/2025/03/26/openai-adopts-rival-anthropics-standard-for-connecting-ai-models-to-data/">OpenAI adopts rival Anthropic's standard(TechCrunch、2025年3月26日)</a></li>
+<li><a href="https://openai.github.io/openai-agents-python/mcp/">OpenAI Agents SDK: MCP</a></li>
+<li><a href="https://techcrunch.com/2025/04/09/google-says-itll-embrace-anthropics-standard-for-connecting-ai-models-to-data/">Google says it'll embrace Anthropic's standard(TechCrunch、2025年4月9日)</a></li>
+<li><a href="https://x.com/demishassabis/status/1910107859041271977">デミス・ハサビス氏の投稿(2025年4月9日)</a></li>
+<li><a href="https://modelcontextprotocol.io/docs/getting-started/intro">What is the Model Context Protocol (MCP)?(MCP公式サイト)</a></li>
+<li><a href="https://arstechnica.com/information-technology/2025/04/mcp-the-new-usb-c-for-ai-thats-bringing-fierce-rivals-together/">MCP: The new "USB-C for AI"(Ars Technica、2025年4月1日)</a></li>
+<li><a href="https://developers.googleblog.com/ja/a2a-a-new-era-of-agent-interoperability/">Agent2Agent プロトコル(A2A)の発表(Google Developers Blog、2025年4月9日)</a></li>
+</ul>
+<hr />
+<p><em>この記事は、AIが下書きし、Protokolla編集部が確認しています。事実の誤りに気づいた方は、コメントで教えてください。</em></p></body></html>

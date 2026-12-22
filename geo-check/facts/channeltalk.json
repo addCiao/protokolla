@@ -1,0 +1,142 @@
+{
+  "site_id": "channeltalk",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "Channel Corp.",
+      "url": "https://channel.io/jp",
+      "quote": "© 2026 Channel Corp."
+    },
+    {
+      "key": "導入相談窓口電話番号",
+      "value": "050-3172-1450",
+      "url": "https://channel.io/jp",
+      "quote": "導入相談 050-3172-1450"
+    },
+    {
+      "key": "導入相談受付時間",
+      "value": "平日10-12時/13-17時 (時間外はチャットへ)",
+      "url": "https://channel.io/jp",
+      "quote": "📞導入相談: 050-3172-1450 (平日10-12時/13-17時)|時間外はチャットへ"
+    },
+    {
+      "key": "主な無料プランの制限",
+      "value": "CXは2名まで無料、コラボレーションは30名まで無料",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "無料で始める CX 2名まで無料 ... コラボレーション 30名まで無料"
+    },
+    {
+      "key": "Startupプランの料金",
+      "value": "20,000円 /月 (創業3年以内の企業)",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "Startup 20,000円 /月 創業3年以内の企業"
+    },
+    {
+      "key": "Businessプランの対象顧客",
+      "value": "年商10億円以上の企業",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "Business おすすめ お問い合わせ 年商10億円以上の企業"
+    },
+    {
+      "key": "Enterpriseプランの対象顧客",
+      "value": "年商30億円以上の企業",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "Enterprise お問い合わせ 年商30億円以上の企業"
+    },
+    {
+      "key": "有料プランの契約期間と支払い方法",
+      "value": "すべての有料プランは年間契約で、一括払いまたは分割払いを選択可能",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "すべての有料プランは年間契約です。一括払いまたは分割払いを選択できます。"
+    },
+    {
+      "key": "分割払いの割増率",
+      "value": "総支払額は年額一括払いよりも15%高い",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "分割払いを選択された場合、総支払額は年額一括払いよりも 15% 高くなります。"
+    },
+    {
+      "key": "価格の税表記",
+      "value": "すべての料金は消費税（10%）別",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "すべての料金は消費税（10%）別です。"
+    },
+    {
+      "key": "有料機能の無料トライアル",
+      "value": "14日間トライアル可能",
+      "url": "https://channel.io/jp/pricing",
+      "quote": "有料機能を14日間トライアル可能"
+    },
+    {
+      "key": "Growthプランの改定後料金(月契約)",
+      "value": "12,000円 (税別)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "月契約 12,000円 (税別)"
+    },
+    {
+      "key": "Growthプランの改定後料金(年契約・12分割)",
+      "value": "9,000円 (税別)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "年契約 9,000円 (12分割) (税別)"
+    },
+    {
+      "key": "ALF v2の料金改定(問い合わせ参加)",
+      "value": "500AU/件 (*1AU = 0.1円)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "問い合わせ参加： 500AU /件 (*1AU = 0.1円)"
+    },
+    {
+      "key": "ALF v2の料金改定(タスク実行)",
+      "value": "200AU/件 (*1AU = 0.1円)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "タスク実行： 200AU /件 (*1AU = 0.1円)"
+    },
+    {
+      "key": "ALF v2リリース日",
+      "value": "2025年10月31日(金)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "2025年10月31日(金) ALF v2를リリースします。"
+    },
+    {
+      "key": "ALF v1提供終了日",
+      "value": "2025年11月28日(金)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0",
+      "quote": "2025年11月28日(金) ALF v1の提供が終了し、ALF v2のみが利用できます。"
+    },
+    {
+      "key": "Early Stageプランの利用条件",
+      "value": "MU 3,000以下/基本シート 10以下/オペレーターシート 5以下",
+      "url": "https://docs.channel.io/help/ja/articles/%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%A8%E5%A5%91%E7%B4%84%E6%96%B9%E6%B3%95-df0f42a5",
+      "quote": "Early Stage利用条件：MU 3,000以下/基本シート 10以下/オペレーターシート 5以下"
+    },
+    {
+      "key": "メールALFのセッション維持時間",
+      "value": "顧客の最終回答から48時間",
+      "url": "https://docs.channel.io/help/ja/articles/%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E3%81%AE%E8%A9%B3%E7%B4%B0%E3%81%A8%E5%A5%91%E7%B4%84%E6%96%B9%E6%B3%95-df0f42a5",
+      "quote": "メールALFは他のサービスよりも顧客とやり取りする時間が長いため、顧客の最終回答から48時間はALFのセッションが維持されます。"
+    },
+    {
+      "key": "主な機能AIエージェント",
+      "value": "ALF",
+      "url": "https://channel.io/jp",
+      "quote": "AIエージェント ALF"
+    },
+    {
+      "key": "主な機能AI参謀",
+      "value": "CoS",
+      "url": "https://channel.io/jp",
+      "quote": "チャネルワークスのブレインである「AI参謀 CoS」"
+    },
+    {
+      "key": "現行の料金ページのプラン",
+      "value": "無料、Startup(月20,000円、創業3年以内)、Business(年商10億円以上)、Enterprise(年商30億円以上)。Growthプランは料金ページに表示なし",
+      "url": "https://channel.io/jp/pricing"
+    },
+    {
+      "key": "改定前の料金(2025年11月27日まで)",
+      "value": "Growth月契約9,600円、年契約12分割7,200円。ALF v1は解決ごとに課金(1〜1,000件90円/件)",
+      "url": "https://docs.channel.io/updates/ja/articles/20251128-%E6%9C%89%E6%96%99%E3%83%97%E3%83%A9%E3%83%B3%E5%8F%8A%E3%81%B3ALF%E6%A9%9F%E8%83%BD%E3%81%AE%E6%96%99%E9%87%91%E6%94%B9%E5%AE%9A%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%94%E6%A1%88%E5%86%85-8bd5ddd0"
+    }
+  ]
+}

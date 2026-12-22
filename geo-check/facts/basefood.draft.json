@@ -1,0 +1,102 @@
+{
+  "facts": [
+    {
+      "key": "運営会社名",
+      "value": "ベースフード株式会社（BASE FOOD Inc.）",
+      "url": "https://basefood.co.jp/corporate",
+      "quote": "会社名 ベースフード株式会社（BASE FOOD Inc.）"
+    },
+    {
+      "key": "設立年",
+      "value": "2016年4月5日",
+      "url": "https://basefood.co.jp/corporate",
+      "quote": "設立 2016年4月5日"
+    },
+    {
+      "key": "上場市場",
+      "value": "東京証券取引所グロース市場",
+      "url": "https://basefood.co.jp/ir/faq/",
+      "quote": "A. 東京証券取引所グロース市場に上場しています。"
+    },
+    {
+      "key": "証券コード",
+      "value": "2936",
+      "url": "https://basefood.co.jp/ir/faq/",
+      "quote": "A. （2936）となります。"
+    },
+    {
+      "key": "事業内容",
+      "value": "完全栄養食の開発・販売",
+      "url": "https://basefood.co.jp/corporate",
+      "quote": "事業内容 完全栄養食の開発・販売"
+    },
+    {
+      "key": "主な商品ラインナップ",
+      "value": "BASE BREAD、BASE RAMEN、BASE YAKISOBA、BASE Cookies、BASE Pancake Mix、BASE Pound Cake、LITEシリーズ",
+      "url": "https://shop.basefood.co.jp/",
+      "quote": "BASE BREAD®︎ BASE RAMEN®︎ BASE YAKISOBA®︎ BASE Cookies®︎ BASE Pancake Mix®︎ BASE Pound Cake®︎"
+    },
+    {
+      "key": "継続コース割引率",
+      "value": "初回20%OFF、2回目以降10%OFF",
+      "url": "https://shop.basefood.co.jp/",
+      "quote": "初回20%OFF 2回目以降10%OFF"
+    },
+    {
+      "key": "BASE BREAD プレーンの価格",
+      "value": "¥186~ / 袋 （税込）",
+      "url": "https://shop.basefood.co.jp/products/basebread/plain",
+      "quote": "BASE BREAD® プレーン ¥186~ / 袋 （税込）"
+    },
+    {
+      "key": "賞味期限",
+      "value": "約1~2ヶ月（BASE BREADはお届け希望日から約1ヶ月）",
+      "url": "https://shop.basefood.co.jp/products/basebread/plain",
+      "quote": "BASE BREADの賞味期限は、お届け希望日から約1ヶ月です。"
+    },
+    {
+      "key": "解約・変更の期限",
+      "value": "配達日の5日前まで",
+      "url": "https://basefood.co.jp/magazine/basefood/13350/",
+      "quote": "解約手続きが配達日の5日前を過ぎると、現時点の注文分をキャンセルできません。"
+    },
+    {
+      "key": "対象顧客・年齢制限（1歳未満）",
+      "value": "消化機能が未発達のため全商品お控えください",
+      "url": "https://shop.basefood.co.jp/products/basebread/plain",
+      "quote": "~1歳未満 全商品お控えください 消化機能が未発達のため、全商品をお控えください。"
+    },
+    {
+      "key": "対象顧客・年齢制限（1〜3歳未満の一部制限）",
+      "value": "BASE BREAD（ミニ食パン・レーズン）、BASE Pound Cake（アールグレイ、キャラメル）はお控えください",
+      "url": "https://shop.basefood.co.jp/products/basebread/plain",
+      "quote": "1歳~3歳未満 以下の商品はお控えください（酒精を含むため） BASE BREAD（ミニ食パン・レーズン） BASE Pound Cake（アールグレイ、キャラメル）"
+    },
+    {
+      "key": "代表取締役",
+      "value": "橋本 舜",
+      "url": "https://basefood.co.jp/corporate",
+      "quote": "代表取締役 橋本 舜"
+    },
+    {
+      "key": "資本金",
+      "value": "38,199千円",
+      "url": "https://basefood.co.jp/corporate",
+      "quote": "資本金 38,199千円"
+    },
+    {
+      "key": "決算期",
+      "value": "2月末",
+      "url": "https://basefood.co.jp/ir/faq/",
+      "quote": "Q 決算期はいつですか？ A. 決算期は2月末です。"
+    }
+  ],
+  "site_id": "basefood",
+  "pages": [
+    "https://shop.basefood.co.jp/",
+    "https://shop.basefood.co.jp/products/basebread/plain",
+    "https://basefood.co.jp/magazine/basefood/13350/",
+    "https://basefood.co.jp/corporate",
+    "https://basefood.co.jp/ir/faq/"
+  ]
+}

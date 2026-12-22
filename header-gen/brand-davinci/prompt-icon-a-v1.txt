@@ -1,0 +1,9 @@
+The attached reference images are finished pages of the same series. Use them for the style and the motifs: ink, paper, line quality, hatching. The composition is new.
+
+A page from Leonardo da Vinci's notebook: brown iron-gall ink, single color, on pale cream laid paper with subtle foxing; exploratory pen strokes, thin construction lines, light parallel hatching, unfinished and alive.
+
+A square account icon that will be cropped to a circle and shown very small (about 40 pixels). One single object, bold and instantly readable: the coupling joint from image 1 (the metal joint at the right-hand centre, a round ring with two crossing bars forming a cross inside it, and a short stub of rod leaving it).
+The joint is large and exactly centred, seen almost from the front: one thick round ring, and inside it one clear cross of two sturdy cylindrical bars, one vertical and one horizontal, one passing in front of the other, held by collars at the ring. Short rod stubs leave the ring to the left and right. The ring with its stubs fills about 62% of the image width. Its outlines are drawn with firm, darker, thicker pen strokes than in the references, with solid hatched shadows, so ring and cross stay legible at tiny size; a few searching strokes remain visible around the outline.
+Behind it, very faint: one or two thin construction circles concentric with the ring and a thin horizontal and vertical axis line through the centre. Nothing else. All drawing stays inside the central circle that is 86% of the image width; the corners are plain paper.
+ABSOLUTELY NO WRITING: no words, no letters, no numbers, no labels, no signature, no pseudo-script, no mirror writing anywhere, even though the reference images contain some.
+Square 1024 x 1024. No red, no second color, no ornaments, no borders, no frame, no blackletter. Not a photo, not 3D, not flat vector.

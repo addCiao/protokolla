@@ -1,0 +1,113 @@
+{
+  "facts": [
+    {
+      "key": "送料",
+      "value": "4,500円（税込）以上ご購入で送料無料",
+      "url": "https://etvos.com/shop/default.aspx",
+      "quote": "4,500円以上送料無料"
+    },
+    {
+      "key": "通常送料",
+      "value": "全国一律350円（税込）",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "1回のご注文が4,500円（税込）未満の場合は、送料は全国一律350円（税込）です。"
+    },
+    {
+      "key": "所在地",
+      "value": "大阪府大阪市淀川区西中島6-1-1新大阪プライムタワー 12F",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "大阪府大阪市淀川区西中島6-1-1 新大阪プライムタワー 12F"
+    },
+    {
+      "key": "運営会社名",
+      "value": "株式会社エトヴォス",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "株式会社エトヴォス お客様係"
+    },
+    {
+      "key": "設立年",
+      "value": "2007年",
+      "url": "https://etvos.com/about/",
+      "quote": "2007 「人と人を繋ぐ」ブランド、エトヴォス創業"
+    },
+    {
+      "key": "対象顧客",
+      "value": "敏感肌をはじめすべての肌に寄り添う",
+      "url": "https://etvos.com/about/",
+      "quote": "敏感肌をはじめすべての肌に寄り添い、 うるおいと艶を育むブランドです。"
+    },
+    {
+      "key": "定期コース割引",
+      "value": "最大17%OFF",
+      "url": "https://etvos.com/shop/e/eTEIKI/",
+      "quote": "最大 17%OFF!"
+    },
+    {
+      "key": "定期コース解約制限",
+      "value": "制限なし（次回配送予定日の10日前までのご連絡で解約可能）",
+      "url": "https://etvos.com/shop/e/eTEIKI/",
+      "quote": "解約の制限なし！次回配送予定日の10日前までのご連絡で、受取回数にかかわらず解約可能です。"
+    },
+    {
+      "key": "モイスチャライジングセラム通常価格",
+      "value": "4,994円 税込",
+      "url": "https://etvos.com/shop/g/gCN10694-000/",
+      "quote": "通常価格 4,994円 税込"
+    },
+    {
+      "key": "モイスチャライジングセラム定期コース価格",
+      "value": "4,145円～4,494円 税込",
+      "url": "https://etvos.com/shop/g/gCN10694-000/",
+      "quote": "定期コース価格 4,145円～4,494円 税込"
+    },
+    {
+      "key": "ミネラルシルキーベール通常価格",
+      "value": "3,872円 税込",
+      "url": "https://etvos.com/shop/g/gAE10012/?vid=AE10012-001",
+      "quote": "通常価格 3,872円 税込"
+    },
+    {
+      "key": "お問い合わせ電話番号",
+      "value": "0120-0477-80",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "フリーダイヤル0120-0477-80（平日10:00-17:00）までお気軽にご連絡ください。"
+    },
+    {
+      "key": "電話受付時間",
+      "value": "平日10:00-17:00",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "フリーダイヤル0120-0477-80（平日10:00-17:00）"
+    },
+    {
+      "key": "返品保証（未開封）",
+      "value": "商品到着後8日以内で未開封の場合のみ返品が可能",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "商品到着後8日以内で未開封の場合のみ返品ができる保証です。"
+    },
+    {
+      "key": "返品保証（30日間）",
+      "value": "商品到着後30日以内でご使用後に肌にトラブルが出られた場合に返品が可能",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "商品到着後30日以内でご使用後に肌にトラブルが出られた場合に返品ができる保証です。"
+    },
+    {
+      "key": "ゆうパック指定手数料",
+      "value": "350円（税込）",
+      "url": "https://etvos.com/shop/pages/faq.aspx",
+      "quote": "ゆうパック指定手数料350円（税込）が加算されます。"
+    }
+  ],
+  "site_id": "etvos",
+  "pages": [
+    "https://etvos.com/shop/default.aspx",
+    "https://etvos.com/shop/g/gCN10694-000/",
+    "https://etvos.com/shop/g/gAE10012/?vid=AE10012-001",
+    "https://etvos.com/about/",
+    "https://etvos.com/shop/pages/faq.aspx",
+    "https://etvos.com/shop/e/eTEIKI/",
+    "https://etvos.com/summer/",
+    "https://etvos.com/shop/cart/cart.aspx",
+    "https://etvos.com/shop/customer/regularhistory.aspx",
+    "https://etvos.com/shop/g/gCM10501-000/"
+  ]
+}

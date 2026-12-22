@@ -1,0 +1,173 @@
+{
+  "site_id": "osaji",
+  "as_of": "2026-12-21",
+  "facts": [
+    {
+      "key": "通常送料無料ライン",
+      "value": "5,500円以上",
+      "url": "https://osaji.net/",
+      "quote": "7,700円（税込）以上のお買い上げでギフトラッピングバッグをお届けします。"
+    },
+    {
+      "key": "ギフトバッグプレゼント条件",
+      "value": "7,700円（税込）以上",
+      "url": "https://osaji.net/",
+      "quote": "7,700円（税込）以上のお買い上げでギフトラッピングバッグをお届けします。"
+    },
+    {
+      "key": "エンリッチバイオセラム通常価格",
+      "value": "5,390円（税込）",
+      "url": "https://osaji.net/products/enrichbioserum",
+      "quote": "エンリッチバイオセラム\n 通常価格 \n ¥5,390\n (税込)"
+    },
+    {
+      "key": "エンリッチバイオセラム送料無料条件",
+      "value": "5,500円（税込）以上（沖縄県除く）",
+      "url": "https://osaji.net/products/enrichbioserum",
+      "quote": "5,500円（税込）以上で送料無料 （沖縄県除く）"
+    },
+    {
+      "key": "ニュアンス フェイスカラー通常価格",
+      "value": "3,300円（税込）",
+      "url": "https://osaji.net/products/facecolor",
+      "quote": "ニュアンス フェイスカラー\n 通常価格 \n ¥3,300\n (税込)"
+    },
+    {
+      "key": "創立者茂田正和の生年",
+      "value": "1978年11月",
+      "url": "https://osaji.net/pages/about",
+      "quote": "茂田正和 1978年11月生まれ"
+    },
+    {
+      "key": "書籍『42歳になったらやめる美容、はじめる美容』定価",
+      "value": "1,650円（税込）",
+      "url": "https://osaji.net/pages/about",
+      "quote": "定価：1,650円（税込）"
+    },
+    {
+      "key": "書籍『食べる美容』定価",
+      "value": "1,980円（税込）",
+      "url": "https://osaji.net/pages/about",
+      "quote": "定価：1,980円（税込）"
+    },
+    {
+      "key": "hisn クレンジングオイル価格",
+      "value": "4,620円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン クレンジングオイル 150mL ／ ¥4,620（税込）"
+    },
+    {
+      "key": "hisn ウォッシングフォーム価格",
+      "value": "4,180円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン ウォッシングフォーム 160mL ／ ¥4,180（税込）"
+    },
+    {
+      "key": "hisn リンクルローション価格",
+      "value": "5,280円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルローション 120mL ／ ¥5,280（税込）"
+    },
+    {
+      "key": "hisn ディープリペアセラム価格",
+      "value": "8,800円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン ディープリペアセラム 50mL ／ ¥8,800（税込）"
+    },
+    {
+      "key": "hisn リンクルクリーム価格",
+      "value": "6,600円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルクリーム 50g ／ ¥6,600（税込）"
+    },
+    {
+      "key": "hisn リンクルアイクリーム価格",
+      "value": "6,050円（税込）",
+      "url": "https://osaji.net/blogs/feature/special-interview-hisn",
+      "quote": "ヒスン リンクルアイクリーム 20g ／ ¥6,050（税込）無香料"
+    },
+    {
+      "key": "通常送料（本州等）",
+      "value": "550円（5,500円未満の場合）",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "5,500円(税込)以上のご注文で無料となり、5,500円(税込)未満の場合は、1配送につき550円の送料を別途いただいております。"
+    },
+    {
+      "key": "沖縄県の送料",
+      "value": "660円（5,500円以上）、1,200円（5,500円未満）",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "※沖縄県は5,500円(税込)以上のご注文で660円となり、5,500円(税込)未満の場合は、1配送につき1,200円の送料を別途いただいております。"
+    },
+    {
+      "key": "誕生日特典",
+      "value": "送料無料クーポンと550ポイント",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "誕生月の1日に、「送料無料クーポン」と「550ポイント」をご登録のメールアドレス宛にお送りします。"
+    },
+    {
+      "key": "バースデークーポン有効期限",
+      "value": "お誕生日月の1日から60日間",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "お誕生日月の1日にクーポンが付与され、その日を起点として60日間ご利用いただけます。"
+    },
+    {
+      "key": "運営会社名",
+      "value": "株式会社OSAJI",
+      "url": "https://osaji.net/pages/company",
+      "quote": "名 称 株式会社OSAJI"
+    },
+    {
+      "key": "設立年",
+      "value": "2023年10月13日",
+      "url": "https://osaji.net/pages/company",
+      "quote": "設 立 2023年10月13日（日東電化工業株式会社より分社化）"
+    },
+    {
+      "key": "本社所在地",
+      "value": "群馬県高崎市飯塚町1733番地の1",
+      "url": "https://osaji.net/pages/company",
+      "quote": "本社所在地 〒370-0069 群馬県高崎市飯塚町1733番地の1"
+    },
+    {
+      "key": "東京事務所",
+      "value": "東京都中央区東日本橋1-4-9-2F",
+      "url": "https://osaji.net/pages/company",
+      "quote": "東京事務所 〒103-0004 東京都中央区東日本橋1-4-9-2F"
+    },
+    {
+      "key": "代表者",
+      "value": "茂田正和",
+      "url": "https://osaji.net/pages/company",
+      "quote": "代 表 者 代表取締役 茂田正和"
+    },
+    {
+      "key": "資本金",
+      "value": "1億円",
+      "url": "https://osaji.net/pages/company",
+      "quote": "資 本 金 1億円"
+    },
+    {
+      "key": "従業員数",
+      "value": "約142名",
+      "url": "https://osaji.net/pages/company",
+      "quote": "従業員数 約142名 ※2025年12月時点"
+    },
+    {
+      "key": "主な商品・ブランド",
+      "value": "敏感肌スキンケア ライフスタイルブランド",
+      "url": "https://osaji.net/pages/company",
+      "quote": "敏感肌スキンケア ライフスタイルブランド"
+    },
+    {
+      "key": "対象顧客",
+      "value": "性別を問わずご使用いただけます",
+      "url": "https://osaji.net/pages/qa",
+      "quote": "はい、OSAJIの商品は性別を問わずご使用いただけます。"
+    },
+    {
+      "key": "改定前の価格(2026年4月14日まで)",
+      "value": "エンリッチバイオセラム5,170円、ニュアンス フェイスカラー3,190円。2026年4月15日に28品を値上げ",
+      "url": "https://www.fashionsnap.com/article/2026-04-13/beauty-price-revision-2026/"
+    }
+  ]
+}

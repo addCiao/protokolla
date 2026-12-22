@@ -1,0 +1,23 @@
+Three reference images are attached.
+Image 1 (guide-03-v6.png) is the layout guide: exact positions of axis, ticks, years, springs, names, and the course of the fibres. Trace its geometry as on a light table; it is a measured chronology, so horizontal positions must not drift. Ignore its mechanical line and its font.
+Image 2 (03-final-v4.png) is the reference for LINE QUALITY: soft, hair-like, organic flowing pen lines, light hatching, paper, ink and mood. Do NOT take positions from it.
+Image 3 (03-final-v5.png) is the previous version: keep its axis, springs, names, handwriting and framing exactly where they are, but replace its stiff ribbons and dashed lines completely.
+
+Draw a page from Leonardo da Vinci's notebook (like his studies of water and of hair in the Codex Atlanticus): brown iron-gall ink, single color, on pale cream laid paper with subtle foxing, unfinished and alive.
+
+Positions as fractions of the image (from the left and top edges):
+- Time axis: one thin hand-ruled horizontal ink line at 86.6% of the height, from 3% to 78%, then a dotted line to 96%, open-ended. Large ticks at 4.7% (2024), 29.1% (2025), 53.6% (2026), each year handwritten centred directly under its tick. Eleven small even ticks between each pair of large ticks.
+- Springs, each a small dark swirl of ink: MCP at 26.7%, height 60%. A2A at 35.9%, height 47%. AP2 at 46.5%, height 37%. ACP at 47.3%, height 68%, far below AP2. UCP at 54.4%, height 79%.
+- One thin vertical dashed construction line drops from each spring to the axis. These five are the only dashed lines in the drawing.
+
+THE CURRENTS (most important). To the right of each spring flows a loose, fuzzy, organic current made of dozens of very fine separate hair-thin pen lines, like long loosened hair or water in a stream. It starts narrow at the swirl, then spreads softly and widely; its width swells and thins irregularly; the lines vary in pressure, spacing and darkness, wander, overlap, leave gaps of paper; the edges fray, with single stray hairs drifting off. No outlines, no solid bands, no flat ribbons, no evenly spaced parallel lines, no ropes or cables.
+The currents mingle: ideas joining and parting. In several places in the right half, a thin wisp of fibres leaves one current, crosses the open paper in a soft curve and blends into a neighbouring current; elsewhere two currents lean together for a while, exchange a few fibres, and separate again. All five still remain recognisable as main streams running to the right, with bare paper between them. A crowded, restless field with no winner and no center.
+Strict rule: no current and no wisp ever runs into, touches or starts another spring. Every named spring stands apart, with clear paper between it and the other currents. No common trunk, no tree, no parent and child. Mingling happens only well to the right of both springs concerned.
+
+BEFORE EACH SPRING (to its left): a faint mist of many extremely thin, pale, feathery continuous hairs, like rubbed dry pencil or silverpoint trial strokes, gathering softly from the left into the swirl. Same organic hair quality as the currents but far paler, barely there; not dashed, not dotted, not broken into segments. The change from pale mist to dark ink happens exactly at the swirl.
+
+All currents fade into loose single hairs before the right page edge. At the far right a few very thin faint unnamed lines begin in empty paper, as in the guide. No arrows.
+
+Keep the top-right corner (right 35% of the width, top 30% of the height) completely plain blank paper.
+
+Words exactly: "Now and Next", "MCP", "A2A", "AP2", "ACP", "UCP", "2024", "2025", "2026". Each appears exactly once, in the small italic handwriting of Image 3. "Now and Next" is a modest heading at the top left with a light underline stroke. Each name sits just beside its own spring. No other letters or numbers, no mirror writing, no red, no ornaments, no borders. Wide landscape, exactly the framing and proportions of Image 1 (1280 x 670), no cropping, no added margin. Not a photo, not 3D, not flat vector, not an infographic.

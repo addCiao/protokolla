@@ -1,0 +1,7 @@
+Reference image 3 is a finished pen drawing: a hand-drawn map in the manner of Leonardo da Vinci's notebook. Reproduce it exactly, with one correction on the coins at the lower right. Images 1 and 2 only confirm the style. Everything else keeps its position, size, line and weight: the central lamp in its circle, the two lamps upper left, the three buildings, the book, key and letter, both market stalls, the roads, the arrows, the boundaries, the hills and hatching, the paper.
+
+THE CORRECTION: the two loose coins lying in front of the stacks carry small marks that look like letters. Remove these marks. Every coin, loose or stacked, has a completely blank face: only the plain inner rim line and two or three short parallel hatching strokes for shade. No curl, no figure, no symbol, no currency sign on any coin.
+
+The lower right territory with the stalls and coins stays clearly the darkest and densest part of the page; the other three stay light and thin.
+The bottom-left corner, the left 42% of the width and the bottom 33% of the height, stays completely blank paper.
+No words, no letters, no numbers, no labels, no signature, no pseudo-script anywhere. Single brown iron-gall ink on cream laid paper, no red, no ornaments, no borders. Wide landscape 1280 x 670, same framing, no cropping. Not a photo, not 3D, not flat vector.

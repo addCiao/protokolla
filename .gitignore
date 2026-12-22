@@ -11,3 +11,9 @@ __pycache__/
 # Wrangler / Node
 .wrangler/
 node_modules/
+
+# header-gen: keep scripts and prompts, not the generated images
+header-gen/**/*.png
+header-gen/**/*.jpg
+header-gen/**/*.jpeg
+header-gen/**/*.webp
