@@ -1,0 +1,13 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# 計測の生データとキャッシュ
+geo-check/data/
+geo-check/cache/
+__pycache__/
+
+# Wrangler / Node
+.wrangler/
+node_modules/
