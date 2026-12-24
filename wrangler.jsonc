@@ -3,16 +3,19 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "protokolla",
 	"compatibility_date": "2026-12-16",
-	// The script only touches the home page (note RSS -> 新着記事). Everything else
+	// The script only touches the home page and /articles/ (note RSS -> article lists). Everything else
 	// is served straight from site/.
 	"main": "src/worker.js",
 	"assets": {
 		"directory": "./site",
 		"binding": "ASSETS",
-		"run_worker_first": ["/", "/index.html"],
+		"run_worker_first": ["/", "/index.html", "/articles/", "/articles/index.html"],
 		// Unknown paths get 404.html with a real 404 status, not the home page.
 		"not_found_handling": "404-page"
 	},
+	// Every article seen in the note RSS is kept here, so articles that fall off the
+	// end of the feed stay in the site's list.
+	"kv_namespaces": [{ "binding": "NOTE_ARCHIVE", "id": "71a4042854d84046a974a0087b5e377e" }],
 	"routes": [
 		{ "pattern": "protokolla.net", "custom_domain": true }
 	],

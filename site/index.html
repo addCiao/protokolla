@@ -49,10 +49,10 @@
 				<img class="brand-logo" src="/assets/protokolla-logo-v2-dark.png" alt="prōtokolla" width="727" height="212">
 			</a>
 			<nav class="nav-links" aria-label="メインメニュー">
-				<a href="#about">取り組み</a>
-				<a href="#protocols">追いかける規格</a>
-				<a href="#tools">ツール</a>
-				<a href="https://note.com/protokolla" target="_blank" rel="noopener">note</a>
+				<a href="/#about">取り組み</a>
+				<a href="/#protocols">追いかける規格</a>
+				<a href="/#tools">ツール</a>
+				<a href="/articles/">記事</a>
 				<a href="https://x.com/protokolla_net" target="_blank" rel="noopener">X</a>
 			</nav>
 		</div>
@@ -70,12 +70,69 @@
 					あわせて、GEO・LLMO(AIの回答や検索に選ばれるための取り組み)など、AIの広がりで変わりつつある周辺の動きも調べ、レポートにまとめます。
 				</p>
 				<div class="hero-actions">
-					<a class="button primary" href="https://note.com/protokolla" target="_blank" rel="noopener">noteで記事を読む</a>
+					<a class="button primary" href="/articles/">記事を読む</a>
 					<a class="button secondary" href="#about">取り組みを見る</a>
 				</div>
 			</div>
 			<div class="hero-mark" aria-hidden="true">
 				<img src="/assets/protokolla-icon-dark.png" alt="" width="1024" height="1024">
+			</div>
+		</section>
+
+		<section id="articles" class="band band--paper" aria-labelledby="articles-title">
+			<div class="section-inner">
+				<div class="section-head">
+					<div>
+						<p class="eyebrow">Articles</p>
+						<h2 id="articles-title">新着記事</h2>
+					</div>
+					<a class="text-link" href="/articles/">記事一覧を見る <span aria-hidden="true">&rarr;</span></a>
+				</div>
+				<p class="section-intro">
+					毎週の動きは「週刊Protokolla」で、深く掘り下げたテーマは特集やマガジンでまとめます。記事を選ぶと、公開先のnoteで読めます。
+				</p>
+				<!-- Filled from the note RSS feed by src/worker.js; this list is the fallback. -->
+				<ul class="article-cards article-cards--home" id="note-latest">
+					<li class="article-card article-card--fallback"><a href="https://note.com/protokolla" target="_blank" rel="noopener"><span class="article-card-body"><span class="article-card-title">最新の記事はnoteでご覧いただけます</span><span class="article-card-cta">noteを開く <span aria-hidden="true">&#8599;</span></span></span></a></li>
+				</ul>
+				<p class="articles-more"><a class="button outline" href="/articles/">すべての記事を見る</a></p>
+			</div>
+		</section>
+
+		<section class="band band--ink" aria-labelledby="magazines-title">
+			<div class="section-inner">
+				<p class="eyebrow eyebrow--light">Magazines</p>
+				<h2 id="magazines-title">マガジン</h2>
+				<p class="section-intro">続けて読めるよう、テーマごとにnoteのマガジンにまとめています。</p>
+				<ul class="magazine-cards">
+					<li class="magazine-card"><a href="https://note.com/protokolla/m/m989bfd607d1b" target="_blank" rel="noopener">
+						<img src="/assets/magazines/weekly.webp" alt="" width="1280" height="454" loading="lazy" decoding="async">
+						<span class="magazine-card-body">
+							<span class="magazine-card-kicker">note マガジン</span>
+							<span class="magazine-card-title">週刊Protokolla</span>
+							<span class="magazine-card-desc">毎週火曜、この一週間でAIが何とつながったかを無料でまとめます。</span>
+							<span class="magazine-card-cta">マガジンを開く <span aria-hidden="true">&#8599;</span></span>
+						</span>
+					</a></li>
+					<li class="magazine-card"><a href="https://note.com/protokolla/m/m2737a0d41492" target="_blank" rel="noopener">
+						<img src="/assets/magazines/zukan.webp" alt="" width="1280" height="454" loading="lazy" decoding="async">
+						<span class="magazine-card-body">
+							<span class="magazine-card-kicker">note マガジン</span>
+							<span class="magazine-card-title">AIプロトコル図鑑</span>
+							<span class="magazine-card-desc">AIが道具やサービス、ほかのAIとつながるための共通ルールを、1つずつ調べてわかりやすく解説します。</span>
+							<span class="magazine-card-cta">マガジンを開く <span aria-hidden="true">&#8599;</span></span>
+						</span>
+					</a></li>
+					<li class="magazine-card"><a href="https://note.com/protokolla/m/m1c39d4580a71" target="_blank" rel="noopener">
+						<img src="/assets/magazines/mcp-2years.webp" alt="" width="1280" height="454" loading="lazy" decoding="async">
+						<span class="magazine-card-body">
+							<span class="magazine-card-kicker">note マガジン</span>
+							<span class="magazine-card-title">MCPの2年史</span>
+							<span class="magazine-card-desc">AIの「つなぎ方」の標準はどう生まれ、どこへ向かうのか。全3回の連載です。</span>
+							<span class="magazine-card-cta">マガジンを開く <span aria-hidden="true">&#8599;</span></span>
+						</span>
+					</a></li>
+				</ul>
 			</div>
 		</section>
 
@@ -240,32 +297,6 @@
 						</div>
 					</div>
 				</div>
-			</div>
-		</section>
-
-		<section id="articles" class="band band--paper" aria-labelledby="articles-title">
-			<div class="section-inner split">
-				<div>
-					<p class="eyebrow">Articles</p>
-					<h2 id="articles-title">記事はnoteで</h2>
-					<p class="section-intro">
-						記事はnoteで公開しています。毎週の動きは「週刊Protokolla」で、深く掘り下げたテーマは特集としてnoteのマガジンにまとめます。
-						最初の特集は、MCPが生まれてから標準になるまでを一次情報でたどる連載「MCPの2年史」です。
-					</p>
-					<h3 class="latest-title">新着記事</h3>
-					<!-- Filled from the note RSS feed by src/worker.js; this list is the fallback. -->
-					<ul class="article-list" id="note-latest">
-						<li><a href="https://note.com/protokolla/n/n73bdf26061a6" target="_blank" rel="noopener"><time class="article-date" datetime="2026-12-21">2026.12.21</time><span class="article-title">MCPの2年史 第2回:標準になるまで ── リモート接続の普及、安全性の課題、財団への移管</span></a></li>
-						<li><a href="https://note.com/protokolla/n/nb80457422897" target="_blank" rel="noopener"><time class="article-date" datetime="2026-12-19">2026.12.19</time><span class="article-title">MCPの2年史 第1回:誕生 ── AIが「つながらなかった」時代と、2024年11月25日</span></a></li>
-					</ul>
-					<p class="latest-more"><a href="https://note.com/protokolla" target="_blank" rel="noopener">noteですべての記事を見る <span aria-hidden="true">&rarr;</span></a></p>
-				</div>
-				<a class="link-card" href="https://note.com/protokolla/m/m1c39d4580a71" target="_blank" rel="noopener">
-					<span class="link-card-kicker">note マガジン</span>
-					<strong>MCPの2年史</strong>
-					<span>MCPの誕生から標準になるまで、そして2026年の今を、全3回でまとめて読めます。</span>
-					<span class="card-cta">マガジンを読む <span aria-hidden="true">&rarr;</span></span>
-				</a>
 			</div>
 		</section>
 
