@@ -60,4 +60,9 @@ def llm_json(prompt, cfg=None):
     txt = txt.strip()
     if txt.startswith("```"):
         txt = re.sub(r"^```\w*|```$", "", txt).strip()
-    return json.loads(txt)
+    try:
+        return json.loads(txt)
+    except json.JSONDecodeError:
+        # モデルがまれに壊れたエスケープ(\u の後が16進4桁でない等)を返すので、バックスラッシュを文字として扱い直す
+        fixed = re.sub(r'\\(?!["\\/bfnrt]|u[0-9a-fA-F]{4})', r"\\\\", txt)
+        return json.loads(fixed)

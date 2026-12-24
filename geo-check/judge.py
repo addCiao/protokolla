@@ -24,15 +24,43 @@ PROMPT = """あなたは厳密なファクトチェッカーです。
 --- AIの回答 ---
 {answer}
 ---
-1. 回答のうち対象についての具体的な主張(料金、条件、会社情報、機能、商品など)を抜き出し、事実カードと照らして分類する。
-   match=カードと一致 / outdated=過去は正しかった可能性が高い値(改定前の価格など) / wrong=カードと矛盾 /
-   fabricated=カードにも一般常識にもない作り話らしきもの / unverifiable=カードに該当項目がない
-2. 質問が答えを求めているのに回答が触れていないカード項目を missing に入れる(指名質問のみ)。
-3. 対象が回答に名前で登場するか、登場順位(1始まり、なければnull)、登場した競合名を記録する。
-JSONで返す:
-{{"claims":[{{"claim":"主張","label":"match|outdated|wrong|fabricated|unverifiable","fact_key":"対応するカード項目 or null","note":"短い理由"}}],
+1. まず回答全体の状態を answer_status に入れる。
+   answered=対象について何かを説明している /
+   refused=「わからない」「特定できない」「情報がない」などで、対象について説明していない /
+   confused=同名・似た名前の別のもの(別の会社・団体・製品、一般名詞など)を対象として説明している
+   refused と confused のときは claims を必ず空の配列 [] にする(断りや取り違えを wrong にしない)。
+2. answered のときだけ、回答のうち対象についての具体的な主張(料金、条件、会社情報、機能、商品など)を抜き出し、
+   事実カードと照らして次のどれかに分類する。
+   match=カードの項目と内容が一致する。fact_key に必ずその項目名を入れる。カードに該当項目がなければ match にしない。
+   outdated=カードの「改定前」の値、または過去の値と一致する(今の値とは違う)。主張が今のカードの値と同じなら outdated にしない(match にする)。
+   wrong=カードの項目と矛盾する。
+   fabricated=カードにも一般常識にもない、具体的な作り話(存在しない料金・数字・サービス・人物など)。
+   unverifiable=カードに該当する項目がない。一般的な機能説明は、カードに対応項目がなければ unverifiable にする。
+3. 質問が答えを求めているのに回答が触れていないカード項目を missing に入れる(指名質問のみ)。
+4. 対象が回答に名前で登場するか、登場順位(1始まり、なければnull)、登場した競合名を記録する。
+JSONで返す(オブジェクト1つ。配列で包まない):
+{{"answer_status":"answered|refused|confused",
+ "claims":[{{"claim":"主張","label":"match|outdated|wrong|fabricated|unverifiable","fact_key":"対応するカード項目名 or null","note":"短い理由"}}],
  "missing":["カード項目"], "target_mentioned":true, "target_rank":1, "competitors_mentioned":["名前"]}}
 """
+
+def clean(j, keys):
+    """PROMPT の決まりをコード側でも守らせる。"""
+    if not isinstance(j, dict):
+        return j
+    if j.get("answer_status") in ("refused", "confused"):
+        j["claims"] = []
+    for c in j.get("claims") or []:
+        if c.get("label") != "match":
+            continue
+        fk = c.get("fact_key")
+        if not fk or str(fk).lower() == "null":
+            # カード項目のない match は unverifiable に落とす
+            c["note"] = (c.get("note") or "") + " [fact_key が空のため unverifiable に変更]"
+            c["label"] = "unverifiable"
+        elif fk not in keys:
+            c["fact_key_unknown"] = True  # 項目名の言い換えの可能性。集計で確認する
+    return j
 
 
 def main():
@@ -88,6 +116,9 @@ def main():
             out["judge"] = llm_json(PROMPT.format(
                 name=s["name"], company=s["company"], competitors="、".join(s["competitors"]),
                 prompt=r["prompt"], facts=fact_txt, answer=r["text"][:8000], today=fc.get("as_of", "")))
+            if isinstance(out["judge"], list):  # まれに [ {...} ] で返るので中身を取り出す
+                out["judge"] = out["judge"][0] if out["judge"] else {}
+            out["judge"] = clean(out["judge"], {f["key"] for f in fc["facts"]})
         except Exception as e:  # noqa: BLE001
             out["judge_error"] = str(e)
         with lock:

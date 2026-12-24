@@ -50,6 +50,13 @@ def tokens(claim):
     return [n.replace(",", "") for n in nums if len(n.replace(",", "")) >= 3]
 
 
+def current_tokens(value):
+    """カード値から「今の値」の数字を取り出す。日付と(改定前 …)の部分は除く。"""
+    v = re.sub(r"\d{4}年(\d{1,2}月)?(\d{1,2}日)?", "", value or "")
+    v = re.sub(r"[(（]?改定前[^)）]*[)）]?", "", v)
+    return tokens(v)
+
+
 def main():
     src = sys.argv[1]
     facts_dir = os.path.join(HERE, "facts")
@@ -62,22 +69,32 @@ def main():
             continue
         fc = json.load(open(fc_path, encoding="utf-8"))
         urls = sorted({f.get("url") for f in fc["facts"] if f.get("url")})
+        keyval = {f["key"]: f.get("value", "") for f in fc["facts"]}
         for c in j.get("claims", []):
             if c.get("label") not in ("outdated", "wrong"):
                 continue
             toks = tokens(c["claim"])
             if not toks:
                 continue
-            hits = []
+            # 同じ項目の今の値(主張と同じ数字は除く)。これも載っている保存版は「今のページ」とみなして一致に数えない
+            fk = c.get("fact_key") or ""
+            cur = []
+            if fk in keyval and "改定前" not in fk:
+                cur = [t for t in current_tokens(keyval[fk]) if t not in toks]
+            hits, excluded = [], []
             for u in urls:
                 for ts in POINTS:
                     s = snapshot(u, ts)
                     flat = s.get("text", "").replace(",", "")
                     if s.get("ts") and all(t in flat for t in toks):
-                        hits.append({"url": u, "snapshot": s["ts"]})
+                        if cur and any(t in flat for t in cur):
+                            excluded.append({"url": u, "snapshot": s["ts"]})
+                        else:
+                            hits.append({"url": u, "snapshot": s["ts"]})
             out.append({"provider": r["provider"], "mode": r["mode"], "qid": r["qid"], "rep": r["rep"],
                         "site_id": r["site_id"], "claim": c["claim"], "label": c["label"], "tokens": toks,
-                        "matched_snapshots": hits,
+                        "fact_key": fk or None, "current_tokens": cur,
+                        "matched_snapshots": hits, "excluded_snapshots": excluded,
                         "latest_match": max((h["snapshot"] for h in hits), default=None)})
     dst = src.replace(".judged.jsonl", ".wayback.json")
     json.dump(out, open(dst, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

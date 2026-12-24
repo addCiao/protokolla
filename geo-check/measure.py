@@ -24,10 +24,10 @@ sys.path.insert(0, HERE)
 from providers import CALLERS, KEYS  # noqa: E402
 
 
-def load():
+def load(prompts_file="prompts.csv"):
     with open(os.path.join(HERE, "config.json"), encoding="utf-8") as f:
         cfg = json.load(f)
-    with open(os.path.join(HERE, "prompts.csv"), encoding="utf-8") as f:
+    with open(os.path.join(HERE, prompts_file), encoding="utf-8") as f:
         prompts = list(csv.DictReader(f))
     return cfg, prompts
 
@@ -66,8 +66,9 @@ def main():
     ap.add_argument("--only", default="", help="カンマ区切りのプロバイダ名に限定")
     ap.add_argument("--types", default="", help="質問の型に限定(例: category,compare)")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--prompts", default="prompts.csv", help="質問のCSV(geo-check からの相対パス)")
     a = ap.parse_args()
-    cfg, prompts = load()
+    cfg, prompts = load(a.prompts)
     if a.check:
         sys.exit(0 if check(cfg) else 1)
     if not a.mode:
