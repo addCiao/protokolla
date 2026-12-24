@@ -1,0 +1,24 @@
+A lock being tested with wrong keys. The viewer must understand at once: many different keys have been tried, and the lock REFUSES the wrong one. The key sits in the keyhole but its bit does not match the wards inside, so the bolt stays shut.
+LEFT SIDE and LOWER LEFT CORNER: one very large old iron box lock, mounted on a thick plank, cut off by the left and bottom edges, within the leftmost 22% of the width and the lowest 60% of the height. Its front plate is partly CUT AWAY so that the inside shows: a few curved wards, one spring and a heavy square bolt that is plainly still SHOT into its staple. One big key is pushed into it from the right, and its notched bit is stopped by the wards.
+RIGHT SIDE and LOWER RIGHT CORNER: a big loose iron ring lying on a low bench, threaded with five or six large old keys fanned out, all with clearly DIFFERENT bits and bows, cut off by the right edge, within the rightmost 20% of the width and the lowest 40% of the height.
+TOP EDGE: five or six single keys of different make hanging by short cords from small pegs, at clearly different heights and with irregular gaps, within the top 24% of the height; the ones nearest the middle are only a few strokes. One is cut off by the top edge. No beam, rail or long horizontal line joins them.
+BOTTOM EDGE: the low bench, a few broken lines only, within the lowest 10% of the height.
+CENTRE: bare paper.
+Keys and lock must be believable ironwork. No doors, no chest, no lamp, no books, no other furniture.
+
+STYLE: a page from Leonardo da Vinci's notebook.
+DRAWING MANNER — follow closely, this is what makes it Leonardo rather than an engraving:
+- HATCHING DIRECTION: every shading stroke is a fine, straight, evenly spaced parallel line running from UPPER RIGHT to LOWER LEFT, like a slash "/", all parallel to each other over the whole picture, in EVERY patch without exception. No cross-hatching anywhere.
+- SHADE THE AIR, NOT THE OBJECT: put a loose patch of this diagonal hatching on the bare paper directly BEHIND the object, mostly along one side, so that the pale object stands out against it. The patch has no outline and its strokes simply stop, uneven in length. The lit faces of the object stay bare paper. Do not draw wood grain, surface texture, scratches or tonal modelling on flat faces.
+- CONTOURS: fast, searching quill line, NOT neat. Many edges are drawn two or three times slightly apart, corners overshoot and cross, circles are drawn freehand in several passes that do not quite close, some far edges are missing. Line weight changes constantly from hair-thin to dark. No smooth graded shading, no pencil tone, no polished volume. If it looks like a finished book illustration, it is wrong; it should look like a thinking sketch made in a few minutes by a master.
+- UNEVEN FINISH (very visible): only the cut-away lock and the key in it are worked up, in dark ink. The ring of keys is drawn with firm quick lines. The hanging keys along the top are pale, broken outlines, fading until the last ones are a few strokes.
+- VIEWPOINT: objects seen from slightly above, three-quarter view, as solid working things with thickness.
+- PAPER: the same warm cream-tan old rag paper as the attached image "paper.png", matte, slightly mottled, a little darker towards the edges. No theatrical burnt edges, no parchment scroll.
+- INK: one brown iron-gall ink, varying from pale to dark brown with pen pressure.
+ATTACHED IMAGES: line1-flip.png and line2-flip.png are ONLY for line and hatching; do not copy their objects or handwriting. paper.png is ONLY for paper and ink colour.
+
+COMPOSITION RULE (most important): a huge title will later be laid over the middle. The central area, 60% of the width and 50% of the height, stays almost bare paper with at most a few very faint construction lines. The drawing occupies all four sides and corners, full bleed, objects large and cut off by the edges. No empty corner. Background hatching thins out and stops as it approaches the middle; the bare centre must not look like a box or vignette. The left and right sides must NOT mirror each other.
+
+NOT A FRAME: no beams, posts or continuous band. Shade only with a few separate ragged hatching patches directly beside objects; elsewhere plain paper. The key in the lock clearly does NOT fit, and the bolt is still shut.
+
+STRICTLY NO text, letters, numbers, handwriting, labels, signs, logos or signatures. No people, hands, robots or modern machines. No red, no colour, no frame. Not a photo, not 3D, not vector, not a copperplate or Victorian engraving. Very wide landscape, about 1.91:1.

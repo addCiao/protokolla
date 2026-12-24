@@ -1,0 +1,201 @@
+﻿番号,分野,サービス,会社,判定,見つけやすさ,提供の形,読み書き,開始または発表,出典,確かめ方,メモ,第三者製,確認日
+001,会計・経費・請求,freee,フリー,提供中,検索で見つかる,両方,読み書き,2026-03,https://support.freee.co.jp/hc/ja/articles/56390747520537,公式ページを読んだ,会計・人事労務・請求書など10領域。リモート版はヘルプ上「β版」。時期はプレスリリースのURLの日付から,未確認,2026-12-23
+002,会計・経費・請求,マネーフォワード クラウド,マネーフォワード,提供中,検索で見つかる,リモート,読み書き,2026-03-26,https://biz.moneyforward.com/accounting/smb/function/mcp/,公式ページを読んだ,対象は会計・確定申告。経費や給与は対象の記載なし。開始日は公式のお知らせのURLの日付から,未確認,2026-12-23
+003,会計・経費・請求,弥生,弥生,一部だけ,検索で見つかる,リモート,読み書き,2026-09-15,https://support.yayoi-kk.co.jp/subcontents.html?page_id=31438,公式ページを読んだ,請求書のMisocaで提供中(有償プラン)。本体の弥生会計 Nextは「2026年12月以降リリース予定」 https://www.yayoi-kk.co.jp/kaikei/kaikei-next/function/mcp/,未確認,2026-12-23
+004,会計・経費・請求,奉行クラウド,オービックビジネスコンサルタント,見つからず,読んでも見つからない,,,,https://corp.obc.co.jp/news/news250411-1,公式ページを読んだ,AI戦略の発表にMCPの記述なし。公式サイト内の検索でも見つからず,未確認,2026-12-23
+005,会計・経費・請求,PCAクラウド,ピー・シー・エー,見つからず,読んでも見つからない,,,,https://pca.jp/area_topics/pdf/release/news_26092901.pdf,公式ページを読んだ,製品内のAI機能はあるがMCPの記述なし。公式サイト内の検索でも見つからず,未確認,2026-12-23
+006,会計・経費・請求,楽楽精算,ラクス,見つからず,読んでも見つからない,,,,https://www.rakus.co.jp/news/2026/0615-1.html,公式ページを読んだ,公式サイト内を検索: rakus.co.jp。同社のメール配信blastengineには公式MCPあり(2026-07-01),未確認,2026-12-23
+007,会計・経費・請求,楽楽明細,ラクス,見つからず,読んでも見つからない,,,,https://www.rakus.co.jp/news/2026/0615-1.html,公式ページを読んだ,公式サイト内を検索: rakus.co.jp。,未確認,2026-12-23
+008,会計・経費・請求,バクラク,LayerX,見つからず,読んでも見つからない,,,,https://bakuraku.jp/news/release,公式ページを読んだ,お知らせ一覧の1ページ目にMCPの記述なし。公式サイト内の検索でも見つからず,未確認,2026-12-23
+009,会計・経費・請求,Bill One,Sansan,見つからず,読んでも見つからない,,,,https://bill-one.com/ap/feature/,公式ページを読んだ,"公式サイト内を検索: corp-sansan.com, bill-one.com。同社の契約管理Contract Oneには公式MCPあり(2026-04-20)",未確認,2026-12-23
+010,会計・経費・請求,invox,invox,見つからず,読んでも見つからない,,,,https://invox.jp/update,公式ページを読んだ,公式サイト内を検索: invox.jp。Zapier経由の接続ページあり,あり,2026-12-23
+011,人事・労務・勤怠,SmartHR,SmartHR,見つからず,読んでも見つからない,,,,https://smarthr.jp/function/,公式ページを読んだ,"公式サイト内を検索: smarthr.jp, smarthr.co.jp。公開APIはあり",あり,2026-12-23
+012,人事・労務・勤怠,カオナビ,カオナビ,見つからず,読んでも見つからない,,,,https://www.kaonavi.jp/scene/ai/,公式ページを読んだ,公式サイト内を検索: kaonavi.jp。公開APIはあり,あり,2026-12-23
+013,人事・労務・勤怠,タレントパレット,プラスアルファ・コンサルティング,提供中,検索で見つかる,不明,読み書き,2026-10,https://www.pa-consul.co.jp/talentpalette/function/ai-feature/mcp.html,公式ページを読んだ,2026年10月から順次提供と発表。機能ページは現在形の説明だが「提供中」の明記はない,未確認,2026-12-23
+014,人事・労務・勤怠,HRMOS,ビズリーチ,見つからず,読んでも見つからない,,,,https://hrmos.co/ats/about/,公式ページを読んだ,公式サイト内を検索: hrmos.co。,未確認,2026-12-23
+015,人事・労務・勤怠,ジョブカン,DONUTS,見つからず,読んでも見つからない,,,,https://all.jobcan.ne.jp/info/update/10910,公式ページを読んだ,"公式サイト内を検索: jobcan.ne.jp, donuts.ne.jp。",未確認,2026-12-23
+016,人事・労務・勤怠,KING OF TIME,ヒューマンテクノロジーズ,見つからず,読んでも見つからない,,,,https://support.ta.kingoftime.jp/hc/ja/sections/30230106538777,公式ページを読んだ,公式サイト内を検索: kingoftime.jp。公開APIはあり,あり,2026-12-23
+017,人事・労務・勤怠,ジンジャー,jinjer,見つからず,読んでも見つからない,,,,https://hcm-jinjer.com/news/165203/,公式ページを読んだ,"公式サイト内を検索: jinjer.co.jp, hcm-jinjer.com。社内でのMCP活用の技術記事のみ",未確認,2026-12-23
+018,人事・労務・勤怠,オフィスステーション,エフアンドエム,準備中,公式サイト内の検索で見つかる,,,2026-11予定,https://prtimes.jp/main/html/rd/p/000000158.000029825.html,公式ページを読んだ,社労士事務所向けのProで2026年11月開始予定と発表。始まったことを示す公式ページは見つからず。企業向けは記載なし,未確認,2026-12-23
+019,人事・労務・勤怠,HERP Hire,HERP,見つからず,読んでも見つからない,,,,https://lp.herp.cloud/news/category/pressrelease-news,公式ページを読んだ,"公式サイト内を検索: herp.co.jp, herp.cloud。同社の求人サービスHERP Careerには公式MCPがあると第三者記事に記載",未確認,2026-12-23
+020,人事・労務・勤怠,CYDAS,サイダス,見つからず,読んでも見つからない,,,,https://www.ctm.works-hi.co.jp/function/ai_agent/,公式ページを読んだ,"公式サイト内を検索: cydas.com, cydas.co.jp。 機能ページは「COMPANY Talent Management」シリーズ(Works Human Intelligenceと共同)のサイトに移っている",未確認,2026-12-23
+021,グループウェア・連絡,kintone,サイボウズ,提供中,公式サイト内の検索で見つかる,ローカル,読み書き,2025-08-28,https://cybozu.dev/ja/kintone/ai/kintone-mcp-server/,公式ページを読んだ,PCへの設定が必要。リモート版は2027年春に提供予定と公式に記載,あり,2026-12-23
+022,グループウェア・連絡,Garoon,サイボウズ,提供中,検索で見つかる,ローカル,読み書き,,https://cybozu.dev/ja/garoon/ai/garoon-mcp-server/,公式ページを読んだ,予定の登録と検索、掲示の取得など。サポート窓口の対象外,未確認,2026-12-23
+023,グループウェア・連絡,サイボウズ Office,サイボウズ,見つからず,読んでも見つからない,,,,https://topics.cybozu.co.jp/news/2026/11/12-19565.html,公式ページを読んだ,"公式サイト内を検索: cybozu.co.jp, cybozu.dev, cybozu.help。",未確認,2026-12-23
+024,グループウェア・連絡,Chatwork,kubell,提供中,検索で見つかる,ローカル,読み書き,,https://github.com/chatwork/chatwork-mcp-server,公式ページを読んだ,公式組織のGitHubで公開。31の操作,未確認,2026-12-23
+025,グループウェア・連絡,LINE WORKS,LINE WORKS,提供中,検索で見つかる,リモート,読み書き,,https://line-works.com/line-works/appdirectory/works-mcp/,公式ページを読んだ,メール・予定・タスク。フリープランも対象。管理者が使える機能とマスキングを設定できる,未確認,2026-12-23
+026,グループウェア・連絡,desknet's NEO,ネオジャパン,見つからず,読んでも見つからない,,,,https://www.neo.co.jp/news/20261005/,公式ページを読んだ,"公式サイト内を検索: desknets.com, neo.co.jp。製品内のAIアシスタントはあり",未確認,2026-12-23
+027,グループウェア・連絡,rakumo,rakumo,見つからず,読んでも見つからない,,,,https://investor.rakumo.com/ja/ir/news/auto_20260804508730/pdfFile.pdf,公式ページを読んだ,公式サイト内を検索: rakumo.com。製品内のrakumoエージェント(ベータ版)はあり,未確認,2026-12-23
+028,グループウェア・連絡,TUNAG,スタメン,見つからず,読んでも見つからない,,,,https://stmn.co.jp/news/93440,公式ページを読んだ,"公式サイト内を検索: tunag.jp, stmn.co.jp。",未確認,2026-12-23
+029,グループウェア・連絡,Talknote,Talknote,提供中,公式サイト内の検索で見つかる,不明,,2026-11-26,https://talknote.com/news/18034/,公式ページを読んだ,社内情報の検索・要約など。対象プランの記載なし,未確認,2026-12-23
+030,グループウェア・連絡,direct,L is B,見つからず,読んでも見つからない,,,,https://direct4b.com/ja/feature/integration/,公式ページを読んだ,"公式サイト内を検索: direct4b.com, l-is-b.com。",未確認,2026-12-23
+031,業務管理・情報共有,Backlog,ヌーラボ,提供中,検索で見つかる,ローカル,読み書き,,https://help-center.backlog.com/--6a1d4d7e9d0d1f0251da1ba7,公式ページを読んだ,GitHubで公開、公式サポートなし。リモート版は2026-12-01から上位プラン向けに限定ベータ https://backlog.com/ja/blog/remote-mcp-server-closed-beta/,あり,2026-12-23
+032,業務管理・情報共有,Jooto,PR TIMES,提供中,公式サイト内の検索で見つかる,ローカル,,2026-05-29,https://prtimes.jp/main/html/rd/p/000001668.000000112.html,公式ページの題名だけ,「ローカルMCPサーバー/CLIツールを公開」。本文は読めておらず、日付は公式ニュースのURLから,未確認,2026-12-23
+033,業務管理・情報共有,esa,esa,提供中,公式サイト内の検索で見つかる,リモート,読み書き,,https://docs.esa.io/posts/586,公式ページを読んだ,チームのOwnerが許可すると使える,あり,2026-12-23
+034,業務管理・情報共有,Kibela,ビットジャーニー,提供中,検索で見つかる,ローカル,読み書き,,https://github.com/kibela/kibela-mcp-server,発表文の転載を読んだ,公式組織名のGitHubで公開。説明文の転載で確認,あり,2026-12-23
+035,業務管理・情報共有,NotePM,プロジェクト・モード,提供中,公式サイト内の検索で見つかる,リモート,読み書き,2026-10-08,https://prtimes.jp/main/html/rd/p/000000264.000032205.html,報道で読んだ,全プラン追加費用なし。本文はクラウドWatchで確認 https://cloud.watch.impress.co.jp/docs/news/2146909.html,あり,2026-12-23
+036,業務管理・情報共有,Stock,Stock,見つからず,読んでも見つからない,,,,https://www.stock-team.jp/blog/,公式ページを読んだ,公式サイト内を検索: stock-app.info。,未確認,2026-12-23
+037,業務管理・情報共有,Qast,any,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,"公式サイト内を検索: anyinc.jp, qast.jp。社内の開発者向けMCPの技術記事のみ。公式サイト内の検索結果が少なく確度は低い",未確認,2026-12-23
+038,業務管理・情報共有,kickflow,kickflow,提供中,検索で見つかる,ローカル,読み書き,,https://github.com/kickflow/kickflow-mcp-server,発表文の転載を読んだ,公式組織のGitHubで公開。説明文の転載で確認,未確認,2026-12-23
+039,業務管理・情報共有,コラボフロー,コラボスタイル,見つからず,読んでも見つからない,,,,https://corp.collabo-style.co.jp/news/n2026011301/,公式ページを読んだ,公式サイト内を検索: collabo-style.co.jp。,未確認,2026-12-23
+040,業務管理・情報共有,X-point Cloud,エイトレッド,確認しきれず,-,,,,https://www.atled.jp/seminarinfo/20261008-01/,公式ページの題名だけ,公式セミナー(2026-10-08)の題名に「MCP連携」とあるが、ページを開けず、提供中か予定か不明,未確認,2026-12-23
+041,営業・顧客管理,Sansan,Sansan,試験提供,検索で見つかる,不明,読み取り,2025-11-10,https://jp.corp-sansan.com/news/2025/1121_01.html,公式ページを読んだ,トライアル提供。正式提供の発表は見つからず,未確認,2026-12-23
+042,営業・顧客管理,Mazrica Sales,マツリカ,提供中,公式サイト内の検索で見つかる,リモート,読み書き,2026-10-15,https://help-sales.mazrica.com/ja/articles/17597275-mcp%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AE%E3%81%94%E5%88%A9%E7%94%A8%E6%89%8B%E5%BC%95%E3%81%8D,公式ページを読んだ,Growthプラン以上。Claude・ChatGPT・Microsoft 365 Copilotに対応,未確認,2026-12-23
+043,営業・顧客管理,eセールスマネージャー,ソフトブレーン,見つからず,読んでも見つからない,,,,https://www.softbrain.co.jp/news/release/2026/20260407_1657/,公式ページを読んだ,"公式サイト内を検索: e-sales.jp, softbrain.co.jp。",未確認,2026-12-23
+044,営業・顧客管理,SalesNow,SalesNow,提供中,検索で見つかる,リモート,読み取り,,https://salesnow.jp/mcp/,公式ページを読んだ,企業データの検索。年間契約の見積もり制,未確認,2026-12-23
+045,営業・顧客管理,MiiTel,RevComm,試験提供,検索で見つかる,リモート,読み取り,2026-06-16,https://digitalpr.jp/r/136868,公式ページを読んだ,β版。通話・会議データの参照,未確認,2026-12-23
+046,営業・顧客管理,スピーダ,ユーザベース,提供中,公式サイト内の検索で見つかる,不明,読み取り,2026-09-01,https://jp.ub-speeda.com/news/20260910/,公式ページを読んだ,有料オプションまたはMCP単体プラン,未確認,2026-12-23
+047,営業・顧客管理,board,ヴェルク,見つからず,読んでも見つからない,,,,https://the-board.jp/blogs/roadmap_of_board/,公式ページを読んだ,公式サイト内を検索: the-board.jp。公開APIはあり,あり,2026-12-23
+048,営業・顧客管理,ネクストSFA,ジオコード,見つからず,読んでも見つからない,,,,https://next-sfa.jp/function/ai/,公式ページを読んだ,"公式サイト内を検索: next-sfa.jp, geo-code.co.jp。",未確認,2026-12-23
+049,営業・顧客管理,bellFace・bellSalesAI,ベルフェイス,見つからず,読んでも見つからない,,,,https://bellface.co.jp/news/7235/,公式ページを読んだ,公式サイト内を検索: bell-face.com。,未確認,2026-12-23
+050,営業・顧客管理,GENIEE SFA/CRM,ジーニー,見つからず,読んでも見つからない,,,,https://geniee.co.jp/agentic-crm/,公式ページを読んだ,公式サイト内を検索: geniee.co.jp。同じグループのJAPAN AIとの連携はあるが、MCPの記述は見つからず,未確認,2026-12-23
+051,集客・サイト,KARTE,プレイド,試験提供,公式ページを読んで初めて見つかる,リモート,,,https://karte.io/feature/karte-ai/,公式ページを読んだ,「Remote MCP(β版)」と記載,あり,2026-12-23
+052,集客・サイト,SATORI,SATORI,見つからず,読んでも見つからない,,,,https://satori.marketing/information/category/release/,公式ページを読んだ,公式サイト内を検索: satori.marketing。Zapier経由の接続ページあり,あり,2026-12-23
+053,集客・サイト,b→dash,データX,提供中,公式サイト内の検索で見つかる,不明,読み取り,2026-07-15,https://prtimes.jp/main/html/rd/p/000000185.000013454.html,公式ページを読んだ,集計・分析。個人情報は自動でマスキング,未確認,2026-12-23
+054,集客・サイト,BowNow,クラウドサーカス,見つからず,読んでも見つからない,,,,https://bow-now.jp/media/press_release/,公式ページを読んだ,"公式サイト内を検索: bow-now.jp, cloudcircus.jp。",未確認,2026-12-23
+055,集客・サイト,Repro,Repro,見つからず,読んでも見つからない,,,,https://company.repro.io/press/pr/pr/20260127/,公式ページを読んだ,公式サイト内を検索: repro.io。,未確認,2026-12-23
+056,集客・サイト,Yappli,ヤプリ,見つからず,読んでも見つからない,,,,https://yappli.co.jp/news/news.html?id=01KRG3VKNBXEZXDPSFMZEX41B0,公式ページを読んだ,"公式サイト内を検索: yapp.li, yappli.co.jp。製品内のAI機能はあり",未確認,2026-12-23
+057,集客・サイト,ミエルカSEO,Faber Company,見つからず,読んでも見つからない,,,,https://www.fabercompany.co.jp/news/bulk-reference-update_202605/,公式ページを読んだ,"公式サイト内を検索: mieru-ca.com, fabercompany.co.jp。",未確認,2026-12-23
+058,集客・サイト,Lステップ,Maneql,見つからず,読んでも見つからない,,,,https://linestep.jp/2026/11/30/update_202611/,公式ページを読んだ,"公式サイト内を検索: linestep.jp, maneql.co.jp。",あり,2026-12-23
+059,集客・サイト,microCMS,microCMS,提供中,検索で見つかる,両方,読み書き,,https://github.com/microcmsio/microcms-mcp-server,公式ページを読んだ,ローカル版は公開済みだが今後は原則更新なし。推奨のリモート版はベータ https://microcms.io/en/mcp-server,あり,2026-12-23
+060,集客・サイト,ferret One,ベーシック,試験提供,検索で見つかる,不明,読み書き,2026-06-24,https://prtimes.jp/main/html/rd/p/000000683.000006585.html,公式ページを読んだ,β版。社数を限って順次案内,未確認,2026-12-23
+061,問い合わせ対応,Re:lation,インゲージ,つなぐ側だけ,-,,,2026-08-11,https://prtimes.jp/main/html/rd/p/000000336.000029485.html,発表文の転載を読んだ,製品内の「AI社員」が外のMCPにつなぐ機能。自分のAIからRe:lationにつなぐ公式の口は見つからず,あり,2026-12-23
+062,問い合わせ対応,楽楽自動応対,ラクス,見つからず,読んでも見つからない,,,,https://www.rakus.co.jp/news/2026/0615-1.html,公式ページを読んだ,公式サイト内を検索: rakus.co.jp。旧メールディーラー,未確認,2026-12-23
+063,問い合わせ対応,Helpfeel,Helpfeel,見つからず,読んでも見つからない,,,,https://corp.helpfeel.com/ja/news/top,公式ページを読んだ,ニュース一覧の表示分にMCPの記述なし。同社のGyazoには公式MCPのヘルプあり,未確認,2026-12-23
+064,問い合わせ対応,PKSHA AIヘルプデスク,PKSHA,見つからず,読んでも見つからない,,,,https://aisaas.pkshatech.com/,公式ページを読んだ,公式サイト内を検索: pkshatech.com。,未確認,2026-12-23
+065,問い合わせ対応,テックタッチ,テックタッチ,見つからず,読んでも見つからない,,,,https://techtouch.jp/news/20261204_aicentral,公式ページを読んだ,公式サイト内を検索: techtouch.jp。,未確認,2026-12-23
+066,問い合わせ対応,Onboarding,STANDS,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,"公式サイト内を検索: onboarding-app.io, stands.co.jp。公式サイト内の検索結果がなく確度は低い",未確認,2026-12-23
+067,問い合わせ対応,formrun,ベーシック,見つからず,読んでも見つからない,,,,https://form.run/home/blog/api-release2,公式ページを読んだ,"公式サイト内を検索: form.run, basicinc.jp。公開APIはあり",未確認,2026-12-23
+068,問い合わせ対応,カイクラ,シンカ,見つからず,読んでも見つからない,,,,https://prtimes.jp/main/html/rd/p/000000294.000016795.html,発表文の転載を読んだ,"公式サイト内を検索: kaiwa.cloud, thinca.co.jp。公式サイト内の検索結果が少なく確度は低い",未確認,2026-12-23
+069,問い合わせ対応,アイブリー,IVRy,見つからず,読んでも見つからない,,,,https://ivry.jp/pr/,公式ページを読んだ,公式サイト内を検索: ivry.jp。,未確認,2026-12-23
+070,問い合わせ対応,Commune,コミューン,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,"公式サイト内を検索: commune.co.jp, communeinc.com。",未確認,2026-12-23
+071,契約・情報システム,クラウドサイン,弁護士ドットコム,見つからず,読んでも見つからない,,,,https://www.cloudsign.jp/releasenotes/202608_releasenote/,公式ページを読んだ,"公式サイト内を検索: cloudsign.jp, bengo4.com。同社のLegalBrain エージェントには公式MCPあり",あり,2026-12-23
+072,契約・情報システム,GMOサイン,GMOグローバルサインHD,提供中,検索で見つかる,リモート,読み書き,2026-10-21,https://group.gmo/news/article/10253/,公式ページを読んだ,「AI Flowオプション」。契約書の検索と署名依頼。リモートである点は2026-06-16の発表文から,未確認,2026-12-23
+073,契約・情報システム,LegalOn,LegalOn Technologies,見つからず,読んでも見つからない,,,,https://www.legalontech.com/jp/news,公式ページを読んだ,お知らせ一覧にMCPの記述なし。公開APIはあり,未確認,2026-12-23
+074,契約・情報システム,Hubble,Hubble,試験提供,公式サイト内の検索で見つかる,不明,読み書き,2026-11-12,https://hubble-docs.com/news/mcp-server,公式ページを読んだ,β版。問い合わせた顧客に個別案内,未確認,2026-12-23
+075,契約・情報システム,ContractS CLM,ContractS,提供中,検索で見つかる,不明,読み書き,2026-08-04,https://prtimes.jp/main/html/rd/p/000000112.000029225.html,発表文の転載を読んだ,ChatGPT・Gemini・Copilot対応の発表日。Claude対応はそれより前,未確認,2026-12-23
+076,契約・情報システム,MNTSQ,MNTSQ,見つからず,読んでも見つからない,,,,https://mntsq.co.jp/news,公式ページを読んだ,お知らせ一覧にMCPの記述なし,未確認,2026-12-23
+077,契約・情報システム,HENNGE One,HENNGE,一部だけ,検索で見つかる,不明,読み取り,2026-07-15,https://hennge.com/jp/info/press/20260715_tadrillmcp/,公式ページを読んだ,メール訓練のTadrillだけ。ほかの機能への展開は検討中,未確認,2026-12-23
+078,契約・情報システム,GMOトラスト・ログイン,GMOグローバルサイン,試験提供,検索で見つかる,不明,読み取り,2026-04-30,https://group.gmo/pdf/news/gmo_news_10009.pdf,公式ページを読んだ,プレリリース。SSOプロ以上,未確認,2026-12-23
+079,契約・情報システム,ジョーシス,ジョーシス,提供中,検索で見つかる,不明,読み書き,2026-09-29,https://www.josys.com/jp/news/start-mcpserver,公式ページを読んだ,アカウントと権限の確認など。書き込みは活用例からの読み取り,未確認,2026-12-23
+080,契約・情報システム,LANSCOPE エンドポイントマネージャー,エムオーテックス,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,"公式サイト内を検索: lanscope.jp, motex.co.jp。",未確認,2026-12-23
+081,ネットショップ・店舗,BASE,BASE,見つからず,読んでも見つからない,,,,https://baseu.jp/release-notes,公式ページを読んだ,"公式サイト内を検索: thebase.in, binc.jp。開発者ブログの技術記事のみ",あり,2026-12-23
+082,ネットショップ・店舗,STORES,STORES,見つからず,読んでも見つからない,,,,https://stores.fun/release,公式ページを読んだ,"公式サイト内を検索: stores.jp, stores.fun, stores.co.jp。",あり,2026-12-23
+083,ネットショップ・店舗,カラーミーショップ,GMOペパボ,提供中,検索で見つかる,リモート,読み書き,2026-03-09,https://netshop.impress.co.jp/n/2026/03/09/15713,報道で読んだ,「AIコネクター」アプリ,未確認,2026-12-23
+084,ネットショップ・店舗,makeshop,GMOメイクショップ,提供中,検索で見つかる,不明,読み書き,2026-05-11,https://www.makeshop.co.jp/news/info/2026-05-11/,公式ページを読んだ,開始時は注文・会員・商品の検索。商品更新は2026-06-16のお知らせの題名で確認,未確認,2026-12-23
+085,ネットショップ・店舗,futureshop,フューチャーショップ,準備中,公式ページを読んで初めて見つかる,,読み取り,,https://www.future-shop.jp/function/featureInDevelopment.html,公式ページを読んだ,「開発中の機能」に商品・受注などの検索ができるMCPサーバー。時期の記載なし,未確認,2026-12-23
+086,ネットショップ・店舗,ネクストエンジン,NE,提供中,検索で見つかる,不明,読み書き,2026-12-02,https://ne-inc.jp/news/article/nextengine_nestudio_mcp_press_202612/,公式ページを読んだ,"参照は月1,000回まで無料、更新などは月5,000円から",未確認,2026-12-23
+087,ネットショップ・店舗,ロジレス,ロジレス,見つからず,読んでも見つからない,,,,https://support.logiless.com/information/,公式ページを読んだ,公式サイト内を検索: logiless.com。,未確認,2026-12-23
+088,ネットショップ・店舗,スマレジ,スマレジ,見つからず,読んでも見つからない,,,,https://smaregi.jp/news/,公式ページを読んだ,公式サイト内を検索: smaregi.jp。,あり,2026-12-23
+089,ネットショップ・店舗,Airレジ,リクルート,見つからず,読んでも見つからない,,,,https://airregi.jp/jp/news/news.html,公式ページを読んだ,公式サイト内を検索: airregi.jp。,あり,2026-12-23
+090,ネットショップ・店舗,zaico,ZAICO,提供中,検索で見つかる,リモート,読み書き,2026-06-09,https://prtimes.jp/main/html/rd/p/000000105.000038326.html,公式ページを読んだ,使える機能は契約プランに準じる,未確認,2026-12-23
+091,業種特化・データ,ANDPAD,アンドパッド,見つからず,読んでも見つからない,,,,https://ai.andpad.co.jp/,公式ページを読んだ,"公式サイト内を検索: andpad.jp, andpad.co.jp。製品内のAI機能はあり",未確認,2026-12-23
+092,業種特化・データ,SPIDERPLUS,スパイダープラス,見つからず,読んでも見つからない,,,,https://spiderplus.co.jp/news/news-release/9677/,公式ページを読んだ,公式サイト内を検索: spiderplus.co.jp。開発者ブログの技術記事のみ,未確認,2026-12-23
+093,業種特化・データ,KANNA,アルダグラム,提供中,公式サイト内の検索で見つかる,不明,読み書き,2026-09-14,https://lp.kanna4u.com/news/jtw9ljx_b3/,公式ページを読んだ,現場データの検索・要約、案件の作成,未確認,2026-12-23
+094,業種特化・データ,カミナシ,カミナシ,見つからず,読んでも見つからない,,,,https://kaminashi.jp/news,公式ページを読んだ,お知らせ一覧にMCPの記述なし,未確認,2026-12-23
+095,業種特化・データ,カイポケ,エス・エム・エス,見つからず,読んでも見つからない,,,,https://ads.kaipoke.biz/publicity/ai-service/voice/,公式ページを読んだ,"公式サイト内を検索: kaipoke.biz, bm-sms.co.jp。",未確認,2026-12-23
+096,業種特化・データ,CLINICS,メドレー,見つからず,読んでも見つからない,,,,https://www.medley.jp/release/20260807.html,公式ページを読んだ,"公式サイト内を検索: medley.jp, clinics-cloud.com。",未確認,2026-12-23
+097,業種特化・データ,CADDi,キャディ,見つからず,読んでも見つからない,,,,https://caddi.com/ja-jp/news/press/20260806/,公式ページを読んだ,次世代版の発表にMCPの記述なし。公式サイト内の検索でも見つからず,未確認,2026-12-23
+098,業種特化・データ,MOVO,Hacobu,見つからず,読んでも見つからない,,,,https://hacobu.jp/news/category/product-release/,公式ページを読んだ,公式サイト内を検索: hacobu.jp。,未確認,2026-12-23
+099,業種特化・データ,Mackerel,はてな,提供中,検索で見つかる,ローカル,読み取り,,https://mackerel.io/ja/blog/entry/tech/mackerel-with-ai-1,公式ページを読んだ,公式の実験用GitHub(mackerelio-labs)で公開。読み取りは記事の例から,未確認,2026-12-23
+100,業種特化・データ,TROCCO,primeNumber,一部だけ,公式サイト内の検索で見つかる,不明,読み取り,2026-09-07,https://documents.trocco.io/cometa/docs/release-notes.md,公式ページを読んだ,同じ基盤の別製品COMETAで提供。TROCCO本体の更新履歴にはMCPの記述なし(読めた範囲),あり,2026-12-23
+101,会計・経費・請求,TOKIUM,TOKIUM,提供中,検索で見つかる,不明,読み書き,2026-10-01,https://corp.tokium.jp/news/aqoebx399tg0/,公式ページを読んだ,ワークフロー機能の申請の作成から提出まで。承認や差し戻しは今後,未確認,2026-12-23
+102,会計・経費・請求,BtoBプラットフォーム 請求書,インフォマート,見つからず,読んでも見つからない,,,,https://corp.infomart.co.jp/business/data/relation/,公式ページを読んだ,,未確認,2026-12-23
+103,会計・経費・請求,請求管理ロボ,ROBOT PAYMENT,見つからず,読んでも見つからない,,,,https://www.robotpayment.co.jp/service/mikata/,公式ページを読んだ,,未確認,2026-12-23
+104,会計・経費・請求,MakeLeaps,メイクリープス,見つからず,読んでも見つからない,,,,https://www.makeleaps.com/features/api/,公式ページを読んだ,公開APIはあり,未確認,2026-12-23
+105,会計・経費・請求,INVOY,OLTAグループ,見つからず,読んでも見つからない,,,,https://go.invoy.jp/function/,公式ページを読んだ,,未確認,2026-12-23
+106,会計・経費・請求,invoiceAgent,ウイングアーク1st,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: wingarc.com。同社のdejirenでは、外のMCPサーバーを使うかを設定できる(つなぐ側),未確認,2026-12-23
+107,会計・経費・請求,Staple,クラウドキャスト,見つからず,読んでも見つからない,,,,https://ai.staple.jp/,公式ページを読んだ,,未確認,2026-12-23
+108,会計・経費・請求,Loglass,ログラス,見つからず,読んでも見つからない,,,,https://loglass.co.jp/news/press-20260512,公式ページを読んだ,,未確認,2026-12-23
+109,会計・経費・請求,DIGGLE,DIGGLE,見つからず,読んでも見つからない,,,,https://diggle.jp/news/pressrelease/20261028/,公式ページを読んだ,「普段利用している生成AIからも」使えるようにする構想の記載はあるが、方式と時期はない,未確認,2026-12-23
+110,会計・経費・請求,ZAC,オロ,試験提供,検索で見つかる,リモート,読み取り,2026-08,https://zac.go.oro.com/news/news-2220.html,公式ページを読んだ,先行トライアル。対応AIはClaudeのみ,未確認,2026-12-23
+111,人事・労務・勤怠,HRBrain,HRBrain,準備中,検索で見つかる,,読み取り,2027年以降,https://prtimes.jp/main/html/rd/p/000000234.000023143.html,公式ページを読んだ,「Brain MCP」。2026-10-27の発表の題は「提供開始」だが、本文は「2027年以降順次提供開始」,未確認,2026-12-23
+112,人事・労務・勤怠,AKASHI,ソニービズネットワークス,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: ak4.jp。公式サイトは自動の読み取りを断っているため本文は未確認,未確認,2026-12-23
+113,人事・労務・勤怠,TeamSpirit,チームスピリット,提供中,検索で見つかる,不明,読み書き,2026-10-08,https://corp.teamspirit.com/news/release/2026/10/mcp/,公式ページを読んだ,勤怠・工数の照会と申請。経費など他の製品へは順次,未確認,2026-12-23
+114,人事・労務・勤怠,COMPANY,Works Human Intelligence,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: works-hi.co.jp。系列のタレントマネジメント製品のAI機能ページには記載なし。人事・給与の本体のページは未読,未確認,2026-12-23
+115,人事・労務・勤怠,sonar ATS,Thinkings,見つからず,読んでも見つからない,,,,https://sonar-ats.jp/news/20260430_airecomen/,公式ページを読んだ,,未確認,2026-12-23
+116,人事・労務・勤怠,採用一括かんりくん,HRクラウド,見つからず,読んでも見つからない,,,,https://www.career-cloud.asia/lp,公式ページを読んだ,,未確認,2026-12-23
+117,人事・労務・勤怠,One人事,One人事,提供中,検索で見つかる,不明,読み取り,2026-09-14,https://onehr.jp/news/2026102911/,公式ページを読んだ,対応AIはChatGPTのみ。タレントマネジメントの履歴管理が使えるプラン。追加料金なし,未確認,2026-12-23
+118,人事・労務・勤怠,Wevox,アトラエ,見つからず,読んでも見つからない,,,,https://get.wevox.io/features,公式ページを読んだ,,未確認,2026-12-23
+119,人事・労務・勤怠,AirCourse,KIYOラーニング,見つからず,読んでも見つからない,,,,https://aircourse.com/news/20260630.html,公式ページを読んだ,,未確認,2026-12-23
+120,人事・労務・勤怠,Talentio,タレンティオ,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: talentio.co.jp。公式ページを読み込めず,未確認,2026-12-23
+121,グループウェア・連絡,NI Collabo 360,NIコンサルティング,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: ni-consul.co.jp。公式サイトは自動の読み取りを断っているため本文は未確認,未確認,2026-12-23
+122,グループウェア・連絡,J-MOTTO,リスモン,見つからず,読んでも見つからない,,,,https://www.j-motto.co.jp/00000000/service/groupware/func/softwarelink/,公式ページを読んだ,,未確認,2026-12-23
+123,グループウェア・連絡,WowTalk,ワウテック,見つからず,読んでも見つからない,,,,https://www.wowtalk.jp/functions/ai/,公式ページを読んだ,,未確認,2026-12-23
+124,グループウェア・連絡,elgana,NTTビジネスソリューションズ,見つからず,読んでも見つからない,,,,https://business.ntt-west.co.jp/service/assist/elgana/,公式ページを読んだ,,未確認,2026-12-23
+125,グループウェア・連絡,InCircle,AOSデータ,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: incircle.jp。公式ページが検索に出ず確度は低い,未確認,2026-12-23
+126,グループウェア・連絡,ovice,oVice,見つからず,読んでも見つからない,,,,https://www.ovice.com/ja/features,公式ページを読んだ,,あり,2026-12-23
+127,グループウェア・連絡,Unipos,Unipos,見つからず,読んでも見つからない,,,,https://unipos.me/ja/product/detail,公式ページを読んだ,,未確認,2026-12-23
+128,グループウェア・連絡,TimeRex,ミクステンド,見つからず,読んでも見つからない,,,,https://timerex.net/feature/integrations,公式ページを読んだ,,未確認,2026-12-23
+129,グループウェア・連絡,Spir,Spir,見つからず,読んでも見つからない,,,,https://www.spirinc.com/price,公式ページを読んだ,,未確認,2026-12-23
+130,グループウェア・連絡,Jicoo,ジクー,提供中,検索で見つかる,不明,読み書き,2026-05-15,https://www.jicoo.com/changelog/released-mcp-server-for-ai-powered-scheduling,公式ページを読んだ,全プラン。日程調整の空き確認や予約,未確認,2026-12-23
+131,業務管理・情報共有,Cosense,Helpfeel,見つからず,読んでも見つからない,,,,https://scrapbox.io/help-jp/Cosense,公式ページを読んだ,開発者のページにAI向けの公式の手順書(Skill)と操作ツールの紹介あり,あり,2026-12-23
+132,業務管理・情報共有,DocBase,クレイ,提供中,検索で見つかる,リモート,読み書き,,https://help.docbase.io/posts/3925317,公式ページを読んだ,メモの検索・作成など,未確認,2026-12-23
+133,業務管理・情報共有,Qiita Team,Qiita,見つからず,読んでも見つからない,,,,https://teams.qiita.com/about-qiita-team/,公式ページを読んだ,,未確認,2026-12-23
+134,業務管理・情報共有,SmartDB,ドリーム・アーツ,見つからず,読んでも見つからない,,,,https://hibiki.dreamarts.co.jp/smartdb/dapa/,公式ページを読んだ,,未確認,2026-12-23
+135,業務管理・情報共有,JUST.DB,ジャストシステム,見つからず,読んでも見つからない,,,,https://www.justsystems.com/jp/news/j20261020.html,公式ページを読んだ,,未確認,2026-12-23
+136,業務管理・情報共有,プリザンター,インプリム,提供中,検索で見つかる,不明,読み書き,2026-03-10,https://www.pleasanter.org/downloads/pleasanter-mcp-guide.pdf,公式ページを読んだ,レコードの検索・作成・更新など,未確認,2026-12-23
+137,業務管理・情報共有,Questetra BPM Suite,クエステトラ,提供中,公式サイト内の検索で見つかる,不明,読み取り,2026-02-09,https://questetra.com/ja/info/mcp-ai-workflow-20260209/,公式ページを読んだ,業務フローや案件の参照。その後の版で作成・編集も可との見出しあり(本文は未確認),未確認,2026-12-23
+138,業務管理・情報共有,Teachme Biz,スタディスト,見つからず,読んでも見つからない,,,,https://biz.teachme.jp/function/api-integration/,公式ページを読んだ,,未確認,2026-12-23
+139,業務管理・情報共有,クラウドログ,クラウドログ,見つからず,読んでも見つからない,,,,https://www.crowdlog.jp/function/system-linkage/,公式ページを読んだ,,未確認,2026-12-23
+140,業務管理・情報共有,Yoom,Yoom,見つからず,読んでも見つからない,,,,https://lp.yoom.fun/,公式ページを読んだ,MCPの解説記事のみ,未確認,2026-12-23
+141,営業・顧客管理,ホットプロファイル,ハンモック,見つからず,読んでも見つからない,,,,https://www.hammock.jp/hpr/function/,公式ページを読んだ,,未確認,2026-12-23
+142,営業・顧客管理,Sales Marker,Sales Marker,見つからず,読んでも見つからない,,,,https://service.sales-marker.jp/function,公式ページを読んだ,公開APIはあり,未確認,2026-12-23
+143,営業・顧客管理,Musubu,Baseconnect,見つからず,読んでも見つからない,,,,https://musubu.in/,公式ページを読んだ,,未確認,2026-12-23
+144,営業・顧客管理,ナレッジワーク,ナレッジワーク,提供中,検索で見つかる,不明,読み取り,2026-05-20,https://prtimes.jp/main/html/rd/p/000000127.000063428.html,発表文の転載を読んだ,順次提供,未確認,2026-12-23
+145,営業・顧客管理,amptalk,amptalk,見つからず,読んでも見つからない,,,,https://amptalk.co.jp/,公式ページを読んだ,,未確認,2026-12-23
+146,営業・顧客管理,ailead,ailead,見つからず,読んでも見つからない,,,,https://www.ailead.app/blog/mcp-sales-business-guide,公式ページを読んだ,MCPの解説記事のみ,未確認,2026-12-23
+147,営業・顧客管理,UPWARD,UPWARD,見つからず,読んでも見つからない,,,,https://upward.jp/info/20261222/,公式ページを読んだ,,未確認,2026-12-23
+148,営業・顧客管理,cyzen,レッドフォックス,見つからず,読んでも見つからない,,,,https://www.cyzen.cloud/feature,公式ページを読んだ,公開APIはあり,未確認,2026-12-23
+149,営業・顧客管理,サスケ,インターパーク,一部だけ,公式サイト内の検索で見つかる,リモート,読み書き,2026-08-24,https://works.saaske.com/information/p0797.htm,公式ページを読んだ,同シリーズの「サスケWorks」のAIコネクタ(β版、ビジネスプラン以上)。営業支援のサスケ本体には記載なし,未確認,2026-12-23
+150,営業・顧客管理,楽楽販売,ラクス,見つからず,読んでも見つからない,,,,https://www.rakus.co.jp/news/2026/0615-1.html,公式ページを読んだ,,あり,2026-12-23
+151,集客・サイト,Kairos3,カイロスマーケティング,見つからず,読んでも見つからない,,,,https://www.kairosmarketing.net/marketing-automation/update/page/2,公式ページを読んだ,WebhookとAPIの改良の記載はあり,未確認,2026-12-23
+152,集客・サイト,List Finder,Innovation X Solutions,見つからず,読んでも見つからない,,,,https://promote.list-finder.jp/function/ai-support/,公式ページを読んだ,,未確認,2026-12-23
+153,集客・サイト,Studio,Studio,一部だけ,公式サイト内の検索で見つかる,不明,,2026-12-01,https://drop.studio.design/ja/whats-new/261201-official-release,公式ページを読んだ,別製品のStudio.Dropで対応。サイト制作のStudio本体には記載が見つからず,未確認,2026-12-23
+154,集客・サイト,ペライチ,ペライチ,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: peraichi.com。公式ページを読み込めず,未確認,2026-12-23
+155,集客・サイト,Movable Type,シックス・アパート,見つからず,読んでも見つからない,,,,https://www.sixapart.jp/pronet/news/2026-12-03-1920.html,公式ページを読んだ,パートナーのシッチェ社が作ったMCPプラグインを公式サイトで紹介,あり,2026-12-23
+156,集客・サイト,アドエビス,イルグルム,試験提供,検索で見つかる,不明,読み取り,2026-09,https://yrglm.co.jp/release/11650/,公式ページを読んだ,9月上旬から一部の利用者に先行提供と発表,未確認,2026-12-23
+157,集客・サイト,Sprocket,Sprocket,確認しきれず,-,,,2026-10-27,https://www.sprocket.bz/release/20261027-damcp.html,公式ページを読んだ,MCP対応は自社製品どうしの連携から。利用者の環境への提供は検討中,未確認,2026-12-23
+158,集客・サイト,Liny,ソーシャルデータバンク,見つからず,読んでも見つからない,,,,https://line-sm.com/blog/liny-webhook/,公式ページを読んだ,Webhookで生成AIへ渡す例の紹介はあり,未確認,2026-12-23
+159,集客・サイト,SocialDog,SocialDog,見つからず,読んでも見つからない,,,,https://social-dog.net/ja/navi/category/socialdog-x-ai/,公式ページを読んだ,CSVを生成AIに渡す方法の紹介のみ,未確認,2026-12-23
+160,集客・サイト,PR TIMES,PR TIMES,見つからず,読んでも見つからない,,,,https://prtimes.co.jp/service/,公式ページを読んだ,,未確認,2026-12-23
+161,問い合わせ対応,メールワイズ,サイボウズ,見つからず,読んでも見つからない,,,,https://mailwise.cybozu.co.jp/functions/,公式ページを読んだ,,未確認,2026-12-23
+162,問い合わせ対応,yaritori,Onebox,提供中,公式ページを読んで初めて見つかる,不明,読み書き,,https://yaritori.jp/function/,公式ページを読んだ,機能一覧に「MCP連携」。メールの特定から返信文の作成・送信まで。始め方や対象プランの説明は見つからず,未確認,2026-12-23
+163,問い合わせ対応,Tayori,PR TIMES,見つからず,読んでも見つからない,,,,https://tayori.com/q/help-center/detail/1419450/,公式ページを読んだ,,未確認,2026-12-23
+164,問い合わせ対応,チャットプラス,チャットプラス,見つからず,読んでも見つからない,,,,https://chatplus.jp/service/axsolution/,公式ページを読んだ,,未確認,2026-12-23
+165,問い合わせ対応,sinclo,メディアリンク,見つからず,読んでも見つからない,,,,https://sinclo.medialink-ml.co.jp/faq/,公式ページを読んだ,,未確認,2026-12-23
+166,問い合わせ対応,MOBI AGENT,モビルス,見つからず,読んでも見つからない,,,,https://mobilus.co.jp/service/agent,公式ページを読んだ,,未確認,2026-12-23
+167,問い合わせ対応,BIZTEL,リンク,見つからず,読んでも見つからない,,,,https://biztel.jp/news/release/2026/07/29/19622/,公式ページを読んだ,,未確認,2026-12-23
+168,問い合わせ対応,COLLABOS PHONE,コラボス,見つからず,読んでも見つからない,,,,https://www.collabos.com/,公式ページを読んだ,,未確認,2026-12-23
+169,問い合わせ対応,PKSHA FAQ(旧OKBIZ.),PKSHA Technology,見つからず,読んでも見つからない,,,,https://aisaas.pkshatech.com/,公式ページを読んだ,,未確認,2026-12-23
+170,問い合わせ対応,OfficeBot,ネオス,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,"公式サイト内を検索: officebot.jp, neoscorp.jp。公式ページを読み込めず",未確認,2026-12-23
+171,契約・情報システム,契約大臣,TeraDox,提供中,検索で見つかる,両方,読み書き,2025-12-23,https://support.keiyaku-daijin.com/api/mcp/,公式ページを読んだ,リモート版は2026-02-26から。有料プラン限定、問い合わせて申し込む。契約書の下書き・送信・検索,未確認,2026-12-23
+172,契約・情報システム,WAN-Sign,日本通運系,見つからず,読んでも見つからない,,,,https://wan-sign.wanbishi.co.jp/function,公式ページを読んだ,,未確認,2026-12-23
+173,契約・情報システム,LAWGUE,FRAIM,提供中,公式サイト内の検索で見つかる,不明,読み書き,2026-09-01,https://lawgue.com/news/6_lzegp9ph/,公式ページを読んだ,,未確認,2026-12-23
+174,契約・情報システム,OLGA,GVA TECH,提供中,検索で見つかる,不明,読み書き,2026-07,https://olga-legal.com/20669/,公式ページを読んだ,過去の案件(7月)、締結済み契約書(10-30)の検索。12-18に依頼フォームの下書き保存を追加(報道 https://enterprisezine.jp/news/detail/25785 ),未確認,2026-12-23
+175,契約・情報システム,SKYSEA Client View,Sky,見つからず,読んでも見つからない,,,,https://www.skyseaclientview.net/function/new.html,公式ページを読んだ,,未確認,2026-12-23
+176,契約・情報システム,ISM CloudOne,クオリティソフト,見つからず,読んでも見つからない,,,,https://ismcloudone.com/version/ismc711/,公式ページを読んだ,,未確認,2026-12-23
+177,契約・情報システム,SS1,ディー・オー・エス,見つからず,読んでも見つからない,,,,https://www.dos-osaka.co.jp/ss1/kinou/ss1_cooperation/,公式ページを読んだ,MCPの解説記事のみ,未確認,2026-12-23
+178,契約・情報システム,CloudGate UNO,インターナショナルシステムリサーチ,見つからず,読んでも見つからない,,,,https://www.cloudgate.jp/sso-services/ai,公式ページを読んだ,,未確認,2026-12-23
+179,契約・情報システム,DirectCloud,ダイレクトクラウド,試験提供,公式サイト内の検索で見つかる,不明,読み書き,2026-08-25,https://directcloud.jp/notice/newsView?index=1178,公式ページを読んだ,ベータ版。9-30から全プラン。ファイルの操作(削除も),未確認,2026-12-23
+180,契約・情報システム,yamory,アシュアード,見つからず,読んでも見つからない,,,,https://yamory.io/news/NewService-ClaudeMythos,公式ページを読んだ,,あり,2026-12-23
+181,ネットショップ・店舗,ecforce,SUPER STUDIO,提供中,検索で見つかる,不明,読み書き,2026-08-04,https://prtimes.jp/main/html/rd/p/000000310.000016245.html,発表文の転載を読んだ,有償のecforce AIの利用者,未確認,2026-12-23
+182,ネットショップ・店舗,EC-CUBE,イーシーキューブ,提供中,検索で見つかる,不明,,2026-08,https://www.ec-cube.net/event/detail.php?event_id=434,公式ページを読んだ,バージョン4.4のMCPサーバー。クラウド版が対象かは不明,未確認,2026-12-23
+183,ネットショップ・店舗,ショップサーブ,Eストアー,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: estore.jp。公式ページを読み込めず,未確認,2026-12-23
+184,ネットショップ・店舗,メルカート,メルカート,準備中,公式ページを読んで初めて見つかる,,,,https://mercart.jp/ai/,公式ページを読んだ,「MCP・UCP対応により、ChatGPT・Gemini・Claudeなど外部のAIとの接続を開発中」。時期の記載なし,未確認,2026-12-23
+185,ネットショップ・店舗,W2 Commerce(旧W2 Unified),W2,準備中,公式サイト内の検索で見つかる,,読み取り,2026-11予定,https://www.w2solution.co.jp/news/pr0174/,公式ページを読んだ,9-30に開発中と発表。始まったことを示す公式ページは見つからず,未確認,2026-12-23
+186,ネットショップ・店舗,CROSS MALL,アイル,見つからず,読んでも見つからない,,,,https://cross-mall.jp/information/,公式ページを読んだ,,未確認,2026-12-23
+187,ネットショップ・店舗,ロジクラ,ロジクラ,提供中,検索で見つかる,リモート,読み取り,2026-06-30,https://prtimes.jp/main/html/rd/p/000000085.000021747.html,発表文の転載を読んだ,,未確認,2026-12-23
+188,ネットショップ・店舗,ユビレジ,ユビレジ,見つからず,読んでも見つからない,,,,https://ubiregi.jp/functions/system-linkage-service,公式ページを読んだ,,未確認,2026-12-23
+189,ネットショップ・店舗,TableCheck,TableCheck,見つからず,読んでも見つからない,,,,https://www.tablecheck.com/ja/join/about-us/press/nutmeg-tablecheck10192026/,公式ページを読んだ,公開APIでの外部連携はあり,未確認,2026-12-23
+190,ネットショップ・店舗,RESERVA,コントロールテクノロジー,見つからず,読んでも見つからない,,,,https://prtimes.jp/main/html/rd/p/000000326.000049555.html,公式ページを読んだ,公開APIはあり,未確認,2026-12-23
+191,業種特化・データ,Photoruction,フォトラクション,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: photoruction.com。公式ページを読み込めず,未確認,2026-12-23
+192,業種特化・データ,ダンドリワーク,ダンドリワークス,見つからず,検索では見つからない(ページは未読),,,,,検索のみ,公式サイト内を検索: dandori-work.com。公式ページを読み込めず,未確認,2026-12-23
+193,業種特化・データ,i-Reporter,シムトップス,見つからず,読んでも見つからない,,,,https://i-reporter.jp/functions_cat/software/,公式ページを読んだ,,未確認,2026-12-23
+194,業種特化・データ,tebiki,Tebiki,見つからず,読んでも見つからない,,,,https://tebiki.jp/feature/ai,公式ページを読んだ,,未確認,2026-12-23
+195,業種特化・データ,いえらぶCLOUD,いえらぶGROUP,見つからず,読んでも見つからない,,,,https://www.ielove-group.jp/news/detail-1287,公式ページを読んだ,,未確認,2026-12-23
+196,業種特化・データ,ITANDI BB,イタンジ,見つからず,読んでも見つからない,,,,https://service.itandi.co.jp/,公式ページを読んだ,,未確認,2026-12-23
+197,業種特化・データ,エムスリーデジカル,エムスリーデジカル,見つからず,読んでも見つからない,,,,https://digikar.m3.com/feature,公式ページを読んだ,,未確認,2026-12-23
+198,業種特化・データ,Musubi,カケハシ,見つからず,読んでも見つからない,,,,https://www.kakehashi.life/news-post/20260511,公式ページを読んだ,,未確認,2026-12-23
+199,業種特化・データ,コドモン,コドモン,見つからず,読んでも見つからない,,,,https://www.codmon.co.jp/pressrelease/12522/,公式ページを読んだ,,未確認,2026-12-23
+200,業種特化・データ,MotionBoard,ウイングアーク1st,見つからず,読んでも見つからない,,,,https://corp.wingarc.com/public/202512/news2925.html,公式ページを読んだ,,未確認,2026-12-23

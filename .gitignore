@@ -17,3 +17,13 @@ header-gen/**/*.png
 header-gen/**/*.jpg
 header-gen/**/*.jpeg
 header-gen/**/*.webp
+
+# header and review: generated images stay local, like header-gen
+header/**/*.png
+header/**/*.jpg
+header/**/*.jpeg
+header/**/*.webp
+review/**/*.png
+review/**/*.jpg
+review/**/*.jpeg
+review/**/*.webp

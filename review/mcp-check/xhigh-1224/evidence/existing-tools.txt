@@ -1,0 +1,25 @@
+exp-ignored          ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+long-lived-token     ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+refresh-no-rotate    ap[]: MAP-RTK01 | jam[failed]: oauth_refresh_token_rotation | vsh[A100]: - | cf[A100]: -
+refresh-replay       ap[]: MAP-RTK02,MAP-RTK03 | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+code-reuse           ap[]: MAP-COD01 | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+scope-unchecked      ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+scope-overgrant      ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+refresh-scope-up     ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+toolcall-unauth      ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+cross-user           ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+aud-unchecked        ap[]: MAP-AUD01 | jam[failed]: oauth_token_audience_rejected | vsh[D69]: audience-validated | cf[A100]: -
+iss-unchecked        ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+sig-unchecked        ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+alg-none             ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+pkce-optional        ap[]: MAP-PKC01 | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+redirect-prefix      ap[]: MAP-RDR02 | jam[failed]: oauth_invalid_authorize_redirect | vsh[A100]: - | cf[A100]: -
+dcr-unsafe           ap[]: MAP-RDR04 | jam[failed]: oauth_dcr_http_redirect_uri | vsh[A100]: - | cf[A100]: -
+client-unknown       ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+code-client-unbound  ap[]: - | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+no-auth              ap[]: - ?MAP-TOK01,MAP-SES01 | jam[failed]: oauth_invalid_token | vsh[D62.5]: unauthenticated-rejected,invalid-token-rejected,query-token-rejected,malformed-auth-basic,malformed-auth-empty,audience-validated | cf[A100]: -
+query-token          ap[]: MAP-TOK01 | jam[failed]: - | vsh[D69]: query-token-rejected | cf[A100]: -
+origin-unchecked     ap[]: MAP-ORG01 ?MAP-INJ01 | jam[failed]: - | vsh[A97.8]: origin-validated | cf[A100]: -
+session-as-auth      ap[]: MAP-SES01 | jam[failed]: - | vsh[A100]: - | cf[A100]: -
+pkce-unadvertised    ap[]: - | jam[failed]: request_authorization_server_metadata | vsh[D69]: pkce-s256 | cf[C70]: OAUTH_NO_PKCE_S256
+cors-reflect         ap[]: MAP-ORG01,MAP-COR01 ?MAP-INJ01 | jam[failed]: - | vsh[A94]: cors-origin,origin-validated | cf[B82]: TRANSPORT_PERMISSIVE_CORS
